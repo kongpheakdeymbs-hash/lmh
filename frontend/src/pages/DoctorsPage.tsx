@@ -132,6 +132,7 @@ export const DoctorsPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {data.doctors.map((doc) => {
               const hasDetails = doc.experience || doc.languages || doc.availability;
+              const specialty = isKhmer && doc.specialtyKm ? doc.specialtyKm : doc.specialty;
               return (
                 <div
                   key={doc.id}
@@ -160,7 +161,10 @@ export const DoctorsPage: React.FC = () => {
                       {isKhmer && doc.nameKm ? doc.nameKm : doc.name}
                     </h3>
                     <p className={`mt-1.5 max-w-xs text-sm leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
-                      {isKhmer && doc.specialtyKm ? doc.specialtyKm : doc.specialty}
+                      {specialty}
+                    </p>
+                    <p className={`mt-1 max-w-xs text-xs leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
+                      <span className="font-semibold">{isKhmer ? 'ជំនាញ៖' : 'Skills:'}</span> {specialty}
                     </p>
 
                     {hasDetails && (

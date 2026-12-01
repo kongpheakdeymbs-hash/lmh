@@ -323,7 +323,25 @@ export const HomePage: React.FC = () => {
                   />
                 </div>
                 <div className="flex h-[110px] flex-col justify-center gap-2 px-3 py-3 text-center text-[#243E9A]">
-                  <h3 className="text-lg font-bold">{isKhmer ? director.khName : director.name}</h3>
+                  <h3 className="text-lg font-bold">
+                    {isKhmer ? (
+                      director.khName
+                    ) : [
+                        'Assistant Professor SOU SYPHANNA',
+                        'Assistant Professor THAY MENGKRY',
+                        'Dr Specialist CHHUN SOKHA',
+                      ].includes(director.name) ? (
+                      <>
+                        {director.name.startsWith('Dr Specialist ') ? 'Dr Specialist' : 'Assistant Professor'}
+                        <br />
+                        {director.name.startsWith('Dr Specialist ')
+                          ? director.name.slice('Dr Specialist '.length)
+                          : director.name.slice('Assistant Professor '.length)}
+                      </>
+                    ) : (
+                      director.name
+                    )}
+                  </h3>
                   <p className="text-sm font-medium">{director.role}</p>
                 </div>
               </div>
