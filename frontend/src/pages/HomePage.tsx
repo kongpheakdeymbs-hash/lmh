@@ -10,13 +10,30 @@ import {
   Radiation,
   FlaskConical,
   Syringe,
-  Baby,
   Scissors,
   Activity,
   Pill,
   Microscope,
   HeartPulse,
 } from 'lucide-react';
+
+const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth={2}
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <circle cx="12" cy="4.5" r="2.5" />
+    <path d="M10 9h4l3 8H7l3-8z" />
+    <path d="M10 17v5" />
+    <path d="M14 17v5" />
+  </svg>
+);
 
 const heroSlides = [
   '/image/cover.JPG',
@@ -93,7 +110,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តោតលើការថែទាំសុខភាពបន្តពូជរបស់ស្ត្រី ការពិនិត្យសុខភាពទូទៅ និងការព្យាបាលជំងឺផ្សេងៗដែលពាក់ព័ន្ធនឹងប្រព័ន្ធរោគស្ត្រី'
         : 'Focuses on female reproductive health, routine gynecological screenings, and surgical or medical treatment of pelvic conditions.',
-      icon: Baby,
+      icon: WomanIcon,
       color: 'bg-pink-50 text-pink-600 border-pink-200',
     },
     {
@@ -251,19 +268,20 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center space-y-2 max-w-2xl mx-auto">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="text-center space-y-3 max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1D2E] font-serif">
             {isKhmer ? 'ថ្នាក់ដឹកនាំនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Our Leadership Board'}
           </h2>
-          <p className="text-sm text-slate-600">
+          <div className="mx-auto h-1 w-12 rounded-full bg-[#0F4C8A]/80" />
+          <p className="text-sm leading-relaxed text-slate-600">
             {isKhmer
               ? 'បម្រើការថែទាំជំនាញ និងនាំផ្លូវកន្លែងនេះដល់ការគាំទ្រគុណភាពសុខភាព'
               : 'A dedicated leadership team guiding the hospital with clinical excellence, patient trust, and compassionate care.'}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 justify-items-center gap-6 md:grid-cols-3 md:gap-8">
+        <div className="mx-auto flex max-w-[53rem] flex-wrap justify-center gap-x-6 gap-y-8 sm:gap-x-10 sm:gap-y-10 lg:gap-x-16 lg:gap-y-12">
           {[
             {
               name: 'Assistant Professor SOU SYPHANNA',
@@ -309,44 +327,54 @@ export const HomePage: React.FC = () => {
               role: isKhmer ? 'ប្រធានការិយាល័យហិរញ្ញវត្ថុ' : 'Chief of Finance Office',
               image: '/image/dr6.jpg',
             },
-          ].map((director, index) => (
-            <div
-              key={director.name}
-              className={index === 0 ? 'md:col-span-3 flex justify-center' : ''}
-            >
-              <div className="h-[350px] w-[250px] overflow-hidden rounded-lg glass transition-all hover:shadow-md">
-                <div className="h-[240px] w-full overflow-hidden">
-                  <img
-                    src={director.image}
-                    alt={director.name}
-                    className="h-full w-full object-cover object-top"
-                  />
-                </div>
-                <div className="flex h-[110px] flex-col justify-center gap-2 px-3 py-3 text-center text-[#243E9A]">
-                  <h3 className="text-lg font-bold">
-                    {isKhmer ? (
-                      director.khName
-                    ) : [
-                        'Assistant Professor SOU SYPHANNA',
-                        'Assistant Professor THAY MENGKRY',
-                        'Dr Specialist CHHUN SOKHA',
-                      ].includes(director.name) ? (
-                      <>
-                        {director.name.startsWith('Dr Specialist ') ? 'Dr Specialist' : 'Assistant Professor'}
-                        <br />
-                        {director.name.startsWith('Dr Specialist ')
-                          ? director.name.slice('Dr Specialist '.length)
-                          : director.name.slice('Assistant Professor '.length)}
-                      </>
-                    ) : (
-                      director.name
-                    )}
-                  </h3>
-                  <p className="text-sm font-medium">{director.role}</p>
+          ].map((director, index) => {
+            const isLead = index === 0;
+            const title = isKhmer ? (
+              director.khName
+            ) : [
+                'Assistant Professor SOU SYPHANNA',
+                'Assistant Professor THAY MENGKRY',
+                'Dr Specialist CHHUN SOKHA',
+              ].includes(director.name) ? (
+              <>
+                {director.name.startsWith('Dr Specialist ') ? 'Dr Specialist' : 'Assistant Professor'}
+                <br />
+                {director.name.startsWith('Dr Specialist ')
+                  ? director.name.slice('Dr Specialist '.length)
+                  : director.name.slice('Assistant Professor '.length)}
+              </>
+            ) : (
+              director.name
+            );
+            return (
+              <div
+                key={director.name}
+                className={isLead ? 'flex w-full justify-center sm:mb-2' : 'w-[calc(50%-12px)] sm:w-60'}
+              >
+                <div
+                  className={`group flex h-full w-full flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70 ${
+                    isLead ? 'max-w-[17rem]' : ''
+                  }`}
+                >
+                  <div className="aspect-[4/5] w-full overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100">
+                    <img
+                      src={director.image}
+                      alt={director.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col items-center px-4 pt-5 pb-6 text-center">
+                    <h3 className={`flex min-h-[2.75rem] items-center justify-center font-bold leading-snug text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isLead ? 'text-lg' : 'text-base'}`}>
+                      <span>{title}</span>
+                    </h3>
+                    <div className="my-3 h-px w-10 bg-slate-200" />
+                    <p className="text-xs font-medium leading-relaxed text-[#0F4C8A]">{director.role}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 

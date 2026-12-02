@@ -78,7 +78,7 @@ export const DoctorsPage: React.FC = () => {
   }, [debouncedSearch, selectedDept, page]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+    <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10 ${isKhmer ? 'doctors-km' : ''}`}>
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
@@ -133,38 +133,43 @@ export const DoctorsPage: React.FC = () => {
             {data.doctors.map((doc) => {
               const hasDetails = doc.experience || doc.languages || doc.availability;
               const specialty = isKhmer && doc.specialtyKm ? doc.specialtyKm : doc.specialty;
+              const skill = isKhmer
+                ? doc.skillKm ?? doc.skill ?? specialty
+                : doc.skill ?? specialty;
               return (
                 <div
                   key={doc.id}
-                  className="group flex flex-col overflow-hidden rounded-2xl glass transition-all duration-300 hover:-translate-y-1 hover:border-[#0F4C8A]/30 hover:shadow-xl hover:shadow-slate-200"
+                  className="group flex flex-col overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70"
                 >
-                  {/* Department band */}
-                  {doc.department && (
-                    <div className="flex items-center gap-2.5 border-b border-slate-100 bg-slate-50/80 px-5 py-3.5">
-                      <span className="h-2 w-2 shrink-0 rounded-full bg-[#0F4C8A]" />
-                      <p className={`text-sm font-bold leading-snug text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
-                        {isKhmer && doc.department.nameKm ? doc.department.nameKm : doc.department.name}
-                      </p>
-                    </div>
-                  )}
+                  {/* Large portrait */}
+                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100">
+                    <img
+                      src={getDoctorImage(doc)}
+                      alt={doc.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    {doc.department && (
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1D2E]/80 via-[#0B1D2E]/30 to-transparent px-5 pb-4 pt-12">
+                        <span className={`inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#0F4C8A] shadow-sm ${isKhmer ? 'font-khmer' : ''}`}>
+                          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F4C8A]" />
+                          {isKhmer && doc.department.nameKm ? doc.department.nameKm : doc.department.name}
+                        </span>
+                      </div>
+                    )}
+                  </div>
 
-                  {/* Doctor body */}
-                  <div className="flex flex-1 flex-col items-center px-6 py-7 text-center">
-                    <div className="relative">
-                      <img
-                        src={getDoctorImage(doc)}
-                        alt={doc.name}
-                        className="aspect-[4/5] w-32 rounded-xl object-cover object-top shadow-sm ring-1 ring-slate-200 transition-all duration-300 group-hover:ring-[#0F4C8A]/30"
-                      />
-                    </div>
-                    <h3 className={`mt-5 text-lg font-bold text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
+                  {/* Doctor info */}
+                  <div className="flex flex-1 flex-col px-6 py-6 text-center">
+                    <h3 className={`text-xl font-bold text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
                       {isKhmer && doc.nameKm ? doc.nameKm : doc.name}
                     </h3>
-                    <p className={`mt-1.5 max-w-xs text-sm leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
+                    <p className={`mt-2 text-sm font-medium leading-relaxed text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
                       {specialty}
                     </p>
-                    <p className={`mt-1 max-w-xs text-xs leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
-                      <span className="font-semibold">{isKhmer ? 'ជំនាញ៖' : 'Skills:'}</span> {specialty}
+                    <div className="mx-auto my-4 h-px w-12 bg-slate-200" />
+                    <p className={`text-sm leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
+                      {skill}
                     </p>
 
                     {hasDetails && (
