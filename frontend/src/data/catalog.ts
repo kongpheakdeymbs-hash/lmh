@@ -42,14 +42,14 @@ export const departments: Department[] = [
     name: 'Medical Imaging and Interventional Radiology',
     nameKm: 'ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្រ្ត',
     code: 'RADIOLOGY',
-    head: 'Dr. Kong Reasmey',
+    head: 'Dr. Kong Raksmey',
     beds: 15,
     occupancy: 60,
     status: 'open',
     description:
-      'Uses advanced imaging technologies (X-ray, CT scan, MRI, ultrasound) to accurately diagnose and monitor medical conditions.',
+      'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: Ultrasound, Digital X-ray, 3D Mammography, CT-scan, 1.5T MRI, DSA Bi-plan, TACE, MWA and RFA.',
     descKm:
-      'ប្រើប្រាស់បច្ចេកវិទ្យារូបភាពទំនើបៗ (ដូចជា អ៊ិចរ៉េ អេកូ ស្កេន CT និង MRI) ដើម្បីធ្វើរោគវិនិច្ឆ័យ និងតាមដានស្ថានភាពជំងឺបានច្បាស់លាស់។',
+      'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ អេកូ, X-ray ឌីជីថល, ម៉ាម៉ូក្រាម 3D, CT, MRI 1.5T, DSA Bi-plan, TACE, MWA និង RFA',
     image: '/image/departments/Radiology.JPG',
   },
   {
@@ -84,8 +84,8 @@ export const departments: Department[] = [
   },
   {
     id: 6,
-    name: 'Anatomical Pathology',
-    nameKm: 'ផ្នែកកាយវិភាគរោគវិទ្យា',
+    name: 'Anatomical Pathology and Cytology Unit',
+    nameKm: 'ផ្នែកអ៊ុយនីតេកាយវិភាគ និងកោសិកាវិទ្យា',
     code: 'ANATOMICAL_PATHOLOGY',
     beds: 0,
     occupancy: 0,
@@ -166,17 +166,17 @@ export const departments: Department[] = [
     occupancy: 50,
     status: 'open',
     description:
-      'Uses specialized camera scopes to examine, biopsy, and treat disorders within the gastrointestinal tract and internal organs.',
+      'Our Endoscopy Department offers safe, reliable care for stomach, intestinal, liver, and bile duct conditions. We provide gastroscopy and colonoscopy to check for ulcers, polyps, and early-stage cancer, along with advanced procedures (ERCP and EUS) to remove bile duct stones and examine deep lesions. We also offer H. pylori breath tests and FibroScan liver assessments.',
     descKm:
-      'ប្រើប្រាស់ឧបករណ៍កាមេរ៉ាឆ្លុះដើម្បីពិនិត្យ យកជាលិកាធ្វើតេស្ត និងព្យាបាលបញ្ហាផ្សេងៗក្នុងប្រព័ន្ធរំលាយអាហារ ដូចជា ក្រពះ និងពោះវៀន។',
+      'ផ្នែកអង់ដូស្គូបពី ផ្តល់ជូនសេវាពិនិត្យ និងព្យាបាលជំងឺក្រពះ ពោះវៀន ថ្លើម និងផ្លូវទឹកប្រមាត់ ប្រកបដោយសុវត្ថិភាព និងទំនុកចិត្ត។ យើងមានសេវាឆ្លុះក្រពះ និងពោះវៀនធំ ដើម្បីរកមើលដំបៅ ដុំសាច់ ឬមហារីកដំណាក់កាលដំបូង ព្រមទាំងសេវាជំនាញកម្រិតខ្ពស់ (ERCP និង EUS) សម្រាប់យកគ្រួសផ្លូវទឹកប្រមាត់ និងពិនិត្យដុំសាច់ជ្រៅៗ។ លើសពីនេះ យើងក៏មានសេវាធ្វើតេស្តដង្ហើមរកមេរោគក្រពះ និងពិនិត្យសុខភាពថ្លើមដោយម៉ាស៊ីន FibroScan ផងដែរ',
     image: '/image/departments/endoscpy.jpg',
   },
   {
     id: 13,
-    name: 'Intensive Care Unit - ICU',
-    nameKm: 'ផ្នែកប្រពោធនកម្ម',
+    name: 'Intensive Care and Anesthesiology Department',
+    nameKm: 'ផ្នែកប្រពោធនកម្ម និងសណ្ដំ',
     code: 'ICU',
-    head: 'Head: Dr. Chheang Kho',
+    head: 'Dr. Chheang Khor',
     beds: 10,
     occupancy: 55,
     status: 'open',
@@ -205,7 +205,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសវះកាត់ទូទៅ និងប្រព័ន្ធទឹកនោម',
     departmentId: 1,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/dr Lam Kaovin.jpg',
     department: linkDept(1),
   },
   {
@@ -218,7 +218,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសថែទាំអ្នកជំងឺកម្រិតធ្ងន់ ការប្រើថ្នាំសន្លប់ និងវេជ្ជសាស្ត្រសង្គ្រោះបន្ទាន់',
     departmentId: 13,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/Dr. Chheang Kho.jpg',
     department: linkDept(13),
   },
   {
@@ -275,7 +275,7 @@ export const doctors: Doctor[] = [
   },
   {
     id: 7,
-    name: 'Dr. Kong Reasmey',
+    name: 'Dr. Kong Raksmey',
     nameKm: 'លោកវេជ្ជ.ឯកទេស គង់ រស្មី',
     specialty: 'Head of Medical Imaging and Interventional Radiology Department',
     specialtyKm: 'នាយផ្នែកជំងឺមហារីក និងព្យាបាលដោយកាំរស្មី',
@@ -301,7 +301,7 @@ export const doctors: Doctor[] = [
   },
   {
     id: 9,
-    name: 'Pharm. Nie Sreynich',
+    name: 'Pharmacist.Nie Sreynich',
     nameKm: 'លោកស្រីឱសថការី និន ស្រីនិច',
     specialty: 'Head of Pharmacy Department',
     specialtyKm: 'ឱសថសាស្រ្ត',

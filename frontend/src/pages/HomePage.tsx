@@ -9,7 +9,6 @@ import {
   ScanLine,
   Radiation,
   FlaskConical,
-  Syringe,
   Scissors,
   Pill,
   Microscope,
@@ -40,6 +39,7 @@ const heroSlides = [
   '/image/cover1.JPG',
   '/image/news/new11.jpg',
   '/image/news/linac.jpg',
+    '/image/news/new20.jpg',
   '/image/cover2.JPG',
 ];
 
@@ -78,8 +78,8 @@ export const HomePage: React.FC = () => {
     {
       title: isKhmer ? 'ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្រ្ត' : 'Medical Imaging and Interventional Radiology',
       desc: isKhmer
-        ? 'ប្រើប្រាស់បច្ចេកវិទ្យារូបភាពទំនើបៗ (ដូចជា អ៊ិចរ៉េ អេកូ ស្កេន CT និង MRI) ដើម្បីធ្វើរោគវិនិច្ឆ័យ និងតាមដានស្ថានភាពជំងឺបានច្បាស់លាស់។'
-        : 'Uses advanced imaging technologies (X-ray, CT scan, MRI, ultrasound) to accurately diagnose and monitor medical conditions.',
+        ? 'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ អេកូ, X-ray ឌីជីថល, ម៉ាម៉ូក្រាម 3D, CT, MRI 1.5T, DSA Bi-plan, TACE, MWA និង RFA'
+        : 'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: Ultrasound, Digital X-ray, 3D Mammography, CT-scan, 1.5T MRI, DSA Bi-plan, TACE, MWA and RFA.',
       icon: ScanLine,
       color: 'bg-emerald-50 text-emerald-600 border-emerald-200',
     },
@@ -100,11 +100,11 @@ export const HomePage: React.FC = () => {
       color: 'bg-amber-50 text-amber-600 border-amber-200',
     },
     {
-      title: isKhmer ? 'ផ្នែកសណ្តំ និងបន្ទប់តាមដានក្រោយវះកាត់' : 'Anesthesia & Recovery',
+      title: isKhmer ? 'ផ្នែកវិភាគសាច់ និងកោសិកាវិទ្យា' : 'Anatomical Pathology and Cytology Unit',
       desc: isKhmer
-        ? 'ផ្តល់ថ្នាំសន្លប់ ថ្នាំស្ពឹក និងការគ្រប់គ្រងការឈឺចាប់ពេលវះកាត់ ព្រមទាំងតាមដានសុខភាពអ្នកជំងឺយ៉ាងដិតដល់បន្ទាប់ពីភ្ញាក់ដឹងខ្លួនឡើងវិញ។'
-        : 'Administers sedation and pain control during surgical procedures and monitors patients closely as they wake up.',
-      icon: Syringe,
+        ? 'ពិនិត្យសំណាកជាលិកា និងកោសិកា ដើម្បីធ្វើរោគវិនិច្ឆ័យជំងឺមហារីក និងជំងឺផ្សេងៗបានច្បាស់លាស់ និងជួយកំណត់វិធីព្យាបាលដែលសមស្រប។'
+        : 'Examines tissue and cell samples to accurately diagnose cancer and other diseases and guide the right treatment.',
+      icon: Microscope,
       color: 'bg-sky-50 text-sky-600 border-sky-200',
     },
     {
@@ -144,13 +144,13 @@ export const HomePage: React.FC = () => {
     {
       title: isKhmer ? 'ផ្នែកអង់ដូស្គូពី' : 'Endoscopy Department',
       desc: isKhmer
-        ? 'ប្រើប្រាស់ឧបករណ៍កាមេរ៉ាឆ្លុះដើម្បីពិនិត្យ យកជាលិកាធ្វើតេស្ត និងព្យាបាលបញ្ហាផ្សេងៗក្នុងប្រព័ន្ធរំលាយអាហារ ដូចជា ក្រពះ និងពោះវៀន'
-        : 'Uses specialized camera scopes to examine, biopsy, and treat disorders within the gastrointestinal tract and internal organs.',
+        ? 'ផ្នែកអង់ដូស្គូបពី ផ្តល់ជូនសេវាពិនិត្យ និងព្យាបាលជំងឺក្រពះ ពោះវៀន ថ្លើម និងផ្លូវទឹកប្រមាត់ ប្រកបដោយសុវត្ថិភាព និងទំនុកចិត្ត។ យើងមានសេវាឆ្លុះក្រពះ និងពោះវៀនធំ ដើម្បីរកមើលដំបៅ ដុំសាច់ ឬមហារីកដំណាក់កាលដំបូង ព្រមទាំងសេវាជំនាញកម្រិតខ្ពស់ (ERCP និង EUS) សម្រាប់យកគ្រួសផ្លូវទឹកប្រមាត់ និងពិនិត្យដុំសាច់ជ្រៅៗ។ លើសពីនេះ យើងក៏មានសេវាធ្វើតេស្តដង្ហើមរកមេរោគក្រពះ និងពិនិត្យសុខភាពថ្លើមដោយម៉ាស៊ីន FibroScan ផងដែរ។'
+        : 'Our Endoscopy Department offers safe, reliable care for stomach, intestinal, liver, and bile duct conditions. We provide gastroscopy and colonoscopy to check for ulcers, polyps, and early-stage cancer, along with advanced procedures (ERCP and EUS) to remove bile duct stones and examine deep lesions. We also offer H. pylori breath tests and FibroScan liver assessments.',
       icon: Microscope,
       color: 'bg-teal-50 text-teal-600 border-teal-200',
     },
     {
-      title: isKhmer ? 'ផ្នែកប្រពោធនកម្ម' : 'Intensive Care Unit (ICU)',
+      title: isKhmer ? 'ផ្នែកប្រពោធនកម្ម និងសណ្ដំ' : 'Intensive Care and Anesthesiology Department',
       desc: isKhmer
         ? 'ផ្តល់ការតាមដានជាបន្តបន្ទាប់ និងឧបករណ៍ជួយរស់ទំនើប សម្រាប់អ្នកជំងឺដែលស្ថិតក្នុងស្ថានភាពធ្ងន់ធ្ងរ និងត្រូវការថែទាំពិសេស'
         : 'Provides continuous monitoring, advanced life-support systems, and specialized care for critically ill patients.',
@@ -267,7 +267,7 @@ export const HomePage: React.FC = () => {
                   <h3 className="text-lg font-bold text-[#0B1D2E] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">{dept.desc}</p>
+                  <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">{dept.desc}</p>
                 </div>
                 <Link
                   to="/departments"

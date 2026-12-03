@@ -127,7 +127,7 @@ export const GynecologicPage: React.FC = () => {
           {/* Right — supportive photography */}
           <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[320px]">
             <img
-              src="/image/departments/surgical-1.jpg"
+              src="/image/departments/gyneo.JPG"
               alt={isKhmer ? 'ក្រុមគ្រូពេទ្យវះកាត់កំពុងធ្វើប្រតិបត្តិការ' : 'Surgical oncology team performing an operation'}
               className="w-full h-full min-h-[320px] object-cover"
             />

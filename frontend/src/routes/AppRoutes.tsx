@@ -23,6 +23,7 @@ import { EndoscopyPage } from '../pages/Endoscopy';
 import { ICUPage } from '../pages/Icu';
 import { PharmacyPage } from '../pages/Pharmacy';
 import { SocialServicesPage } from '../pages/nssf';
+import { MedicalActivityPage } from '../pages/MedicalActivityPage';
 
 export const AppRoutes: React.FC = () => {
   return (
@@ -31,6 +32,7 @@ export const AppRoutes: React.FC = () => {
       <Route path="/about" element={<AboutPage />} />
       <Route path="/departments" element={<DepartmentsPage />} />
       <Route path="/doctors" element={<DoctorsPage />} />
+      <Route path="/medical-activity" element={<MedicalActivityPage />} />
       <Route path="/news" element={<NewsPage />} />
       <Route path="/news/:slug" element={<NewsArticlePage />} />
       <Route path="/announcements" element={<NewsArticlePage />} />

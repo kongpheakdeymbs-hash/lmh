@@ -157,7 +157,7 @@ export const DoctorsPage: React.FC = () => {
                   {/* Doctor info */}
                   <div className="flex flex-1 flex-col px-6 py-6 text-center">
                     <h3 className={`text-xl font-bold text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
-                      {isKhmer && doc.nameKm ? doc.nameKm : doc.name}
+                      {isKhmer && doc.nameKm ? doc.nameKm : doc.name.replace(/^Dr\.\s*/, 'Dr. Specialist ')}
                     </h3>
                     <p className={`mt-2 text-sm font-medium leading-relaxed text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
                       {specialty}

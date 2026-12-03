@@ -49,8 +49,8 @@ export const ICUPage: React.FC = () => {
               }`}
             >
               {isKhmer
-                ? 'ផ្នែកប្រពោធនកម្ម'
-                : 'Intensive Care Unit (ICU)'}
+                ? 'ផ្នែកប្រពោធនកម្ម​​ និងសណ្ដំ'
+                : 'Intensive Care and Anesthesiology Department'}
             </h1>
 
             <p className={`text-base sm:text-lg text-gray-600 ${isKhmer ? 'font-khmer' : ''}`}>
@@ -76,7 +76,7 @@ export const ICUPage: React.FC = () => {
           <div className="relative rounded-3xl overflow-hidden glass">
             <img
               src="/image/departments/ICU.jpg"
-              alt={isKhmer ? 'ផ្នែកប្រពោធនកម្ម' : 'Intensive care unit'}
+              alt={isKhmer ? 'ផ្នែកប្រពោធនកម្ម​ និងសណ្ដំ' : 'Intensive Care and Anesthesiology Department'}
               className="w-full h-[320px] sm:h-[380px] object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/55" />
@@ -89,8 +89,8 @@ export const ICUPage: React.FC = () => {
                 }`}
               >
                 {isKhmer
-                  ? 'ផ្នែកប្រពោធនកម្ម'
-                  : 'Intensive Care Unit (ICU)'}
+                  ? 'ផ្នែកប្រពោធនកម្ម និងសណ្ដំ'
+                  : 'Intensive Care and Anesthesiology Department'}
               </h2>
             </div>
           </div>
@@ -123,7 +123,7 @@ export const ICUPage: React.FC = () => {
           {/* Right — supportive photography */}
           <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[320px]">
             <img
-              src="/image/departments/ICU.jpg"
+              src="/image/departments/icu2.jpg"
               alt={isKhmer ? 'ក្រុមគ្រូពេទ្យកំពុងថែទាំអ្នកជំងឺកម្រិតធ្ងន់' : 'ICU team caring for a critically ill patient'}
               className="w-full h-full min-h-[320px] object-cover"
             />

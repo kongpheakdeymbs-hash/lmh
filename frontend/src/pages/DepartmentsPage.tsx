@@ -17,7 +17,7 @@ const departmentImageMap: Record<string, string> = {
   GYNECOLOGY: '/image/departments/gynecology.png',
   SURGERY: '/image/departments/surgical-1.jpg',
   ICU: '/image/departments/ICU.jpg',
-  PHARMACY: '/image/departments/pharmacy.jpg',
+  PHARMACY: '/image/departments/pharmacy1.JPG',
   SOCIAL_SERVICES: '/image/departments/Nssf.jpg',
   ENDOSCOPY: '/image/departments/endoscpy.jpg',
   REHABILITATION: '/image/departments/ICU.jpg',
@@ -145,11 +145,11 @@ export const DepartmentsPage: React.FC = () => {
                   </h3>
                   {dept.head && (
                     <p className="text-xs text-slate-500 font-medium mt-0.5">
-                      {isKhmer ? 'ប្រធានផ្នែក:' : 'Head:'} {dept.head}
+                      {isKhmer ? 'ប្រធានផ្នែក:' : 'Head:'} {dept.head.replace(/^Dr\.\s*/, 'Dr. Specialist ')}
                     </p>
                   )}
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
                   {getDepartmentDescription(dept, isKhmer)}
                 </p>
                 <div className="pt-2 flex items-center gap-1 text-xs font-semibold text-slate-500">

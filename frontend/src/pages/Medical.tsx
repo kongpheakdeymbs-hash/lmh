@@ -38,11 +38,18 @@ const services: Service[] = [
 
 const machines: { src: string; km: string; en: string; descKm: string; descEn: string }[] = [
   {
-    src: '/image/machine/X-Ray2.jpg',
+    src: '/image/machine/x-ray.jpg',
     km: 'ម៉ាស៊ីនថតកាំរស្មីអ៊ិចឌីជីថល',
     en: 'Digital X-ray',
     descKm: 'ថតរូបភាពឆ្អឹង សួត និងសរីរាង្គផ្សេងៗបានរហ័ស ច្បាស់ និងប្រើកម្រិតកាំរស្មីទាប។',
     descEn: 'Fast, sharp images of bones, chest and other organs with a low radiation dose.',
+  },
+  {
+    src: '/image/machine/ct-32.jpg',
+    km: 'ម៉ាស៊ីនស្កេន CT ៣២ ស្លាយ',
+    en: 'CT Scan (32-slice)',
+    descKm: 'ស្កេនរូបភាពកាត់ទទឹងលម្អិតនៃរាងកាយបានរហ័ស សម្រាប់ធ្វើរោគវិនិច្ឆ័យ តាមដានជំងឺ និងជួយណែនាំការធ្វើអន្តរាគមន៍។',
+    descEn: 'Fast, detailed cross-sectional body scans for diagnosis, follow-up and guiding interventional procedures.',
   },
   {
     src: '/image/machine/CT-sim.png',

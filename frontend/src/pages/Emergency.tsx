@@ -123,7 +123,7 @@ export const EmergencyDeptPage: React.FC = () => {
           {/* Right — supportive photography */}
           <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[320px]">
             <img
-              src="/image/departments/ED.JPG"
+              src="/image/departments/ED1.JPG"
               alt={isKhmer ? 'ក្រុមគ្រូពេទ្យសង្រ្គោះបន្ទាន់' : 'Emergency department team on duty'}
               className="w-full h-full min-h-[320px] object-cover"
             />

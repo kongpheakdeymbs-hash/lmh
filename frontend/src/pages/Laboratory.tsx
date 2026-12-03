@@ -79,7 +79,7 @@ export const LaboratoryPage: React.FC = () => {
           {/* Right column — hero card */}
           <div className="relative rounded-3xl overflow-hidden glass">
             <img
-              src="/image/departments/lab.JPG"
+              src="/image/departments/lab2.jpg"
               alt={isKhmer ? 'ផ្នែកមន្ទីរពិសោធន៍' : 'Laboratory department'}
               className="w-full h-[320px] sm:h-[380px] object-cover"
             />
@@ -127,7 +127,7 @@ export const LaboratoryPage: React.FC = () => {
           {/* Right — supportive photography */}
           <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[320px]">
             <img
-              src="/image/departments/lab1.JPG"
+              src="/image/departments/lab3.JPG"
               alt={isKhmer ? 'បច្ចេកទេសវិទូកំពុងធ្វើការវិភាគនៅមន្ទីរពិសោធន៍' : 'Laboratory technologist processing clinical samples'}
               className="w-full h-full min-h-[320px] object-cover"
             />
@@ -135,7 +135,45 @@ export const LaboratoryPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 3. Scroll to top */}
+      {/* 3. Equipment Section */}
+      <section className="bg-[#F3F4F6]">
+        <div className="max-w-7xl mx-auto px-6 py-14 space-y-8">
+          <h3 className="text-2xl font-bold text-[#0B1D2E] text-center">
+            <span className="font-khmer block">ឧបករណ៍ និងម៉ាស៊ីនទំនើប</span>
+            <span className="block text-base font-semibold text-slate-500 mt-1">Our Laboratory Equipment</span>
+          </h3>
+          <figure className="grid grid-cols-1 md:grid-cols-2 rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+            <img
+              src="/image/machine/lab.png"
+              alt={isKhmer ? 'មន្ទីរពិសោធន៍វេជ្ជសាស្ត្រស្វ័យប្រវត្តិ' : 'Automated clinical laboratory with modern analysers'}
+              loading="lazy"
+              className="w-full h-72 md:h-full min-h-[300px] object-cover"
+            />
+            <figcaption className="p-8 flex flex-col justify-center space-y-4">
+              <div>
+                <span className="font-khmer block text-xl font-bold text-[#0B1D2E]">
+                  មន្ទីរពិសោធន៍វេជ្ជសាស្ត្រស្វ័យប្រវត្តិ
+                </span>
+                <span className="block text-base font-semibold text-slate-500 mt-1">
+                  Automated Clinical Laboratory
+                </span>
+              </div>
+              <p className="text-gray-700 leading-relaxed">
+                <span className="font-khmer block">
+                  មន្ទីរពិសោធន៍បំពាក់ដោយម៉ាស៊ីនវិភាគស្វ័យប្រវត្តិទំនើប សម្រាប់ធ្វើតេស្តឈាម គីមីជីវៈ អ័រម៉ូន
+                  និងសញ្ញាសម្គាល់ជំងឺមហារីក បានរហ័ស ត្រឹមត្រូវ និងអាចទុកចិត្តបាន។
+                </span>
+                <span className="block text-sm text-slate-500 mt-2">
+                  A laboratory equipped with modern automated analysers for haematology, clinical chemistry, hormone
+                  and tumour-marker testing, delivering fast, accurate and reliable results.
+                </span>
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      {/* 4. Scroll to top */}
       {showScrollTop && (
         <button
           type="button"

@@ -75,7 +75,7 @@ export const PharmacyPage: React.FC = () => {
           {/* Right column — hero card */}
           <div className="relative rounded-3xl overflow-hidden glass">
             <img
-              src="/image/departments/pharmacy.jpg"
+              src="/image/departments/pharmacy1.jpg"
               alt={isKhmer ? 'ផ្នែកឱសថស្ថាន' : 'Pharmacy services'}
               className="w-full h-[320px] sm:h-[380px] object-cover"
             />

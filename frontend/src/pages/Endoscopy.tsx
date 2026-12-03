@@ -136,7 +136,46 @@ export const EndoscopyPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 3. Scroll to top */}
+      {/* 3. Equipment Section */}
+      <section className="bg-[#F3F4F6]">
+        <div className="max-w-7xl mx-auto px-6 py-14 space-y-8">
+          <h3 className="text-2xl font-bold text-[#0B1D2E] text-center">
+            <span className="font-khmer block">ឧបករណ៍ និងម៉ាស៊ីនទំនើប</span>
+            <span className="block text-base font-semibold text-slate-500 mt-1">Our Endoscopy Equipment</span>
+          </h3>
+          <figure className="grid grid-cols-1 md:grid-cols-2 rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+            <img
+              src="/image/machine/machine4.jpg"
+              alt={isKhmer ? 'បន្ទប់ឆ្លុះអង់ដូស្គូពី' : 'Endoscopy suite with video endoscopy systems'}
+              loading="lazy"
+              className="w-full h-72 md:h-full min-h-[300px] object-cover"
+            />
+            <figcaption className="p-8 flex flex-col justify-center space-y-4">
+              <div>
+                <span className="font-khmer block text-xl font-bold text-[#0B1D2E]">
+                  បន្ទប់ឆ្លុះអង់ដូស្គូពី និងប្រព័ន្ធកាមេរ៉ាឆ្លុះវីដេអូ
+                </span>
+                <span className="block text-base font-semibold text-slate-500 mt-1">
+                  Endoscopy Suite &amp; Video Endoscopy System
+                </span>
+              </div>
+              <p className="text-gray-700 leading-relaxed">
+                <span className="font-khmer block">
+                  បន្ទប់ឆ្លុះទំនើប បំពាក់ដោយប្រព័ន្ធកាមេរ៉ាឆ្លុះវីដេអូកម្រិតច្បាស់ខ្ពស់ ម៉ាស៊ីនថតកាំរស្មីអ៊ិចចល័ត (C-arm) និងម៉ាស៊ីនសណ្តំ
+                  សម្រាប់ពិនិត្យ យកសំណាកជាលិកា និងព្យាបាលជំងឺក្នុងប្រព័ន្ធរំលាយអាហារ ដោយសុវត្ថិភាព និងមិនចាំបាច់វះកាត់ធំ។
+                </span>
+                <span className="block text-sm text-slate-500 mt-2">
+                  A modern procedure suite equipped with high-definition video endoscopy towers, a mobile C-arm X-ray and
+                  anaesthesia support, for safe, minimally invasive examination, biopsy and treatment of digestive tract
+                  conditions.
+                </span>
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      {/* 4. Scroll to top */}
       {showScrollTop && (
         <button
           type="button"

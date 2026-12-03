@@ -18,6 +18,7 @@ export const Header: React.FC = () => {
     { path: '/about', label: 'About Us', labelKm: 'អំពីយើង' },
     { path: '/departments', label: 'Departments', labelKm: 'ផ្នែកព្យាបាល' },
     { path: '/doctors', label: 'Doctors', labelKm: 'គ្រូពេទ្យ' },
+    { path: '/medical-activity', label: 'Medical Activity', labelKm: 'សកម្មភាពវេជ្ជសាស្ត្រ' },
     { path: '/news', label: 'News & Events', labelKm: 'ព័ត៌មាន' },
     { path: '/partnerships', label: 'Partnerships', labelKm: 'ដៃគូ' },
   ];
