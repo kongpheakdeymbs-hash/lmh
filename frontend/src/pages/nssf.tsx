@@ -108,7 +108,7 @@ export const SocialServicesPage: React.FC = () => {
           {/* Right column — hero card */}
           <div className="relative rounded-3xl overflow-hidden glass">
             <img
-              src="/image/departments/nssf.JPG"
+              src="/image/departments/Nssf.jpg"
               alt={isKhmer ? 'ផ្នែកគាំពាសុខមាលភាពសង្គម ធានារ៉ាប់រង និងសេវាកម្ម' : 'Social welfare, health insurance and patient services department'}
               className="w-full h-[320px] sm:h-[380px] object-cover"
             />

@@ -4,5 +4,10 @@
         "lsof": true,
         "ss": true
     },
-    "chat.byokUtilityModelDefault": "none"
+    "chat.byokUtilityModelDefault": "none",
+    "claudeCode.autosave": true,
+    "claudeCode.enableNewConversationShortcut": true,
+    "claudeCode.hideOnboarding": false,
+    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.useTerminal": true
 }

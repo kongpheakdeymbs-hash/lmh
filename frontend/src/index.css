@@ -119,6 +119,12 @@
   font-family: 'Playfair Display', Georgia, serif;
 }
 
+/* Doctors page (Khmer): use Noto Sans Khmer for all text */
+.doctors-km,
+.doctors-km * {
+  font-family: 'Noto Sans Khmer', sans-serif;
+}
+
 @keyframes fadeIn {
   from { opacity: 0; transform: scale(0.98); }
   to { opacity: 1; transform: scale(1); }

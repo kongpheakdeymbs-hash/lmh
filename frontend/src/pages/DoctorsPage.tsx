@@ -84,11 +84,6 @@ export const DoctorsPage: React.FC = () => {
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
           {isKhmer ? 'ក្រុមគ្រូពេទ្យ និងវេជ្ជបណ្ឌិតឯកទេស' : 'Medical Specialists and Doctors'}
         </h1>
-        <p className="text-sm text-slate-600">
-          {isKhmer
-            ? 'ស្វែងរក និងកក់ការណាត់ជួបជាមួយវេជ្ជបណ្ឌិតដែលមានបទពិសោធន៍ខ្ពស់របស់មន្ទីរពេទ្យ ហ្លួង ម៉ែ'
-            : 'Find and schedule a consultation with our experienced clinical specialists.'}
-        </p>
       </div>
 
       {/* Filters Bar */}
@@ -151,8 +146,8 @@ export const DoctorsPage: React.FC = () => {
                     />
                     {doc.department && (
                       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1D2E]/80 via-[#0B1D2E]/30 to-transparent px-5 pb-4 pt-12">
-                        <span className={`inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#0F4C8A] shadow-sm ${isKhmer ? 'font-khmer' : ''}`}>
-                          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F4C8A]" />
+                        <span className={`inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/15 px-3 py-1 text-xs font-semibold text-white shadow-lg shadow-black/10 backdrop-blur-md ${isKhmer ? 'font-khmer' : ''}`}>
+                          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-white" />
                           {isKhmer && doc.department.nameKm ? doc.department.nameKm : doc.department.name}
                         </span>
                       </div>

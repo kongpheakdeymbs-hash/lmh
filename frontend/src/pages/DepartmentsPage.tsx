@@ -18,7 +18,7 @@ const departmentImageMap: Record<string, string> = {
   SURGERY: '/image/departments/surgical-1.jpg',
   ICU: '/image/departments/ICU.jpg',
   PHARMACY: '/image/departments/pharmacy.jpg',
-  SOCIAL_SERVICES: '/image/departments/nssf.JPG',
+  SOCIAL_SERVICES: '/image/departments/Nssf.jpg',
   ENDOSCOPY: '/image/departments/endoscpy.jpg',
   REHABILITATION: '/image/departments/ICU.jpg',
 
@@ -32,7 +32,7 @@ const getDepartmentImage = (dept: Department) => {
 const getDepartmentName = (dept: Department, isKhmer: boolean) => {
   const normalizedName = dept.name?.toLowerCase() ?? '';
   if (normalizedName.includes('rehabilitation services') || normalizedName.includes('intensive care unit')) {
-    return isKhmer ? 'ផ្នែកប្រពោធនកម្ម' : 'Intensive Care Unit - ICU';
+    return isKhmer ? 'ផ្នែកប្រពោធនកម្ម និងសណ្ដំ' : 'Intensive Care Unit - ICU';
   }
 
   if (isKhmer && dept.nameKm) return dept.nameKm;
@@ -115,11 +115,21 @@ export const DepartmentsPage: React.FC = () => {
           description={isKhmer ? 'សូមសាកល្បងស្វែងរកពាក្យគន្លឹះផ្សេងទៀត' : 'Try searching with a different term.'}
         />
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+        <div className="relative">
+          {/* Soft colour shapes so the glass cards have something to blur */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+            <div className="absolute -left-10 top-[2%] h-80 w-80 rounded-full bg-[#0F4C8A]/25 blur-3xl" />
+            <div className="absolute right-0 top-[12%] h-80 w-80 rounded-full bg-indigo-400/25 blur-3xl" />
+            <div className="absolute left-1/3 top-[30%] h-96 w-96 rounded-full bg-sky-400/25 blur-3xl" />
+            <div className="absolute -right-10 top-[50%] h-80 w-80 rounded-full bg-cyan-300/30 blur-3xl" />
+            <div className="absolute left-0 top-[66%] h-80 w-80 rounded-full bg-blue-300/30 blur-3xl" />
+            <div className="absolute bottom-0 right-1/4 h-80 w-80 rounded-full bg-sky-300/30 blur-3xl" />
+          </div>
+        <div className="relative grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {departmentsToRender.map((dept) => (
             <div
               key={dept.id}
-              className="glass rounded-3xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group"
+              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60"
             >
               <div className="h-48 overflow-hidden">
                 <img
@@ -149,7 +159,7 @@ export const DepartmentsPage: React.FC = () => {
                   </span>
                 </div>
               </div>
-              <div className="px-6 py-4 bg-slate-50/50 border-t border-slate-100">
+              <div className="px-6 py-4 bg-white/30 border-t border-white/60">
                 <Link
                   to={
                     dept.code === 'ONCOLOGY'
@@ -194,6 +204,7 @@ export const DepartmentsPage: React.FC = () => {
               </div>
             </div>
           ))}
+        </div>
         </div>
       )}
     </div>

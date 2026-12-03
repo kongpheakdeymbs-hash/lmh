@@ -36,6 +36,44 @@ const services: Service[] = [
   },
 ];
 
+const machines: { src: string; km: string; en: string; descKm: string; descEn: string }[] = [
+  {
+    src: '/image/machine/X-Ray2.jpg',
+    km: 'ម៉ាស៊ីនថតកាំរស្មីអ៊ិចឌីជីថល',
+    en: 'Digital X-ray',
+    descKm: 'ថតរូបភាពឆ្អឹង សួត និងសរីរាង្គផ្សេងៗបានរហ័ស ច្បាស់ និងប្រើកម្រិតកាំរស្មីទាប។',
+    descEn: 'Fast, sharp images of bones, chest and other organs with a low radiation dose.',
+  },
+  {
+    src: '/image/machine/CT-sim.png',
+    km: 'ម៉ាស៊ីន CT Simulator',
+    en: 'CT Simulator',
+    descKm: 'ស្កេនរូបភាពកាត់ទទឹងលម្អិតនៃរាងកាយ សម្រាប់ធ្វើរោគវិនិច្ឆ័យ និងរៀបចំផែនការព្យាបាលដោយកាំរស្មី។',
+    descEn: 'Detailed cross-sectional body scans for diagnosis and for planning radiotherapy treatment.',
+  },
+  {
+    src: '/image/machine/cath-lab.jpg',
+    km: 'បន្ទប់អន្តរាគមន៍សរសៃឈាម (Cath Lab)',
+    en: 'Cath Lab (Bi-plane Angiography)',
+    descKm: 'ថតរូបភាពសរសៃឈាមពីរទិសក្នុងពេលតែមួយ សម្រាប់ធ្វើអន្តរាគមន៍តាមសរសៃឈាម ដោយមិនចាំបាច់វះកាត់ធំ។',
+    descEn: 'Two-plane real-time imaging of blood vessels to guide minimally invasive endovascular procedures.',
+  },
+  {
+    src: '/image/machine/mano.png',
+    km: 'ម៉ាស៊ីនថតសុដន់ (Mammogram)',
+    en: 'Mammography',
+    descKm: 'ថតរូបភាពសុដន់ដើម្បីពិនិត្យរកមហារីកសុដន់តាំងពីដំណាក់កាលដំបូង។',
+    descEn: 'Breast imaging for early detection and screening of breast cancer.',
+  },
+  {
+    src: '/image/machine/MRI.JPG',
+    km: 'ម៉ាស៊ីន MRI',
+    en: 'MRI',
+    descKm: 'ប្រើដែនម៉ាញេទិកបង្កើតរូបភាពលម្អិតនៃខួរក្បាល ឆ្អឹងខ្នង សន្លាក់ និងជាលិកាទន់ ដោយគ្មានកាំរស្មី។',
+    descEn: 'Radiation-free, high-detail imaging of the brain, spine, joints and soft tissue using magnetic fields.',
+  },
+];
+
 export const MedicalImagingPage: React.FC = () => {
   const { isKhmer } = useLanguage();
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -166,7 +204,42 @@ export const MedicalImagingPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 3. Scroll to top */}
+      {/* 3. Equipment Gallery */}
+      <section className="bg-[#F3F4F6]">
+        <div className="max-w-7xl mx-auto px-6 py-14 space-y-8">
+          <h3 className="text-2xl font-bold text-[#0B1D2E] text-center">
+            <span className="font-khmer block">ឧបករណ៍ និងម៉ាស៊ីនទំនើប</span>
+            <span className="block text-base font-semibold text-slate-500 mt-1">Our Medical Imaging Equipment</span>
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {machines.map((m) => (
+              <figure
+                key={m.src}
+                className="rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow"
+              >
+                <img
+                  src={m.src}
+                  alt={isKhmer ? m.km : m.en}
+                  loading="lazy"
+                  className="w-full h-60 object-cover"
+                />
+                <figcaption className="p-5 space-y-3">
+                  <div>
+                    <span className="font-khmer block text-base font-bold text-[#0B1D2E]">{m.km}</span>
+                    <span className="block text-sm font-semibold text-slate-500 mt-0.5">{m.en}</span>
+                  </div>
+                  <p className="text-sm text-gray-700 leading-relaxed">
+                    <span className="font-khmer block">{m.descKm}</span>
+                    <span className="block text-slate-500 mt-1">{m.descEn}</span>
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Scroll to top */}
       {showScrollTop && (
         <button
           type="button"

@@ -37,6 +37,8 @@ export interface Doctor {
   nameKm?: string | null;
   specialty: string;
   specialtyKm?: string | null;
+  skill?: string | null;
+  skillKm?: string | null;
   departmentId?: number | null;
   phone?: string | null;
   email?: string | null;

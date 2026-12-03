@@ -11,10 +11,10 @@ import {
   FlaskConical,
   Syringe,
   Scissors,
-  Activity,
   Pill,
   Microscope,
   HeartPulse,
+  HeartHandshake,
 } from 'lucide-react';
 
 const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
@@ -38,6 +38,8 @@ const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 const heroSlides = [
   '/image/cover.JPG',
   '/image/cover1.JPG',
+  '/image/news/new11.jpg',
+  '/image/news/linac.jpg',
   '/image/cover2.JPG',
 ];
 
@@ -106,7 +108,7 @@ export const HomePage: React.FC = () => {
       color: 'bg-sky-50 text-sky-600 border-sky-200',
     },
     {
-      title: isKhmer ? 'ផ្នែករោគស្ត្រី' : 'Gynecology Department',
+      title: isKhmer ? 'ផ្នែករោគស្ត្រី' : 'Gynecological cancer surgery',
       desc: isKhmer
         ? 'ផ្តោតលើការថែទាំសុខភាពបន្តពូជរបស់ស្ត្រី ការពិនិត្យសុខភាពទូទៅ និងការព្យាបាលជំងឺផ្សេងៗដែលពាក់ព័ន្ធនឹងប្រព័ន្ធរោគស្ត្រី'
         : 'Focuses on female reproductive health, routine gynecological screenings, and surgical or medical treatment of pelvic conditions.',
@@ -114,7 +116,7 @@ export const HomePage: React.FC = () => {
       color: 'bg-pink-50 text-pink-600 border-pink-200',
     },
     {
-      title: isKhmer ? 'ផ្នែកវះកាត់' : 'Surgical Department',
+      title: isKhmer ? 'ផ្នែកវះកាត់' : 'Cancer surgical department',
       desc: isKhmer
         ? 'ទទួលបន្ទុកធ្វើការវះកាត់តាមការគ្រោងទុក និងការវះកាត់បន្ទាន់លើឯកទេសជាច្រើន ដោយប្រើបច្ចេកទេសវះកាត់ចោះ ឬវះកាត់បើកចំហ'
         : 'Performs elective and urgent operative procedures across multiple specialties using minimally invasive and open techniques.',
@@ -122,11 +124,13 @@ export const HomePage: React.FC = () => {
       color: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     },
     {
-      title: isKhmer ? 'ផ្នែកសង្គ្រោះបន្ទាន់កម្រិតធ្ងន់ (អាយ.ស៊ី.យូ)' : 'Intensive Care Unit (ICU)',
+      title: isKhmer
+        ? 'ផ្នែកគាំពាសុខមាលភាពសង្គម ធានារ៉ាប់រង និងសេវាកម្ម'
+        : 'Social Welfare, Health Insurance, and Patient Services Department',
       desc: isKhmer
-        ? 'ផ្តល់ការតាមដានស្ថានភាពសុខភាព ២៤ ម៉ោងជាប្រចាំ ជាមួយឧបករណ៍ទ្រទ្រង់ជីវិតទំនើបៗ សម្រាប់អ្នកជំងឺដែលមានស្ថានភាពធ្ងន់ធ្ងរបំផុត។'
-        : 'Offers continuous monitoring, advanced life-support systems, and specialized care for critically ill patients.',
-      icon: Activity,
+        ? 'សម្របសម្រួលការគាំទ្ររដ្ឋបាលដល់អ្នកជំងឺ គ្រប់គ្រងកម្មវិធីធានារ៉ាប់រងសុខភាពសាធារណៈ ដូចជា ប.ស.ស និងមូលនិធិសមធម៌សុខាភិបាល និងភ្ជាប់អ្នកជំងឺក្រីក្រទៅនឹងជំនួយហិរញ្ញវត្ថុ និងសុខុមាលភាពសង្គម។'
+        : 'Coordinates patient administrative support, manages public health insurance schemes such as NSSF and Health Equity Funds, and connects vulnerable patients with financial and social welfare assistance.',
+      icon: HeartHandshake,
       color: 'bg-red-50 text-red-600 border-red-200',
     },
     {
@@ -146,7 +150,7 @@ export const HomePage: React.FC = () => {
       color: 'bg-teal-50 text-teal-600 border-teal-200',
     },
     {
-      title: isKhmer ? 'ផ្នែកប្រពោធនកម្ម' : 'Intensive Care Unit',
+      title: isKhmer ? 'ផ្នែកប្រពោធនកម្ម' : 'Intensive Care Unit (ICU)',
       desc: isKhmer
         ? 'ផ្តល់ការតាមដានជាបន្តបន្ទាប់ និងឧបករណ៍ជួយរស់ទំនើប សម្រាប់អ្នកជំងឺដែលស្ថិតក្នុងស្ថានភាពធ្ងន់ធ្ងរ និងត្រូវការថែទាំពិសេស'
         : 'Provides continuous monitoring, advanced life-support systems, and specialized care for critically ill patients.',
@@ -226,25 +230,35 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
       {/* Featured Medical Services */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center space-y-2 max-w-2xl mx-auto">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="text-center space-y-3 max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1D2E] font-serif">
-            {isKhmer ? 'ផ្នែកនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'DEPARTMENT OF LUANG MÈ HOSPITAL'}
+            {isKhmer ? 'ផ្នែកនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Department of Luang Mè hospital'}
           </h2>
-          <p className="text-sm text-slate-600">
+          <div className="mx-auto h-1 w-12 rounded-full bg-[#0F4C8A]/80" />
+          <p className="text-sm leading-relaxed text-slate-600">
             {isKhmer
               ? 'ផ្តល់ជូនសេវាព្យាបាលឯកទេស ជាមួយបរិក្ខារវេជ្ជសាស្ត្រទំនើប និងគ្រូពេទ្យជំនាញ'
               : 'Specialized healthcare services delivered by experienced doctors using advanced medical equipment.'}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="relative">
+          {/* Soft colour shapes so the glass boxes have something to blur */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+            <div className="absolute -left-10 top-4 h-72 w-72 rounded-full bg-[#0F4C8A]/30 blur-3xl" />
+            <div className="absolute left-1/3 top-1/3 h-80 w-80 rounded-full bg-sky-400/30 blur-3xl" />
+            <div className="absolute right-0 top-0 h-72 w-72 rounded-full bg-indigo-400/25 blur-3xl" />
+            <div className="absolute bottom-0 right-1/4 h-72 w-72 rounded-full bg-cyan-300/30 blur-3xl" />
+            <div className="absolute bottom-4 left-10 h-64 w-64 rounded-full bg-blue-300/30 blur-3xl" />
+          </div>
+        <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredDepartments.map((dept, idx) => {
             const IconComp = dept.icon;
             return (
               <div
                 key={idx}
-                className="glass rounded-2xl p-6 hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
+                className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-xl hover:shadow-slate-300/60"
               >
                 <div className="space-y-4">
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center border ${dept.color}`}>
@@ -266,6 +280,7 @@ export const HomePage: React.FC = () => {
             );
           })}
         </div>
+        </div>
       </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
@@ -276,8 +291,8 @@ export const HomePage: React.FC = () => {
           <div className="mx-auto h-1 w-12 rounded-full bg-[#0F4C8A]/80" />
           <p className="text-sm leading-relaxed text-slate-600">
             {isKhmer
-              ? 'បម្រើការថែទាំជំនាញ និងនាំផ្លូវកន្លែងនេះដល់ការគាំទ្រគុណភាពសុខភាព'
-              : 'A dedicated leadership team guiding the hospital with clinical excellence, patient trust, and compassionate care.'}
+              ? ''
+              : ''}
           </p>
         </div>
 
@@ -308,13 +323,13 @@ export const HomePage: React.FC = () => {
               image: '/image/dr3.jpg',
             },
             {
-              name: 'Dr Specialist SEAP BELL',
+              name: 'Dr Specialist SEAB BEL',
               khName: 'លោកវេជ្ជ.ឯកទេស សៀប បែល',
               role: isKhmer ? 'ប្រធានការិយាល័យបច្ចេកទេស' : 'Chief of Technical Office ',
               image: '/image/dr5.jpg',
             },
             {
-              name: 'Mr. UN CHANKOSOL',
+              name: 'Mr. OUN CHANKOSOL',
               khName: 'លោក អ៊ុន ច័ន្ទកុសល្យ',
               role: isKhmer ? 'ប្រធានការិយាល័យរដ្ឋបាល និងធនធានមនុស្ស' : 'Chief of Administration and Human Resources Office',
               image: '/image/dr7.jpg',

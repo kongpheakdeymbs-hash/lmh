@@ -126,7 +126,15 @@ export const AboutPage: React.FC = () => {
   ];
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+    <div className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+      {/* Soft colour shapes so the glass boxes have something to blur */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+        <div className="absolute left-0 top-[22%] h-80 w-80 rounded-full bg-[#0F4C8A]/25 blur-3xl" />
+        <div className="absolute right-0 top-[30%] h-80 w-80 rounded-full bg-indigo-400/25 blur-3xl" />
+        <div className="absolute left-1/3 top-[48%] h-96 w-96 rounded-full bg-sky-400/25 blur-3xl" />
+        <div className="absolute right-0 top-[62%] h-80 w-80 rounded-full bg-cyan-300/30 blur-3xl" />
+        <div className="absolute left-0 top-[75%] h-80 w-80 rounded-full bg-blue-300/30 blur-3xl" />
+      </div>
       <div className="text-center space-y-4 max-w-4xl mx-auto">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0F4C8A]/10 text-[#0F4C8A] text-xs font-semibold">
           <Building2 className="w-4 h-4" />
@@ -157,7 +165,7 @@ export const AboutPage: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {historyTimeline.map((item) => (
-            <div key={item.year} className="rounded-2xl glass p-6">
+            <div key={item.year} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
               <div className="text-sm font-bold uppercase tracking-[0.12em] text-[#0F4C8A]">{item.year}</div>
               <h3 className="mt-3 text-xl font-bold text-[#0B1D2E]">{item.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.description}</p>
@@ -166,7 +174,7 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      <section className="rounded-3xl glass p-8">
+      <section className="rounded-3xl border border-white/70 bg-white/30 p-8 shadow-lg shadow-slate-300/30 ring-1 ring-slate-900/5 backdrop-blur-md">
         <div className="mb-6 flex items-center gap-3">
           <Building2 className="w-6 h-6 text-[#0F4C8A]" />
           <h2 className="text-2xl font-bold text-[#0B1D2E]">
@@ -177,11 +185,11 @@ export const AboutPage: React.FC = () => {
         <div className="space-y-8">
           <div>
             <h3 className="mb-4 text-lg font-bold text-[#0B1D2E]">
-              {isKhmer ? 'កិច្ចសហប្រតិបត្តិការក្នុង' : 'National MoUs'}
+              {isKhmer ? 'កិច្ចសហប្រតិបត្តិជាតិ' : 'National MoUs'}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {nationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:shadow-md">
+                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
                   <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
                     <div className="min-w-0">
@@ -199,20 +207,11 @@ export const AboutPage: React.FC = () => {
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
               {internationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl glass p-4 transition hover:shadow-md">
-                  <div className="mb-3 flex items-center gap-3">
+                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
+                  <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
                     <div className="min-w-0 text-sm font-bold leading-snug text-[#0B1D2E]">{isKhmer ? partner.nameKm : partner.name}</div>
                   </div>
-                  {Array.isArray(partner.detail) ? (
-                    <ul className="space-y-1 text-xs leading-relaxed text-slate-600">
-                      {partner.detail.map((item) => (
-                        <li key={item}>• {item}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <p className="text-xs leading-relaxed text-slate-600">{partner.detail}</p>
-                  )}
                 </div>
               ))}
             </div>

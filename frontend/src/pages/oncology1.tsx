@@ -17,6 +17,27 @@ const services = [
   { km: 'សេវា ព្យាបាលដោយបាញ់កាំរស្មី', en: 'Radiation beam therapy' },
 ];
 
+const machines: { src: string; km: string; en: string; descKm: string; descEn: string }[] = [
+  {
+    src: '/image/machine/Linac.jpg',
+    km: 'ម៉ាស៊ីនព្យាបាលដោយកាំរស្មី (LINAC)',
+    en: 'Linear Accelerator (LINAC)',
+    descKm:
+      'ម៉ាស៊ីនបាញ់កាំរស្មីខាងក្រៅដែលមានភាពជាក់លាក់ខ្ពស់ សម្រាប់កម្ទេចកោសិកាមហារីក ដោយការពារជាលិកាល្អៗជុំវិញ។',
+    descEn:
+      'High-precision external beam radiotherapy that targets cancer cells while sparing the surrounding healthy tissue.',
+  },
+  {
+    src: '/image/machine/machine1.jpg',
+    km: 'ម៉ាស៊ីនព្យាបាលដោយកាំរស្មីខាងក្នុង (Brachytherapy)',
+    en: 'HDR Brachytherapy (Flexitron)',
+    descKm:
+      'ការព្យាបាលដោយដាក់ប្រភពកាំរស្មីនៅជិត ឬក្នុងដុំសាច់ផ្ទាល់ ជាពិសេសសម្រាប់មហារីកមាត់ស្បូន ដោយមានការគាំទ្រពីការប្រើថ្នាំសណ្តំ។',
+    descEn:
+      'Internal radiotherapy that places a radiation source directly at or inside the tumour, commonly used for cervical cancer, with anaesthesia support.',
+  },
+];
+
 export const OncologyPage: React.FC = () => {
   const { isKhmer } = useLanguage();
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -123,7 +144,6 @@ export const OncologyPage: React.FC = () => {
               ))}
             </ul>
           </div>
-
           {/* Right — supportive photography */}
           <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[320px]">
             <img
@@ -135,7 +155,42 @@ export const OncologyPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 3. Scroll to top */}
+      {/* 3. Equipment Section */}
+      <section className="bg-[#F3F4F6]">
+        <div className="max-w-7xl mx-auto px-6 py-14 space-y-8">
+          <h3 className="text-2xl font-bold text-[#0B1D2E] text-center">
+            <span className="font-khmer block">ឧបករណ៍ និងម៉ាស៊ីនព្យាបាលទំនើប</span>
+            <span className="block text-base font-semibold text-slate-500 mt-1">Our Radiotherapy Equipment</span>
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {machines.map((m) => (
+              <figure
+                key={m.src}
+                className="rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow"
+              >
+                <img
+                  src={m.src}
+                  alt={isKhmer ? m.km : m.en}
+                  loading="lazy"
+                  className="w-full h-72 object-cover"
+                />
+                <figcaption className="p-6 space-y-3">
+                  <div>
+                    <span className="font-khmer block text-lg font-bold text-[#0B1D2E]">{m.km}</span>
+                    <span className="block text-sm font-semibold text-slate-500 mt-0.5">{m.en}</span>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed">
+                    <span className="font-khmer block">{m.descKm}</span>
+                    <span className="block text-sm text-slate-500 mt-1">{m.descEn}</span>
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Scroll to top */}
       {showScrollTop && (
         <button
           type="button"

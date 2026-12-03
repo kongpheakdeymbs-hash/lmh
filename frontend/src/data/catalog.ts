@@ -139,14 +139,14 @@ export const departments: Department[] = [
       'Coordinates patient administrative support, manages public health insurance schemes such as NSSF and Health Equity Funds, and connects vulnerable patients with financial and social welfare assistance.',
     descKm:
       'សម្របសម្រួលការគាំទ្ររដ្ឋបាលដល់អ្នកជំងឺ គ្រប់គ្រងកម្មវិធីធានារ៉ាប់រងសុខភាពសាធារណៈ ដូចជា ប.ស.ស និងមូលនិធិសមធម៌សុខាភិបាល និងភ្ជាប់អ្នកជំងឺក្រីក្រទៅនឹងជំនួយហិរញ្ញវត្ថុ និងសុខុមាលភាពសង្គម។',
-    image: '/image/departments/nssf.JPG',
+    image: '/image/departments/Nssf.jpg',
   },
   {
     id: 11,
     name: 'Pharmacy',
     nameKm: 'ឱសថស្ថាន',
     code: 'PHARMACY',
-    head: 'Pharm. Nin Sreynich',
+    head: 'Pharm. Nie Sreynich',
     beds: 0,
     occupancy: 0,
     status: 'open',
@@ -231,7 +231,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសជំងឺមហារីក',
     departmentId: 4,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/dr Kang Sonnarin.jpg',
     department: linkDept(4),
   },
   {
@@ -283,7 +283,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសវិទ្យុសាស្ត្រ និងរូបភាពវេជ្ជសាស្ត្រ',
     departmentId: 3,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/dr kong reasmey.jpg',
     department: linkDept(3),
   },
   {
@@ -320,7 +320,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសជំងឺថ្លើម និងប្រព័ន្ធរំលាយអាហារ',
     departmentId: 12,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/dr vong vatanak.jpg',
     department: linkDept(12),
   },
   {
@@ -333,7 +333,7 @@ export const doctors: Doctor[] = [
     skillKm: 'គ្រូពេទ្យព្យាបាលជំងឺទូទៅ',
     departmentId: 10,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/Dr. Meas Thida.jpg',
     department: linkDept(10),
   },
   {
