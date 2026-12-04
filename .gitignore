@@ -10,3 +10,5 @@ backend/dist/
 *.db
 *.db-journal
 *.tsbuildinfo
+.vercel
+.env*

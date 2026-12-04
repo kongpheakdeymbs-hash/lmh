@@ -151,9 +151,9 @@ export const departments: Department[] = [
     occupancy: 0,
     status: 'open',
     description:
-      'Dispenses medications, provides medication counseling, and manages pharmaceutical supplies to ensure safe drug therapy.',
+      'Committed to providing safe, effective, and high-quality medications alongside ethical, professional counseling.\nYour health is our priority.',
     descKm:
-      'ចែកចាយ និងផ្តល់ថ្នាំពេទ្យ ប្រឹក្សាយោបល់អំពីរបៀបប្រើប្រាស់ថ្នាំ និងធានានូវសុវត្ថិភាពខ្ពស់ក្នុងការប្រើប្រាស់ឱសថ។',
+      'ការផ្តល់ជូនឱសថមានគុណភាព ប្រសិទ្ធភាព និងសុវត្ថិភាព ព្រមទាំងការប្រឹក្សាយោបល់ប្រកបដោយក្រមសីលធម៌វិជ្ជាជីវៈ\nសុខភាពរបស់អ្នកគឺជាអាទិភាពរបស់យើង',
     image: '/image/departments/pharmacy.jpg',
   },
   {
