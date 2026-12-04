@@ -257,7 +257,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសសម្ភព និងរោគស្ត្រី',
     departmentId: 8,
     status: 'active',
-    image: '/image/dr.penh sakdo.jpg',
+    image: '/image/dr sokban.jpg',
     department: linkDept(8),
   },
   {

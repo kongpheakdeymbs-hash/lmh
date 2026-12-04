@@ -5,24 +5,6 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { EmptyState } from '../components/EmptyState';
 import { Building2, Globe2, GraduationCap } from 'lucide-react';
 
-const getPartnerTypeLabel = (type: string, isKhmer: boolean) => {
-  const map: Record<string, { en: string; km: string }> = {
-    'UN Agency': { en: 'UN Agency', km: 'អង្គភាពអន្តរជាតិ' },
-    'Medical Organization': { en: 'Medical Organization', km: 'អង្គការពេទ្យ' },
-    'Volunteer Program': { en: 'Volunteer Program', km: 'កម្មវិធីស្ម័គ្រចិត្ត' },
-    Donation: { en: 'Donation', km: 'ការបរិច្ចាគ' },
-    'Cancer Institute': { en: 'Cancer Institute', km: 'វិទ្យាស្ថានជំងឺមហារីក' },
-    'Cancer Hospital': { en: 'Cancer Hospital', km: 'មន្ទីរពេទ្យជំងឺមហារីក' },
-    Hospital: { en: 'Hospital', km: 'មន្ទីរពេទ្យ' },
-    Organization: { en: 'Organization', km: 'អង្គការ' },
-    Academic: { en: 'Academic', km: 'សិក្សា' },
-    'Medical School': { en: 'Medical School', km: 'វិទ្យាស្ថានវេជ្ជសាស្ត្រ' },
-  };
-
-  const value = map[type] ?? { en: type, km: type };
-  return isKhmer ? value.km : value.en;
-};
-
 const getCountryLabel = (country: string, isKhmer: boolean) => {
   const map: Record<string, { en: string; km: string }> = {
     Cambodia: { en: 'Cambodia', km: 'កម្ពុជា' },
@@ -47,7 +29,7 @@ export const PartnershipsPage: React.FC = () => {
   const internationalPartners = data.filter((part) => part.country !== 'Cambodia');
 
   const renderCard = (part: Partnership) => {
-    // Partner names stay in English; only descriptions translate to Khmer.
+    // Partner names stay in English.
     return (
     <div
       key={part.id}
@@ -61,12 +43,9 @@ export const PartnershipsPage: React.FC = () => {
             <span className="text-2xl">{part.icon || '🏥'}</span>
           )}
         </div>
-        <span className="rounded-full bg-[#0F4C8A]/8 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#0F4C8A]">
-          {getPartnerTypeLabel(part.type, isKhmer)}
-        </span>
       </div>
 
-      <div className="mb-3">
+      <div>
         <h3 className="text-lg font-bold text-[#0B1D2E] group-hover:text-[#0F4C8A]">
           {part.name}
         </h3>
@@ -74,10 +53,6 @@ export const PartnershipsPage: React.FC = () => {
           {getCountryLabel(part.country, isKhmer)}
         </p>
       </div>
-
-      <p className="text-sm leading-7 text-slate-600">
-        {isKhmer && part.descKm ? part.descKm : part.description}
-      </p>
     </div>
     );
   };
@@ -94,8 +69,8 @@ export const PartnershipsPage: React.FC = () => {
         </h1>
         <p className="text-sm text-slate-600">
           {isKhmer
-            ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ សហការជាមួយស្ថាប័នសាធារណៈ សាកលវិទ្យាល័យ និងអង្គការអន្តរជាតិ ដើម្បីបង្កើនគុណភាពសុខភាព និងការអប់រំវេជ្ជសាស្ត្រ'
-            : 'Luang Mè Hospital collaborates with academic institutions, healthcare organizations, and international partners to advance quality care and medical education.'}
+            ? 'មន្ទីរពេទ្យថ្នាក់ជាតិឯកទេសព្យាបាលជំងឺមហារីក'
+            : 'The National Cancer Hospital'}
         </p>
       </div>
 
