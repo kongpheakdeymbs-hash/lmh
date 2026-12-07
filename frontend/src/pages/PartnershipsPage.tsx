@@ -46,7 +46,7 @@ export const PartnershipsPage: React.FC = () => {
       </div>
 
       <div>
-        <h3 className="text-lg font-bold text-[#0B1D2E] group-hover:text-[#0F4C8A]">
+        <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A]">
           {part.name}
         </h3>
         <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-slate-500">
@@ -64,7 +64,7 @@ export const PartnershipsPage: React.FC = () => {
           <Building2 className="h-3.5 w-3.5" />
           {isKhmer ? 'ដៃគូកិច្ចសហប្រតិបត្តិការទាំងអស់' : 'Our Partnerships'}
         </div>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'កិច្ចសហប្រតិបត្តិការក្នុង និងអន្តរជាតិ' : 'National and International Partnerships'}
         </h1>
         <p className="text-sm text-slate-600">
@@ -83,7 +83,7 @@ export const PartnershipsPage: React.FC = () => {
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0F4C8A]/10 text-[#0F4C8A]">
                 <GraduationCap className="h-5 w-5" />
               </div>
-              <h2 className="text-2xl font-bold text-[#0B1D2E]">
+              <h2 className="text-2xl font-bold text-[#0F4C8A]">
                 {isKhmer ? 'ដៃគូក្នុង​ជាតិ' : 'National Partnerships'}
               </h2>
             </div>
@@ -98,7 +98,7 @@ export const PartnershipsPage: React.FC = () => {
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0F4C8A]/10 text-[#0F4C8A]">
                 <Globe2 className="h-5 w-5" />
               </div>
-              <h2 className="text-2xl font-bold text-[#0B1D2E]">
+              <h2 className="text-2xl font-bold text-[#0F4C8A]">
                 {isKhmer ? 'កិច្ចសហប្រតិបត្តិការអន្តរជាតិ' : 'International Partnerships'}
               </h2>
             </div>

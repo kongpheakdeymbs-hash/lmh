@@ -14,7 +14,9 @@ import {
   Microscope,
   HeartPulse,
   HeartHandshake,
+  MapPin,
 } from 'lucide-react';
+import { ElasticText } from '../components/ElasticText';
 
 const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
   <svg
@@ -35,12 +37,10 @@ const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 );
 
 const heroSlides = [
-  '/image/cover.JPG',
-  '/image/cover1.JPG',
+  '/image/cover3.jpg',
   '/image/news/new11.jpg',
   '/image/news/linac.jpg',
     '/image/news/new20.jpg',
-  '/image/cover2.JPG',
 ];
 
 const HERO_INTERVAL = 6000;
@@ -139,7 +139,7 @@ export const HomePage: React.FC = () => {
         ? 'ការផ្តល់ជូនឱសថមានគុណភាព ប្រសិទ្ធភាព និងសុវត្ថិភាព ព្រមទាំងការប្រឹក្សាយោបល់ប្រកបដោយក្រមសីលធម៌វិជ្ជាជីវៈ\nសុខភាពរបស់អ្នកគឺជាអាទិភាពរបស់យើង'
         : 'Committed to providing safe, effective, and high-quality medications alongside ethical, professional counseling.\nYour health is our priority.',
       icon: Pill,
-      color: 'bg-[#F5F6F8] text-[#1E293B] border-[#E2E8F0]',
+      color: 'bg-[#F5F6F8] text-[#0F4C8A] border-[#E2E8F0]',
     },
     {
       title: isKhmer ? 'ផ្នែកអង់ដូស្គូពី' : 'Endoscopy Department',
@@ -188,8 +188,18 @@ export const HomePage: React.FC = () => {
                 }`}
                 style={isKhmer ? { wordSpacing: '0.1em', letterSpacing: '0.01em' } : undefined}
               >
-                <span className="block">{isKhmer ? 'មន្ទីរពេទ្យថ្នាក់ជាតិ' : 'The National'}</span>
-                <span className="mt-3 block">{isKhmer ? 'ឯកទេសព្យាបាលជំងឺមហារីក' : 'Cancer Hospital'}</span>
+                <ElasticText
+                  key={`l1-${isKhmer}`}
+                  className="block"
+                  text={isKhmer ? 'មន្ទីរពេទ្យថ្នាក់ជាតិ' : 'The National'}
+                  delay={0.1}
+                />
+                <ElasticText
+                  key={`l2-${isKhmer}`}
+                  className="mt-3 block"
+                  text={isKhmer ? 'ឯកទេសព្យាបាលជំងឺមហារីក' : 'Cancer Hospital'}
+                  delay={isKhmer ? 0.35 : 0.7}
+                />
               </h1>
 
               {/* Call-to-action buttons */}
@@ -228,11 +238,35 @@ export const HomePage: React.FC = () => {
             ))}
           </div>
         </div>
+
+        {/* Running text (ticker) under the cover */}
+        <div className="relative z-10 overflow-hidden border-t border-white/20 bg-[#0F4C8A] text-white">
+          <div className="marquee-track flex w-max">
+            {[0, 1].map((copy) => (
+              <div
+                key={copy}
+                aria-hidden={copy === 1}
+                className={`flex shrink-0 items-center gap-10 py-2.5 pr-10 text-sm sm:text-base ${
+                  isKhmer ? 'font-khmer' : 'font-medium'
+                }`}
+              >
+                {[0, 1, 2].map((i) => (
+                  <span key={i} className="inline-flex items-center gap-2 whitespace-nowrap">
+                    <MapPin className="h-4 w-4 shrink-0 text-sky-200" />
+                    {isKhmer
+                      ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ មានទីតាំងមន្ទីរពេទ្យ៖ វិថី អ៊ុង ប៉ូគុណ (109), សង្កាត់ព្រៃសរ, ខណ្ឌដង្កោ, រាជធានីភ្នំពេញ'
+                      : 'Luang Mè Hospital is located at: Ung Pokun Boulevard (109), Prey Sar Commune, Dangkao District, Phnom Penh'}
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
       {/* Featured Medical Services */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="text-center space-y-3 max-w-2xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1D2E] font-serif">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#0F4C8A] font-serif">
             {isKhmer ? 'ផ្នែកនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Department of Luang Mè hospital'}
           </h2>
           <div className="mx-auto h-1 w-12 rounded-full bg-[#0F4C8A]/80" />
@@ -264,7 +298,7 @@ export const HomePage: React.FC = () => {
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center border ${dept.color}`}>
                     <IconComp className="w-6 h-6" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#0B1D2E] group-hover:text-[#0F4C8A] transition-colors">
+                  <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">{dept.desc}</p>
@@ -285,7 +319,7 @@ export const HomePage: React.FC = () => {
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="text-center space-y-3 max-w-2xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1D2E] font-serif">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#0F4C8A] font-serif">
             {isKhmer ? 'ថ្នាក់ដឹកនាំនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Our Leadership Board'}
           </h2>
           <div className="mx-auto h-1 w-12 rounded-full bg-[#0F4C8A]/80" />
@@ -380,7 +414,7 @@ export const HomePage: React.FC = () => {
                     />
                   </div>
                   <div className="flex flex-1 flex-col items-center px-4 pt-5 pb-6 text-center">
-                    <h3 className={`flex min-h-[2.75rem] items-center justify-center font-bold leading-snug text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isLead ? 'text-lg' : 'text-base'}`}>
+                    <h3 className={`flex min-h-[2.75rem] items-center justify-center font-bold leading-snug text-[#0F4C8A] transition-colors group-hover:text-[#0F4C8A] ${isLead ? 'text-lg' : 'text-base'}`}>
                       <span>{title}</span>
                     </h3>
                     <div className="my-3 h-px w-10 bg-slate-200" />
@@ -411,7 +445,7 @@ export const HomePage: React.FC = () => {
                   <div className="text-xs font-bold uppercase tracking-[0.18em] text-[#0F4C8A] mb-2">
                     {isKhmer ? 'ទីតាំង' : 'Location'}
                   </div>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0B1D2E] font-sans leading-tight">
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0F4C8A] font-sans leading-tight">
                     {isKhmer ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Luang Mè Hospital'}
                   </h3>
                 </div>

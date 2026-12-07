@@ -27,7 +27,7 @@ export const Button: React.FC<ButtonProps> = ({
     primary: 'bg-gradient-to-r from-[#0f4c8a] via-[#1669bb] to-[#1d8fe8] text-white hover:brightness-110 focus:ring-[#1d8fe8] shadow-[0_10px_25px_rgba(29,143,232,0.25)] hover:shadow-[0_12px_28px_rgba(29,143,232,0.32)]',
     secondary: 'bg-[#ebf7ff] text-[#0c2d54] hover:bg-[#dfefff] focus:ring-sky-300',
     outline: 'border border-sky-200 text-[#0c2d54] bg-white hover:bg-sky-50 focus:ring-sky-300',
-    ghost: 'text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:ring-slate-300',
+    ghost: 'text-slate-600 hover:text-[#0F4C8A] hover:bg-slate-100 focus:ring-slate-300',
     danger: 'bg-red-600 text-white hover:bg-red-700 focus:ring-red-500 shadow-sm',
   };
 

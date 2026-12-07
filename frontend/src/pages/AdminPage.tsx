@@ -281,7 +281,7 @@ export const AdminPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#F4F7FA] flex flex-col">
       {/* Top Admin Header */}
-      <header className="bg-[#0B1D2E] text-white py-4 px-6 shadow-md flex items-center justify-between">
+      <header className="bg-[#0F4C8A] text-white py-4 px-6 shadow-md flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="w-11 h-11 overflow-hidden flex items-center justify-center">
             <HospitalLogo className="w-full h-full object-contain" />
@@ -419,7 +419,7 @@ export const AdminPage: React.FC = () => {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="glass rounded-2xl p-5 space-y-1">
                   <div className="text-xs text-slate-500 font-semibold">Total Appointments</div>
-                  <div className="text-2xl font-bold text-[#0B1D2E]">{dashboardData?.metrics?.totalPatients || 0}</div>
+                  <div className="text-2xl font-bold text-[#0F4C8A]">{dashboardData?.metrics?.totalPatients || 0}</div>
                 </div>
                 <div className="glass rounded-2xl p-5 space-y-1">
                   <div className="text-xs text-slate-500 font-semibold">Active Doctors</div>
@@ -437,11 +437,11 @@ export const AdminPage: React.FC = () => {
 
               {/* Department Occupancy Status */}
               <div className="glass rounded-3xl p-6 space-y-4">
-                <h3 className="text-base font-bold text-[#0B1D2E]">Department Bed Capacity & Occupancy</h3>
+                <h3 className="text-base font-bold text-[#0F4C8A]">Department Bed Capacity & Occupancy</h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {dashboardData?.departments?.map((dept: Department) => (
                     <div key={dept.id} className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-                      <div className="flex justify-between items-center text-xs font-bold text-[#0B1D2E]">
+                      <div className="flex justify-between items-center text-xs font-bold text-[#0F4C8A]">
                         <span>{dept.name}</span>
                         <span>{dept.occupancy}%</span>
                       </div>
@@ -462,7 +462,7 @@ export const AdminPage: React.FC = () => {
           {activeTab === 'appointments' && (
             <div className="glass rounded-3xl p-6 space-y-6">
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-                <h3 className="text-lg font-bold text-[#0B1D2E]">Appointments Manager</h3>
+                <h3 className="text-lg font-bold text-[#0F4C8A]">Appointments Manager</h3>
                 <div className="flex items-center gap-3 w-full sm:w-auto">
                   <Search value={apptSearch} onChange={setApptSearch} placeholder="Search patient..." />
                   <select
@@ -499,11 +499,11 @@ export const AdminPage: React.FC = () => {
                       {apptData.items.map((appt) => (
                         <tr key={appt.id} className="hover:bg-slate-50/50">
                           <td className="p-3">
-                            <div className="font-bold text-[#0B1D2E]">{appt.patientName}</div>
+                            <div className="font-bold text-[#0F4C8A]">{appt.patientName}</div>
                             <div className="text-slate-400">{appt.patientPhone}</div>
                           </td>
                           <td className="p-3">
-                            <div className="font-medium text-slate-800">{appt.doctor?.name || 'Any Available'}</div>
+                            <div className="font-medium text-[#0F4C8A]">{appt.doctor?.name || 'Any Available'}</div>
                             <div className="text-slate-400">{appt.department?.name}</div>
                           </td>
                           <td className="p-3 font-medium text-slate-700">
@@ -552,7 +552,7 @@ export const AdminPage: React.FC = () => {
           {activeTab === 'doctors' && (
             <div className="glass rounded-3xl p-6 space-y-6">
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-                <h3 className="text-lg font-bold text-[#0B1D2E]">Doctor Records Manager</h3>
+                <h3 className="text-lg font-bold text-[#0F4C8A]">Doctor Records Manager</h3>
                 <Button
                   onClick={() => {
                     setEditingDoc(null);
@@ -585,7 +585,7 @@ export const AdminPage: React.FC = () => {
                     <tbody className="divide-y divide-slate-100">
                       {docData.items.map((doc) => (
                         <tr key={doc.id} className="hover:bg-slate-50/50">
-                          <td className="p-3 font-bold text-[#0B1D2E] flex items-center gap-3">
+                          <td className="p-3 font-bold text-[#0F4C8A] flex items-center gap-3">
                             <img
                               src={getDoctorImage(doc)}
                               alt=""
@@ -631,11 +631,11 @@ export const AdminPage: React.FC = () => {
           {/* TAB 4: DEPARTMENTS */}
           {activeTab === 'departments' && (
             <div className="glass rounded-3xl p-6 space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">Departments Overview</h3>
+              <h3 className="text-lg font-bold text-[#0F4C8A]">Departments Overview</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {deptsData?.map((dept) => (
                   <div key={dept.id} className="p-4 rounded-2xl border border-slate-100 bg-slate-50 space-y-2">
-                    <div className="flex justify-between items-center font-bold text-sm text-[#0B1D2E]">
+                    <div className="flex justify-between items-center font-bold text-sm text-[#0F4C8A]">
                       <span>{dept.name}</span>
                       <Badge variant="info">{dept.beds} Beds</Badge>
                     </div>
@@ -649,7 +649,7 @@ export const AdminPage: React.FC = () => {
           {/* TAB 5: BEDS */}
           {activeTab === 'beds' && (
             <div className="glass rounded-3xl p-6 space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">Ward Bed Occupancy Manager</h3>
+              <h3 className="text-lg font-bold text-[#0F4C8A]">Ward Bed Occupancy Manager</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {bedsData?.items.map((bed) => (
                   <div
@@ -680,13 +680,13 @@ export const AdminPage: React.FC = () => {
           {/* TAB 6: INQUIRIES */}
           {activeTab === 'inquiries' && (
             <div className="glass rounded-3xl p-6 space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">Contact Inquiries Inbox</h3>
+              <h3 className="text-lg font-bold text-[#0F4C8A]">Contact Inquiries Inbox</h3>
               <div className="divide-y divide-slate-100">
                 {inquiriesData?.map((inq) => (
                   <div key={inq.id} className="py-4 space-y-2">
                     <div className="flex justify-between items-start">
                       <div>
-                        <span className="font-bold text-sm text-[#0B1D2E]">{inq.name}</span>
+                        <span className="font-bold text-sm text-[#0F4C8A]">{inq.name}</span>
                         <span className="text-xs text-slate-400 ml-2">({inq.email})</span>
                         <div className="text-xs font-semibold text-[#0F4C8A] mt-0.5">{inq.subject}</div>
                       </div>
@@ -721,7 +721,7 @@ export const AdminPage: React.FC = () => {
           {/* TAB 7: USERS */}
           {activeTab === 'users' && (
             <div className="glass rounded-3xl p-6 space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">User Accounts & Roles</h3>
+              <h3 className="text-lg font-bold text-[#0F4C8A]">User Accounts & Roles</h3>
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs">
                   <thead className="bg-slate-50 border-b">
@@ -750,7 +750,7 @@ export const AdminPage: React.FC = () => {
           {/* TAB 8: AUDIT LOGS */}
           {activeTab === 'audit' && (
             <div className="glass rounded-3xl p-6 space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">System Audit Trail</h3>
+              <h3 className="text-lg font-bold text-[#0F4C8A]">System Audit Trail</h3>
               <div className="space-y-2 text-xs">
                 {auditData?.map((log) => (
                   <div key={log.id} className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex justify-between">

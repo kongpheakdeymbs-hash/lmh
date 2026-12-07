@@ -81,7 +81,7 @@ export const DoctorsPage: React.FC = () => {
     <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10 ${isKhmer ? 'doctors-km' : ''}`}>
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'ក្រុមគ្រូពេទ្យ និងវេជ្ជបណ្ឌិតឯកទេស' : 'Medical Specialists and Doctors'}
         </h1>
       </div>
@@ -145,7 +145,7 @@ export const DoctorsPage: React.FC = () => {
                       className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                     {doc.department && (
-                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1D2E]/80 via-[#0B1D2E]/30 to-transparent px-5 pb-4 pt-12">
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0F4C8A]/80 via-[#0F4C8A]/30 to-transparent px-5 pb-4 pt-12">
                         <span className={`inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/15 px-3 py-1 text-xs font-semibold text-white shadow-lg shadow-black/10 backdrop-blur-md ${isKhmer ? 'font-khmer' : ''}`}>
                           <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-white" />
                           {isKhmer && doc.department.nameKm ? doc.department.nameKm : doc.department.name}
@@ -156,7 +156,7 @@ export const DoctorsPage: React.FC = () => {
 
                   {/* Doctor info */}
                   <div className="flex flex-1 flex-col px-6 py-6 text-center">
-                    <h3 className={`text-xl font-bold text-[#0B1D2E] transition-colors group-hover:text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
+                    <h3 className={`text-xl font-bold text-[#0F4C8A] transition-colors group-hover:text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
                       {isKhmer && doc.nameKm ? doc.nameKm : doc.name.replace(/^Dr\.\s*/, 'Dr. Specialist ')}
                     </h3>
                     <p className={`mt-2 text-sm font-medium leading-relaxed text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>

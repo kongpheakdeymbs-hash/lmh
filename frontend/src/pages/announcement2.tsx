@@ -95,7 +95,7 @@ export const AnnouncementPageTwo: React.FC = () => {
 
       <div className="khmer-news-body max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
         <div className="mb-6 flex items-center gap-3 text-sm text-slate-600">
-          <Link to="/news" className="inline-flex items-center gap-2 font-medium text-[#0F4C8A] hover:text-[#0B1D2E]">
+          <Link to="/news" className="inline-flex items-center gap-2 font-medium text-[#0F4C8A] hover:text-[#1D69C4]">
             <ArrowLeft className="h-4 w-4" />
             {isKhmer ? 'ត្រឡប់ទៅព័ត៌មាន' : 'Back to News'}
           </Link>
@@ -135,7 +135,7 @@ export const AnnouncementPageTwo: React.FC = () => {
                 </span>
               </div>
 
-              <h1 className="khmer-news-title text-3xl font-bold leading-tight text-[#0B1D2E] md:text-[2.5rem]">
+              <h1 className="khmer-news-title text-3xl font-bold leading-tight text-[#0F4C8A] md:text-[2.5rem]">
                 {headline}
               </h1>
 
@@ -176,7 +176,7 @@ export const AnnouncementPageTwo: React.FC = () => {
 
               <div className="mt-10">
                 <div className="mb-5 flex items-center justify-between gap-4">
-                  <h2 className="khmer-news-title text-2xl font-bold text-[#0B1D2E]">
+                  <h2 className="khmer-news-title text-2xl font-bold text-[#0F4C8A]">
                     {isKhmer ? 'រូបថតនំរី' : 'Gallery'}
                   </h2>
                   <span className="text-sm text-slate-500">{gallery.length} photos</span>

@@ -171,11 +171,11 @@ export const NewsPage: React.FC = () => {
         }
       `}
       </style>
-      <div className="min-h-screen bg-[#f8fafc] text-slate-900">
+      <div className="min-h-screen bg-[#f8fafc] text-[#0F4C8A]">
         <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
           <div className="mb-6 flex items-center gap-3">
             <span className="inline-block h-7 w-1.5 rounded-full bg-[#1e3a8a]" />
-            <h1 className="k-header text-3xl font-bold text-slate-900 sm:text-4xl">
+            <h1 className="k-header text-3xl font-bold text-[#0F4C8A] sm:text-4xl">
               {isKhmer ? 'ព័ត៌មានទូទៅ' : 'News & Updates'}{' '}
               <span className="k-latin text-base font-semibold tracking-[0.12em] text-[#1e3a8a]">
                 {isKhmer ? '| News & Updates' : '| ព័ត៌មានទូទៅ'}
@@ -248,7 +248,7 @@ export const NewsPage: React.FC = () => {
                         <span>{article.date}</span>
                       </div>
 
-                      <h2 className="k-header line-clamp-2 text-lg font-bold leading-snug text-slate-900">
+                      <h2 className="k-header line-clamp-2 text-lg font-bold leading-snug text-[#0F4C8A]">
                         {isKhmer ? article.title : article.titleEn ?? article.title}
                       </h2>
                       <p className="line-clamp-2 mt-3 text-sm leading-6 text-slate-500">

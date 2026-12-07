@@ -94,7 +94,7 @@ export const MedicalActivityPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <h1 className={`text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] ${isKhmer ? 'font-khmer' : 'font-serif'}`}>
+        <h1 className={`text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] ${isKhmer ? 'font-khmer' : 'font-serif'}`}>
           {isKhmer ? 'សកម្មភាពវេជ្ជសាស្ត្រ' : 'Medical Activity'}
         </h1>
         <p className={`text-sm text-slate-600 ${isKhmer ? 'font-khmer' : ''}`}>
@@ -132,7 +132,7 @@ export const MedicalActivityPage: React.FC = () => {
                 </span>
               </div>
               <h2
-                className={`text-xl sm:text-2xl font-bold text-[#0B1D2E] leading-snug ${isKhmer ? 'font-khmer' : ''}`}
+                className={`text-xl sm:text-2xl font-bold text-[#0F4C8A] leading-snug ${isKhmer ? 'font-khmer' : ''}`}
               >
                 {isKhmer ? a.titleKm : a.title}
               </h2>

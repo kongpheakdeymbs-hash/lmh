@@ -11,13 +11,13 @@ const departmentImageMap: Record<string, string> = {
   OPD: '/image/departments/opd.jpg',
   EMERGENCY: '/image/departments/ED.JPG',
   RADIOLOGY: '/image/departments/Radiology.JPG',
-  ONCOLOGY: '/image/departments/linac1.jpg',
+  ONCOLOGY: '/image/departments/oncology.jpg',
   LAB: '/image/departments/lab.JPG',
   ANESTHESIA: '/image/departments/recovery-room.jpg',
   GYNECOLOGY: '/image/departments/gynecology.png',
   SURGERY: '/image/departments/surgical-1.jpg',
   ICU: '/image/departments/ICU.jpg',
-  PHARMACY: '/image/departments/pharmacy1.JPG',
+  PHARMACY: '/image/departments/pharmacy1.jpg',
   SOCIAL_SERVICES: '/image/departments/Nssf.jpg',
   ENDOSCOPY: '/image/departments/endoscpy.jpg',
   REHABILITATION: '/image/departments/ICU.jpg',
@@ -89,7 +89,7 @@ export const DepartmentsPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'ផ្នែកព្យាបាលទាំងអស់' : 'Medical Departments'}
         </h1>
         <p className="text-sm text-slate-600">
@@ -140,7 +140,7 @@ export const DepartmentsPage: React.FC = () => {
               </div>
               <div className="p-6 space-y-4 flex-1">
                 <div>
-                  <h3 className="text-lg font-bold text-[#0B1D2E] group-hover:text-[#0F4C8A] transition-colors">
+                  <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {getDepartmentName(dept, isKhmer)}
                   </h3>
                   {dept.head && (

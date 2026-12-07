@@ -27,7 +27,7 @@ export const DeleteConfirmDialog: React.FC<DeleteConfirmDialogProps> = ({
           <AlertTriangle className="w-6 h-6" />
         </div>
         <div className="space-y-1">
-          <h3 className="text-lg font-bold text-[#0B1D2E]">{title}</h3>
+          <h3 className="text-lg font-bold text-[#0F4C8A]">{title}</h3>
           <p className="text-sm text-slate-600">{description}</p>
         </div>
         <div className="flex items-center gap-3 w-full mt-4">

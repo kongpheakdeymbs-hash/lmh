@@ -145,7 +145,7 @@ export const AboutPage: React.FC = () => {
           <img src="/image/logo.png" alt="Luang Mè Hospital logo" className="h-20 w-20 object-contain drop-shadow-sm" />
         </div>
 
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'អំពី មន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'About Luang Mè Hospital'}
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -158,7 +158,7 @@ export const AboutPage: React.FC = () => {
       <section className="space-y-6">
         <div className="flex items-center gap-3">
           <CalendarRange className="w-6 h-6 text-[#0F4C8A]" />
-          <h2 className="text-2xl font-bold text-[#0B1D2E]">
+          <h2 className="text-2xl font-bold text-[#0F4C8A]">
             {isKhmer ? 'ទិដ្ឋភាពទូទៅ និងប្រវត្តិ' : 'Overview & History'}
           </h2>
         </div>
@@ -167,7 +167,7 @@ export const AboutPage: React.FC = () => {
           {historyTimeline.map((item) => (
             <div key={item.year} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
               <div className="text-sm font-bold uppercase tracking-[0.12em] text-[#0F4C8A]">{item.year}</div>
-              <h3 className="mt-3 text-xl font-bold text-[#0B1D2E]">{item.title}</h3>
+              <h3 className="mt-3 text-xl font-bold text-[#0F4C8A]">{item.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.description}</p>
             </div>
           ))}
@@ -177,14 +177,14 @@ export const AboutPage: React.FC = () => {
       <section className="rounded-3xl border border-white/70 bg-white/30 p-8 shadow-lg shadow-slate-300/30 ring-1 ring-slate-900/5 backdrop-blur-md">
         <div className="mb-6 flex items-center gap-3">
           <Building2 className="w-6 h-6 text-[#0F4C8A]" />
-          <h2 className="text-2xl font-bold text-[#0B1D2E]">
+          <h2 className="text-2xl font-bold text-[#0F4C8A]">
             {isKhmer ? 'ភាពជាដៃគូ' : 'Partnerships'}
           </h2>
         </div>
 
         <div className="space-y-8">
           <div>
-            <h3 className="mb-4 text-lg font-bold text-[#0B1D2E]">
+            <h3 className="mb-4 text-lg font-bold text-[#0F4C8A]">
               {isKhmer ? 'កិច្ចសហប្រតិបត្តិជាតិ' : 'National MoUs'}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -193,7 +193,7 @@ export const AboutPage: React.FC = () => {
                   <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
                     <div className="min-w-0">
-                      <div className="text-sm font-bold leading-snug text-[#0B1D2E]">{isKhmer ? partner.nameKm : partner.name}</div>
+                      <div className="text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
                     </div>
                   </div>
                 </div>
@@ -202,7 +202,7 @@ export const AboutPage: React.FC = () => {
           </div>
 
           <div>
-            <h3 className="mb-4 text-lg font-bold text-[#0B1D2E]">
+            <h3 className="mb-4 text-lg font-bold text-[#0F4C8A]">
               {isKhmer ? 'កិច្ចសហប្រតិបត្តិការអន្តរជាតិ' : 'International Partnerships'}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
@@ -210,7 +210,7 @@ export const AboutPage: React.FC = () => {
                 <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
                   <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
-                    <div className="min-w-0 text-sm font-bold leading-snug text-[#0B1D2E]">{isKhmer ? partner.nameKm : partner.name}</div>
+                    <div className="min-w-0 text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
                   </div>
                 </div>
               ))}

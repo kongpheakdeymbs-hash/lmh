@@ -24,9 +24,9 @@ export const Pagination: React.FC<PaginationProps> = ({
   return (
     <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-3 px-4 bg-white border-t border-slate-100 text-sm">
       <p className="text-slate-500">
-        Showing <span className="font-semibold text-slate-800">{startIdx}</span> to{' '}
-        <span className="font-semibold text-slate-800">{endIdx}</span> of{' '}
-        <span className="font-semibold text-slate-800">{total}</span> results
+        Showing <span className="font-semibold text-[#0F4C8A]">{startIdx}</span> to{' '}
+        <span className="font-semibold text-[#0F4C8A]">{endIdx}</span> of{' '}
+        <span className="font-semibold text-[#0F4C8A]">{total}</span> results
       </p>
 
       <div className="flex items-center gap-1.5">

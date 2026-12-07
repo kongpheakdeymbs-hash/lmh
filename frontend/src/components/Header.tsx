@@ -24,14 +24,14 @@ export const Header: React.FC = () => {
   ];
 
   return (
-    <header className="glass-nav sticky top-0 z-40 text-slate-800">
+    <header className="glass-nav sticky top-0 z-40 text-[#0F4C8A]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Brand Logo */}
         <Link to="/" className="flex items-center gap-3 group">
           <div className="flex h-12 w-12 items-center justify-center overflow-hidden">
             <HospitalLogo className="h-full w-full object-contain" />
           </div>
-          <div className="leading-tight text-slate-800">
+          <div className="leading-tight text-[#0F4C8A]">
             {isKhmer ? (
               <div className="text-lg sm:text-2xl font-bold leading-normal whitespace-nowrap font-khmer">
                 មន្ទីរពេទ្យ ហ្លួង ម៉ែ
@@ -53,7 +53,7 @@ export const Header: React.FC = () => {
               className={`px-3 py-2 rounded-xl text-sm font-medium transition-all ${
                 isActive(item.path)
                   ? 'bg-[#0f4c8a] text-white shadow-sm font-semibold'
-                  : 'text-slate-700 hover:text-slate-900 hover:bg-white/60'
+                  : 'text-slate-700 hover:text-[#0F4C8A] hover:bg-white/60'
               }`}
             >
               {isKhmer ? item.labelKm : item.label}
@@ -66,7 +66,7 @@ export const Header: React.FC = () => {
             <button
               onClick={() => setLang('en')}
               className={`px-2 py-0.5 rounded font-medium transition-colors ${
-                lang === 'en' ? 'bg-[#0f4c8a] text-white' : 'text-slate-600 hover:text-slate-900'
+                lang === 'en' ? 'bg-[#0f4c8a] text-white' : 'text-slate-600 hover:text-[#0F4C8A]'
               }`}
             >
               EN
@@ -74,7 +74,7 @@ export const Header: React.FC = () => {
             <button
               onClick={() => setLang('km')}
               className={`px-2 py-0.5 rounded font-medium transition-colors ${
-                lang === 'km' ? 'bg-[#0f4c8a] text-white' : 'text-slate-600 hover:text-slate-900'
+                lang === 'km' ? 'bg-[#0f4c8a] text-white' : 'text-slate-600 hover:text-[#0F4C8A]'
               }`}
             >
               ខ្មែរ
@@ -92,7 +92,7 @@ export const Header: React.FC = () => {
               </Link>
               <button
                 onClick={() => logout()}
-                className="flex items-center gap-1 text-xs text-slate-600 hover:text-slate-900 transition-colors"
+                className="flex items-center gap-1 text-xs text-slate-600 hover:text-[#0F4C8A] transition-colors"
               >
                 <LogOut className="w-3.5 h-3.5" />
                 {isKhmer ? 'ចាកចេញ' : 'Logout'}
@@ -104,7 +104,7 @@ export const Header: React.FC = () => {
         {/* Mobile Hamburger Toggle */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 text-slate-700 hover:text-slate-900 focus:outline-none"
+          className="lg:hidden p-2 text-slate-700 hover:text-[#0F4C8A] focus:outline-none"
         >
           {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>

@@ -22,7 +22,7 @@ const LayoutWrapper: React.FC = () => {
   const isAdminPage = location.pathname.startsWith('/admin');
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-b from-[#edf7ff] via-[#f6fbff] to-white font-sans antialiased text-[#0B1D2E]">
+    <div className="min-h-screen flex flex-col bg-gradient-to-b from-[#edf7ff] via-[#f6fbff] to-white font-sans antialiased text-[#0F4C8A]">
       {!isAdminPage && <Header />}
       <main className="flex-1">
         <AppRoutes />

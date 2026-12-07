@@ -48,7 +48,7 @@ export const OutpatientPage: React.FC = () => {
             </p>
 
             <h1
-              className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-[#0B1D2E] ${
+              className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-[#0F4C8A] ${
                 isKhmer ? 'font-khmer' : 'uppercase'
               }`}
             >
@@ -106,13 +106,13 @@ export const OutpatientPage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center max-w-7xl mx-auto px-6 py-14">
           {/* Left — list */}
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-[#0B1D2E]">
+            <h3 className="text-2xl font-bold text-[#0F4C8A]">
               <span className="font-khmer block">សេវាកម្មសំខាន់ៗដែលយើងផ្តល់ជូន៖</span>
               <span className="block text-base font-semibold text-slate-500 mt-1">
                 The key services we provide:
               </span>
             </h3>
-            <ul className="list-disc pl-6 text-gray-800 text-lg font-medium space-y-4">
+            <ul className="list-disc pl-6 text-[#0F4C8A] text-lg font-medium space-y-4">
               {services.map((service) => (
                 <li key={service.en}>
                   <span className="font-khmer block">{service.km}</span>
@@ -141,7 +141,7 @@ export const OutpatientPage: React.FC = () => {
           type="button"
           onClick={scrollToTop}
           aria-label={isKhmer ? 'ទៅកំពូល' : 'Scroll to top'}
-          className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-xl bg-[#0F4C8A] text-white shadow-lg flex items-center justify-center hover:bg-[#0B1D2E] transition-colors"
+          className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-xl bg-[#0F4C8A] text-white shadow-lg flex items-center justify-center hover:bg-[#0D3F75] transition-colors"
         >
           <ArrowUp className="w-5 h-5" />
         </button>

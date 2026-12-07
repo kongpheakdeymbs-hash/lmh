@@ -53,7 +53,7 @@ export const AnnouncementPageFour: React.FC = () => {
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-12">
       <Link
         to="/news"
-        className="glass glass-hover mb-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-[#0F4C8A] hover:text-[#0B1D2E]"
+        className="glass glass-hover mb-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-[#0F4C8A] hover:text-[#1D69C4]"
       >
         <ArrowLeft className="h-4 w-4" />
         {isKhmer ? 'ត្រឡប់ទៅព័ត៌មាន' : 'Back to News'}
@@ -81,7 +81,7 @@ export const AnnouncementPageFour: React.FC = () => {
             <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1.5"><Clock3 className="h-4 w-4 text-[#0F4C8A]" />{isKhmer ? 'អាន ២ នាទី' : '2 minutes read'}</span>
           </div>
 
-          <h1 className="text-2xl font-bold leading-relaxed text-[#0B1D2E] md:text-3xl">{headline}</h1>
+          <h1 className="text-2xl font-bold leading-relaxed text-[#0F4C8A] md:text-3xl">{headline}</h1>
 
           <div className="glass mt-7 space-y-4 rounded-2xl p-5 text-base leading-8 text-slate-700 md:p-6">
             {articleBody.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -89,7 +89,7 @@ export const AnnouncementPageFour: React.FC = () => {
 
           <section className="mt-10" aria-labelledby="announcement-gallery-title">
             <div className="mb-4 flex items-center justify-between gap-4">
-              <h2 id="announcement-gallery-title" className="text-xl font-bold text-[#0B1D2E]">
+              <h2 id="announcement-gallery-title" className="text-xl font-bold text-[#0F4C8A]">
                 {isKhmer ? 'រូបថត' : 'Gallery'}
               </h2>
               <span className="glass rounded-full px-3 py-1 text-sm text-slate-600">{gallery.length} {isKhmer ? 'រូបថត' : 'photos'}</span>

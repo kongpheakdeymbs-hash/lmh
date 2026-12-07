@@ -55,7 +55,7 @@ export const ContactPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D2E] font-serif">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'ទំនាក់ទំនងមកកាន់មន្ទីរពេទ្យ' : 'Contact Luang Mè Hospital'}
         </h1>
         <p className="text-sm text-slate-600">
@@ -128,7 +128,7 @@ export const ContactPage: React.FC = () => {
               <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                 <CheckCircle2 className="w-10 h-10" />
               </div>
-              <h3 className="text-xl font-bold text-[#0B1D2E]">
+              <h3 className="text-xl font-bold text-[#0F4C8A]">
                 {isKhmer ? 'សាររបស់អ្នកត្រូវបានផ្ញើរួចរាល់!' : 'Thank You for Contacting Us'}
               </h3>
               <p className="text-sm text-slate-600 max-w-md mx-auto">
@@ -142,7 +142,7 @@ export const ContactPage: React.FC = () => {
             </div>
           ) : (
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
-              <h3 className="text-lg font-bold text-[#0B1D2E]">
+              <h3 className="text-lg font-bold text-[#0F4C8A]">
                 {isKhmer ? 'ទម្រង់ផ្ញើសារសាកសួរ' : 'Send an Inquiry'}
               </h3>
 

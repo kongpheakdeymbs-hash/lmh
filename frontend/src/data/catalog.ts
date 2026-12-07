@@ -154,7 +154,7 @@ export const departments: Department[] = [
       'Committed to providing safe, effective, and high-quality medications alongside ethical, professional counseling.\nYour health is our priority.',
     descKm:
       'ការផ្តល់ជូនឱសថមានគុណភាព ប្រសិទ្ធភាព និងសុវត្ថិភាព ព្រមទាំងការប្រឹក្សាយោបល់ប្រកបដោយក្រមសីលធម៌វិជ្ជាជីវៈ\nសុខភាពរបស់អ្នកគឺជាអាទិភាពរបស់យើង',
-    image: '/image/departments/pharmacy.jpg',
+    image: '/image/departments/pharmacy1.jpg',
   },
   {
     id: 12,
