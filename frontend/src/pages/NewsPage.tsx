@@ -25,6 +25,16 @@ const toKhmerNumber = (value: number | string) =>
 
 const newsItems = [
   {
+    title: 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ សហការជាមួយ Duke National University Singapore Academic Center រៀបចំសិក្ខាសាលាវេជ្ជសាស្ត្រ «មូលដ្ឋានគ្រឹះនៃវិធីចោះច្រឹបយកជាលិកា នាំផ្លូវដោយបច្ចេកវិទ្យាអេកូអង់ដូស្កុបពី (EUS-FNB)» ជាមួយការ Live ផ្ទាល់ពីបន្ទប់ប្រតិបត្តិការ លើកដំបូងក្នុងប្រទេស',
+    titleEn: 'Luang Me Hospital and Duke-NUS Academic Medical Centre host the first live EUS-FNB workshop in Cambodia.',
+    excerpt: 'សិក្ខាសាលាក្រោមប្រធានបទ First Principles in Endoscopic Ultrasound-Guided Fine Needle Biopsy (EUS-FNB) ដោយមានលោកសាស្ត្រាចារ្យ CHRISTOPHER JEN LOCK KHOR មកពីមន្ទីរពេទ្យ Singapore General Hospital ជាគ្រូឧទ្ទេស ព្រមទាំងការអនុវត្តផ្ទាល់ជាក់ស្តែងជាមួយអ្នកជំងឺ ។',
+    excerptEn: 'Professor Christopher Khor Jen Lock of Singapore General Hospital taught endoscopy specialists and residents, with cases broadcast live from the operating room and hands-on practice with patients.',
+    date: 'ថ្ងៃទី២៨-២៩ ខែសីហា ឆ្នាំ២០២៦',
+    category: 'training',
+    image: '/image/new6/a1.jpg',
+    route: '/announcements6',
+  },
+  {
     title: 'សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី​នៃព្រះរាជាណាចក្រ​កម្ពុជា ដែលបានឆ្លៀតឱកាសយ៉ាងមមាញឹក និងចំណាយពេលវេលាដ៏មានតម្លៃ ផ្តល់​កិត្តិយស​ដ៏ឧត្តុង្គឧត្តមអញ្ជើញជាអធិបតីភាពដ៏ខ្ពង់ខ្ពស់បំផុតចូលរួមពិធីសម្ពោធ និងកាត់ខ្សែបូរ ​ដាក់ឱ្យ​ប្រើប្រាស់​ជាផ្លូវការ មន្ទីរពេទ្យ ហ្លួង ម៉ែ និងក៏ស្របពេលខួបគម្រប់ ២ឆ្នាំ​ នៃការ​បើកដំណើរការ​មន្ទីរពេទ្យផងដែរ',
     titleEn: 'The Prime Minister H.E. Hun Manet attends the official inauguration and grand opening ceremony of Luang Me Hospital in celebration of its second anniversary.',
     excerpt: 'សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី​នៃព្រះរាជាណាចក្រ​កម្ពុជា ដែលបានឆ្លៀតឱកាសយ៉ាងមមាញឹក និងចំណាយពេលវេលាដ៏មានតម្លៃ ផ្តល់​កិត្តិយស​ដ៏ឧត្តុង្គឧត្តមអញ្ជើញជាអធិបតីភាពដ៏ខ្ពង់ខ្ពស់បំផុតចូលរួមពិធីសម្ពោធ និងកាត់ខ្សែបូរ ​ដាក់ឱ្យ​ប្រើប្រាស់​ជាផ្លូវការ មន្ទីរពេទ្យ ហ្លួង ម៉ែ និងក៏ស្របពេលខួបគម្រប់ ២ឆ្នាំ​ នៃការ​បើកដំណើរការ​មន្ទីរពេទ្យផងដែរ',

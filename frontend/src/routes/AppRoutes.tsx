@@ -10,6 +10,7 @@ import { AnnouncementPageTwo } from '../pages/announcement2';
 import { AnnouncementPageThree } from '../pages/announcement3';
 import { AnnouncementPageFour } from '../pages/announcement4';
 import { AnnouncementPageFive } from '../pages/announcement5';
+import { AnnouncementPageSix } from '../pages/announcement6';
 import { PartnershipsPage } from '../pages/PartnershipsPage';
 import { EmergencyDeptPage } from '../pages/Emergency';
 import { OncologyPage } from '../pages/oncology1';
@@ -40,6 +41,7 @@ export const AppRoutes: React.FC = () => {
       <Route path="/announcements3" element={<AnnouncementPageThree />} />
       <Route path="/announcements4" element={<AnnouncementPageFour />} />
       <Route path="/announcements5" element={<AnnouncementPageFive />} />
+      <Route path="/announcements6" element={<AnnouncementPageSix />} />
       <Route path="/new" element={<NewsArticlePage />} />
       <Route path="/partnerships" element={<PartnershipsPage />} />
       <Route path="/emergency" element={<EmergencyDeptPage />} />
