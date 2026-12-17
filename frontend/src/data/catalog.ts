@@ -47,9 +47,9 @@ export const departments: Department[] = [
     occupancy: 60,
     status: 'open',
     description:
-      'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: Ultrasound, Digital X-ray, 3D Mammography, CT-scan, 1.5T MRI, DSA Bi-plan, TACE, MWA and RFA.',
+      'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: 1.5T MRI, CT-scan, DSA Bi-plan, 3D Mammography, Digital X-ray, Ultrasound, TACE, MWA and RFA.',
     descKm:
-      'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ អេកូ, X-ray ឌីជីថល, ម៉ាម៉ូក្រាម 3D, CT, MRI 1.5T, DSA Bi-plan, TACE, MWA និង RFA',
+      'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ MRI 1.5T, CT, DSA Bi-plan, ម៉ាម៉ូក្រាម 3D, X-ray ឌីជីថល, អេកូ, TACE, MWA និង RFA',
     image: '/image/departments/Radiology.JPG',
   },
   {
