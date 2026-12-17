@@ -37,7 +37,7 @@ const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 );
 
 const heroSlides = [
-  '/image/cover3.jpg',
+  '/image/cover.jpg',
   '/image/news/new11.jpg',
   '/image/news/linac.jpg',
     '/image/news/new20.jpg',
