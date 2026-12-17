@@ -295,13 +295,13 @@ export const HomePage: React.FC = () => {
                 className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-xl hover:shadow-slate-300/60"
               >
                 <div className="space-y-4 text-center">
-                  <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg ${dept.color}`}>
-                    <IconComp className="w-8 h-8 transition-transform duration-500 ease-out group-hover:rotate-[8deg]" />
+                  <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg group/icon ${dept.color}`}>
+                    <IconComp className="w-8 h-8 transition-transform duration-700 ease-out group-hover/icon:rotate-[360deg]" />
                   </div>
                   <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">{dept.desc}</p>
+                  <p className="text-xs text-[#0F4C8A] leading-relaxed whitespace-pre-line">{dept.desc}</p>
                 </div>
                 <Link
                   to="/departments"

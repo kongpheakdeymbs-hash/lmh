@@ -50,10 +50,10 @@ export const Header: React.FC = () => {
             <Link
               key={item.path}
               to={item.path}
-              className={`px-3 py-2 rounded-xl text-sm font-medium transition-all ${
+              className={`px-3 py-2 rounded-xl text-sm font-bold transition-all ${
                 isActive(item.path)
-                  ? 'bg-[#0f4c8a] text-white shadow-sm font-semibold'
-                  : 'text-slate-700 hover:text-[#0F4C8A] hover:bg-white/60'
+                  ? 'bg-[#0f4c8a] text-white shadow-sm'
+                  : 'text-[#0F4C8A] hover:bg-white/60'
               }`}
             >
               {isKhmer ? item.labelKm : item.label}
@@ -118,10 +118,10 @@ export const Header: React.FC = () => {
               key={item.path}
               to={item.path}
               onClick={() => setMobileMenuOpen(false)}
-              className={`block px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+              className={`block px-4 py-2.5 rounded-xl text-sm font-bold transition-colors ${
                 isActive(item.path)
-                  ? 'bg-[#0f4c8a] text-white font-semibold'
-                  : 'text-slate-700 hover:bg-slate-100'
+                  ? 'bg-[#0f4c8a] text-white'
+                  : 'text-[#0F4C8A] hover:bg-slate-100'
               }`}
             >
               {isKhmer ? item.labelKm : item.label}

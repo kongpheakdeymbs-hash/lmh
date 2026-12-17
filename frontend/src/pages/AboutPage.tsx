@@ -190,7 +190,7 @@ export const AboutPage: React.FC = () => {
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'អំពី មន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'About Luang Mè Hospital'}
         </h1>
-        <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+        <p className="text-sm sm:text-base text-[#0F4C8A] leading-relaxed">
           {isKhmer
             ? 'មន្ទីរពេទ្យថ្នាក់ជាតិឯកទេសព្យាបាលជំងឺមហារីក'
             : 'The National Cancer Hospital'}
@@ -210,7 +210,7 @@ export const AboutPage: React.FC = () => {
             <HoldCard key={item.year} delay={i * 100} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl">
               <div className="text-sm font-bold uppercase tracking-[0.12em] text-[#0F4C8A]">{item.year}</div>
               <h3 className="mt-3 text-xl font-bold text-[#0F4C8A]">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#0F4C8A]">{item.description}</p>
             </HoldCard>
           ))}
         </div>

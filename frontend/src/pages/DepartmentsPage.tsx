@@ -4,7 +4,7 @@ import { departments } from '../data/catalog';
 import { useLanguage } from '../contexts/LanguageContext';
 import { Search } from '../components/Search';
 import { EmptyState } from '../components/EmptyState';
-import { UserCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const departmentImageMap: Record<string, string> = {
@@ -150,15 +150,9 @@ export const DepartmentsPage: React.FC = () => {
                     </p>
                   )}
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
+                <p className="text-xs text-[#0F4C8A] leading-relaxed whitespace-pre-line">
                   {getDepartmentDescription(dept, isKhmer)}
                 </p>
-                <div className="pt-2 flex items-center gap-1 text-xs font-semibold text-slate-500">
-                  <UserCheck className="w-4 h-4 text-[#0F4C8A] transition-transform duration-300 group-hover:scale-125" />
-                  <span>
-                    {dept._count?.doctors ?? 1} {isKhmer ? 'គ្រូពេទ្យ' : 'Doctors'}
-                  </span>
-                </div>
               </div>
               <div className="px-6 py-4 bg-white/30 border-t border-white/60">
                 <Link
