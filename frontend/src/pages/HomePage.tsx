@@ -240,7 +240,7 @@ export const HomePage: React.FC = () => {
         </div>
 
         {/* Running text (ticker) under the cover */}
-        <div className="relative z-10 overflow-hidden border-t border-white/20 bg-[#0F4C8A] text-white">
+        <div className="relative z-10 overflow-hidden glass-nav border-t border-blue-300/60 text-[#0F4C8A]">
           <div className="marquee-track flex w-max">
             {[0, 1].map((copy) => (
               <div
@@ -252,7 +252,7 @@ export const HomePage: React.FC = () => {
               >
                 {[0, 1, 2].map((i) => (
                   <span key={i} className="inline-flex items-center gap-2 whitespace-nowrap">
-                    <MapPin className="h-4 w-4 shrink-0 text-sky-200" />
+                    <MapPin className="h-4 w-4 shrink-0 text-[#0F4C8A]" />
                     {isKhmer
                       ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ មានទីតាំងមន្ទីរពេទ្យ៖ វិថី អ៊ុង ប៉ូគុណ (109), សង្កាត់ព្រៃសរ, ខណ្ឌដង្កោ, រាជធានីភ្នំពេញ'
                       : 'Luang Mè Hospital is located at: Ung Pokun Boulevard (109), Prey Sar Commune, Dangkao District, Phnom Penh'}

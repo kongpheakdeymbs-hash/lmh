@@ -84,10 +84,10 @@
 
   /* Sticky header / nav bar glass. */
   .glass-nav {
-    background: rgba(255, 255, 255, 0.65);
+    background: rgba(219, 234, 254, 0.7);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    border-bottom: 1px solid rgba(147, 197, 253, 0.6);
     box-shadow: 0 8px 24px -16px rgba(8, 31, 56, 0.35);
   }
 
