@@ -131,12 +131,13 @@ export const DepartmentsPage: React.FC = () => {
               key={dept.id}
               className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60"
             >
-              <div className="h-48 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
                 <img
                   src={getDepartmentImage(dept)}
                   alt={getDepartmentName(dept, isKhmer)}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F4C8A]/50 via-[#0F4C8A]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               </div>
               <div className="p-6 space-y-4 flex-1">
                 <div>
@@ -153,7 +154,7 @@ export const DepartmentsPage: React.FC = () => {
                   {getDepartmentDescription(dept, isKhmer)}
                 </p>
                 <div className="pt-2 flex items-center gap-1 text-xs font-semibold text-slate-500">
-                  <UserCheck className="w-4 h-4 text-[#0F4C8A]" />
+                  <UserCheck className="w-4 h-4 text-[#0F4C8A] transition-transform duration-300 group-hover:scale-125" />
                   <span>
                     {dept._count?.doctors ?? 1} {isKhmer ? 'គ្រូពេទ្យ' : 'Doctors'}
                   </span>

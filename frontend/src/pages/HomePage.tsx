@@ -294,9 +294,9 @@ export const HomePage: React.FC = () => {
                 key={idx}
                 className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-xl hover:shadow-slate-300/60"
               >
-                <div className="space-y-4">
-                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center border ${dept.color}`}>
-                    <IconComp className="w-6 h-6" />
+                <div className="space-y-4 text-center">
+                  <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg ${dept.color}`}>
+                    <IconComp className="w-8 h-8 transition-transform duration-500 ease-out group-hover:rotate-[8deg]" />
                   </div>
                   <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
@@ -305,7 +305,7 @@ export const HomePage: React.FC = () => {
                 </div>
                 <Link
                   to="/departments"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F4C8A] hover:underline pt-2"
+                  className="inline-flex items-center justify-center gap-1.5 self-center text-xs font-bold text-[#0F4C8A] hover:underline pt-2"
                 >
                   <span>{isKhmer ? 'ស្វែងយល់បន្ថែម' : 'Learn More'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />

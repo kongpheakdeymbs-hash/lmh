@@ -218,3 +218,65 @@
     animation: none;
   }
 }
+
+/* About page cards: lift on hover, squeeze + glow while pressed/held,
+   and fade up when scrolled into view. */
+.about-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease, background-color 0.35s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.about-card img {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (hover: hover) {
+  .about-card:hover {
+    transform: translateY(-6px);
+    background-color: rgb(255 255 255 / 0.7);
+    box-shadow: 0 20px 30px -10px rgb(15 76 138 / 0.25);
+  }
+  .about-card:hover img {
+    transform: scale(1.08);
+  }
+}
+
+.about-card:active,
+.about-card.is-held {
+  transform: scale(0.96);
+  background-color: rgb(255 255 255 / 0.8);
+  box-shadow: 0 0 0 3px rgb(15 76 138 / 0.35), 0 10px 25px -8px rgb(15 76 138 / 0.4);
+  transition-duration: 0.15s;
+}
+
+.about-card:active img,
+.about-card.is-held img {
+  transform: scale(1.15) rotate(-6deg);
+}
+
+.about-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.about-reveal.is-visible {
+  animation: slideUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card,
+  .about-card img {
+    transition: none;
+  }
+  .about-reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .about-reveal.is-visible {
+    animation: none;
+  }
+}

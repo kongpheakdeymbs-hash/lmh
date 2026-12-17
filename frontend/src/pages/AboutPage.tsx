@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import {
   Activity,
@@ -13,8 +13,50 @@ import {
   Hospital,
 } from 'lucide-react';
 
+const HoldCard: React.FC<{ className?: string; delay?: number; children: React.ReactNode }> = ({
+  className = '',
+  delay = 0,
+  children,
+}) => {
+  const [held, setHeld] = useState(false);
+  const release = () => setHeld(false);
+  return (
+    <div className="about-reveal" style={{ animationDelay: `${delay}ms` }}>
+      <div
+        className={`about-card h-full ${held ? 'is-held' : ''} ${className}`}
+        onPointerDown={() => setHeld(true)}
+        onPointerUp={release}
+        onPointerLeave={release}
+        onPointerCancel={release}
+        onContextMenu={(e) => e.preventDefault()}
+      >
+        {children}
+      </div>
+    </div>
+  );
+};
+
 export const AboutPage: React.FC = () => {
   const { isKhmer } = useLanguage();
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const els = rootRef.current?.querySelectorAll('.about-reveal');
+    if (!els) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 },
+    );
+    els.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
 
   const historyTimeline = [
     {
@@ -126,7 +168,7 @@ export const AboutPage: React.FC = () => {
   ];
 
   return (
-    <div className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+    <div ref={rootRef} className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       {/* Soft colour shapes so the glass boxes have something to blur */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-0 top-[22%] h-80 w-80 rounded-full bg-[#0F4C8A]/25 blur-3xl" />
@@ -164,12 +206,12 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {historyTimeline.map((item) => (
-            <div key={item.year} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
+          {historyTimeline.map((item, i) => (
+            <HoldCard key={item.year} delay={i * 100} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl">
               <div className="text-sm font-bold uppercase tracking-[0.12em] text-[#0F4C8A]">{item.year}</div>
               <h3 className="mt-3 text-xl font-bold text-[#0F4C8A]">{item.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.description}</p>
-            </div>
+            </HoldCard>
           ))}
         </div>
       </section>
@@ -188,15 +230,15 @@ export const AboutPage: React.FC = () => {
               {isKhmer ? 'កិច្ចសហប្រតិបត្តិជាតិ' : 'National MoUs'}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {nationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
+              {nationalPartners.map((partner, i) => (
+                <HoldCard key={partner.name} delay={i * 80} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl">
                   <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
                     <div className="min-w-0">
                       <div className="text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
                     </div>
                   </div>
-                </div>
+                </HoldCard>
               ))}
             </div>
           </div>
@@ -206,13 +248,13 @@ export const AboutPage: React.FC = () => {
               {isKhmer ? 'កិច្ចសហប្រតិបត្តិការអន្តរជាតិ' : 'International Partnerships'}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-              {internationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
+              {internationalPartners.map((partner, i) => (
+                <HoldCard key={partner.name} delay={i * 80} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl">
                   <div className="flex items-center gap-3">
                     <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
                     <div className="min-w-0 text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
                   </div>
-                </div>
+                </HoldCard>
               ))}
             </div>
           </div>
