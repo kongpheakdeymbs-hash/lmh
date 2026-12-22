@@ -4,12 +4,12 @@ import { departments } from '../data/catalog';
 import { useLanguage } from '../contexts/LanguageContext';
 import { Search } from '../components/Search';
 import { EmptyState } from '../components/EmptyState';
-import { UserCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const departmentImageMap: Record<string, string> = {
   OPD: '/image/departments/opd.jpg',
-  EMERGENCY: '/image/departments/ED.JPG',
+  EMERGENCY: '/image/departments/ED2.jpg',
   RADIOLOGY: '/image/departments/Radiology.JPG',
   ONCOLOGY: '/image/departments/oncology.jpg',
   LAB: '/image/departments/lab.JPG',
@@ -129,14 +129,15 @@ export const DepartmentsPage: React.FC = () => {
           {departmentsToRender.map((dept) => (
             <div
               key={dept.id}
-              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60"
+              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
             >
-              <div className="h-48 overflow-hidden">
+              <div className="relative h-48 overflow-hidden">
                 <img
                   src={getDepartmentImage(dept)}
                   alt={getDepartmentName(dept, isKhmer)}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F4C8A]/50 via-[#0F4C8A]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               </div>
               <div className="p-6 space-y-4 flex-1">
                 <div>
@@ -149,15 +150,9 @@ export const DepartmentsPage: React.FC = () => {
                     </p>
                   )}
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
+                <p className="text-xs text-[#0F4C8A] leading-relaxed whitespace-pre-line">
                   {getDepartmentDescription(dept, isKhmer)}
                 </p>
-                <div className="pt-2 flex items-center gap-1 text-xs font-semibold text-slate-500">
-                  <UserCheck className="w-4 h-4 text-[#0F4C8A]" />
-                  <span>
-                    {dept._count?.doctors ?? 1} {isKhmer ? 'គ្រូពេទ្យ' : 'Doctors'}
-                  </span>
-                </div>
               </div>
               <div className="px-6 py-4 bg-white/30 border-t border-white/60">
                 <Link

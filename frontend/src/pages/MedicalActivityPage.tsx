@@ -24,6 +24,39 @@ const folder = '/image/medical activity';
 
 const activities: Activity[] = [
   {
+    id: 'oncology-mdt-meeting-2026-09-18',
+    date: '2026-09-18',
+    dateKm: '១៨ កញ្ញា ២០២៦',
+    department: 'Oncology Multidisciplinary Team (MDT)',
+    departmentKm: 'ក្រុមការងារពហុឯកទេស ជំងឺមហារីក (MDT)',
+    title: 'Weekly Oncology Multidisciplinary Team (MDT) Case Meeting',
+    titleKm: 'កិច្ចប្រជុំក្រុមការងារពហុឯកទេស ជំងឺមហារីក (MDT) លើករណីជំងឺប្រចាំសប្តាហ៍',
+    description:
+      'On Friday, 18 September 2026, the advisory professor and the leadership of Luang Mè Hospital led the weekly Oncology Multidisciplinary Team (MDT) case meeting. Taking part were Professor Georges Noël, Medical Director and oncologist at the Institut de Cancérologie Strasbourg Europe (ICANS), together with specialist doctors from every related department.\n\n' +
+      'The team discussed each case in detail and gave careful recommendations on radiotherapy, cancer medicines, cancer surgery and gynaecological cancers, with the aim of setting the direction and next steps of each patient\'s Treatment Plan so that care is of high quality, safe and effective.',
+    descriptionKm:
+      'នៅថ្ងៃសុក្រ ៧កើត ខែភទ្របទ ឆ្នាំមមី អដ្ឋស័ក ព.ស ២៥៧០ ត្រូវនឹងថ្ងៃទី១៨ ខែកញ្ញា ឆ្នាំ២០២៦ លោកសាស្ត្រាចារ្យទីប្រឹក្សា និងថ្នាក់ដឹកនាំ​មន្ទីរពេទ្យ បានអញ្ជេីញដឹកនាំ​កិច្ចប្រជុំក្រុមការងារពហុឯកទេស ជំងឺមហារីក (MDT) លើករណីជំងឺ​ប្រចាំ​សប្តាហ៍ ដោយមានការចូលរួមពីលោកសាស្ត្រាចារ្យ Goerges Noël នាយកវេជ្ជសាស្ត្រ និងជាវេជ្ជបណ្ឌិតឯកទេសជំងឺមហារីក នៃ INSTITUT PUBLIC DECANCEROLOGIE STRAUSS EUROPE ព្រមទាំងក្រុមគ្រូពេទ្យឯកទេសគ្រប់ផ្នែកដែលពាក់ព័ន្ធ ដេីម្បីពិភាក្សា និងផ្ដល់យោបល់យ៉ាងល្អិតល្អន់ លេីការព្យាបាលដោយកាំរស្មី ឱសថព្យាបាលមហារីក ការវះកាត់​មហារីក និងមហារីករោគស្ត្រី ក្នុងគោលបំណងសម្រេចឱ្យបាននូវទិសដៅ និងផែនការបន្តលើការព្យាបាល (Treatment Plan) ឱ្យបានប្រសើរ ប្រកបដោយគុណភាព សុវត្ថិភាព និងសក្ដិសិទ្ធភាព ។',
+    images: Array.from({ length: 11 }, (_, i) => `${folder}/d${i + 1}.jpg`),
+  },
+  {
+    id: 'percutaneous-intrahepatic-bile-duct-stones',
+    date: '2026-12-07',
+    dateKm: '០៧ ធ្នូ ២០២៦',
+    department: 'Interventional Radiology & Urology',
+    departmentKm: 'ក្រុមការងារ Interventional Radiology និង Urology',
+    title: 'Percutaneous Extraction of Multiple Intrahepatic Bile Duct Stones',
+    titleKm: 'ការចាប់បំបែកក្រួសជាច្រើនក្នុងបំពង់ទឹកប្រមាត់ក្នុងថ្លើម តាមរយៈវិធីសាស្ត្រចាក់ចូលពីក្រៅ',
+    description:
+      'The Interventional Radiology (IR) and Urology teams at Luang Mè Hospital worked together to successfully perform an advanced procedure: Percutaneous Extraction of Multiple Intrahepatic Bile Duct Stones.\n\n' +
+      'The interventional radiology team punctured through the skin into the bile duct and dilated the access route (guided by C-arm and ultrasound), then the urology team entered to capture and break up the stones inside the liver (using a nephroscope, flexible ureteroscope and laser).\n\n' +
+      'The stones were removed successfully and safely, with little pain and a tiny wound only the size of a chopstick tip. This achievement shows the skill, cooperation and teamwork between the Interventional Radiology and Urology teams in providing minimally invasive treatment to patients.',
+    descriptionKm:
+      'ក្រុមការងារ Interventional Radiology (IR) និង Urology នៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានសហការគ្នាអនុវត្តដោយជោគជ័យ នូវនីតិវិធីកម្រិតខ្ពស់មួយ គឺ ៖ ការចាប់បំបែកក្រួសជាច្រើនក្នុងបំពង់ទឹកប្រមាត់ក្នុងថ្លើម តាមរយៈវិធីសាស្ត្រ ចាក់ចូលពីក្រៅ (Percutaneous Extraction of Multiple Intrahepatic Bile Duct Stones) ។\n\n' +
+      'ការចាក់ម្ជុលតាមស្បែក ទៅរកផ្លូវទឹកប្រមាត់ និងពង្រីក ដោយក្រុមគ្រូពេទ្យ​អន្តរាគមន៍រូបភាព​វេជ្ជសាស្ត្រ ( ដោយមានជំនួយ C-arm និងអេកូ និង ការចូលទៅចាប់ និងបំបែកក្រួសក្នុងថ្លើម ដោយក្រុមគ្រូពេទ្យតម្រងនោម (ដោយប្រើ: nephroscope, flexible ureteroscope and laser)\n\n' +
+      'ក្រុមការងារបានអនុវត្តការយកក្រួសចេញដោយជោគជ័យ និងមានសុវត្ថិភាពខ្ពស់ ឈឺចាប់តិចតួច មុខរបួសតូច ប៉ុនចុងចង្កឹះ ។ សមិទ្ធផលនេះបង្ហាញពី សមត្ថភាព កិច្ចសហការ និងការងារជាក្រុម រវាងក្រុម Interventional Radiology និង Urology ក្នុងការផ្តល់នូវការព្យាបាលបែប Minimally Invasive ដល់អ្នកជំងឺ ។',
+    images: ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8'].map((n) => `${folder}/${n}.jpg`),
+  },
+  {
     id: 'hcc-tace-right-hepatectomy',
     date: '2026-12-03',
     dateKm: '០៣ ធ្នូ ២០២៦',

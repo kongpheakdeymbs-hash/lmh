@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import {
   Activity,
@@ -13,8 +13,50 @@ import {
   Hospital,
 } from 'lucide-react';
 
+const HoldCard: React.FC<{ className?: string; delay?: number; children: React.ReactNode }> = ({
+  className = '',
+  delay = 0,
+  children,
+}) => {
+  const [held, setHeld] = useState(false);
+  const release = () => setHeld(false);
+  return (
+    <div className="about-reveal" style={{ animationDelay: `${delay}ms` }}>
+      <div
+        className={`about-card h-full ${held ? 'is-held' : ''} ${className}`}
+        onPointerDown={() => setHeld(true)}
+        onPointerUp={release}
+        onPointerLeave={release}
+        onPointerCancel={release}
+        onContextMenu={(e) => e.preventDefault()}
+      >
+        {children}
+      </div>
+    </div>
+  );
+};
+
 export const AboutPage: React.FC = () => {
   const { isKhmer } = useLanguage();
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const els = rootRef.current?.querySelectorAll('.about-reveal');
+    if (!els) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 },
+    );
+    els.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
 
   const historyTimeline = [
     {
@@ -126,7 +168,7 @@ export const AboutPage: React.FC = () => {
   ];
 
   return (
-    <div className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+    <div ref={rootRef} className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       {/* Soft colour shapes so the glass boxes have something to blur */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-0 top-[22%] h-80 w-80 rounded-full bg-[#0F4C8A]/25 blur-3xl" />
@@ -148,7 +190,7 @@ export const AboutPage: React.FC = () => {
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'អំពី មន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'About Luang Mè Hospital'}
         </h1>
-        <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+        <p className="text-sm sm:text-base text-[#0F4C8A] leading-relaxed">
           {isKhmer
             ? 'មន្ទីរពេទ្យថ្នាក់ជាតិឯកទេសព្យាបាលជំងឺមហារីក'
             : 'The National Cancer Hospital'}
@@ -164,12 +206,12 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {historyTimeline.map((item) => (
-            <div key={item.year} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
+          {historyTimeline.map((item, i) => (
+            <HoldCard key={item.year} delay={i * 100} className="rounded-2xl p-6 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl">
               <div className="text-sm font-bold uppercase tracking-[0.12em] text-[#0F4C8A]">{item.year}</div>
               <h3 className="mt-3 text-xl font-bold text-[#0F4C8A]">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.description}</p>
-            </div>
+              <p className="mt-3 text-sm leading-relaxed text-[#0F4C8A]">{item.description}</p>
+            </HoldCard>
           ))}
         </div>
       </section>
@@ -183,39 +225,37 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <div className="space-y-8">
-          <div>
-            <h3 className="mb-4 text-lg font-bold text-[#0F4C8A]">
-              {isKhmer ? 'កិច្ចសហប្រតិបត្តិជាតិ' : 'National MoUs'}
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {nationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
-                  <div className="flex items-center gap-3">
-                    <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
-                    <div className="min-w-0">
-                      <div className="text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
+          {[
+            { key: 'national', title: isKhmer ? 'កិច្ចសហប្រតិបត្តិជាតិ' : 'National MoUs', list: nationalPartners, reverse: false },
+            { key: 'international', title: isKhmer ? 'កិច្ចសហប្រតិបត្តិការអន្តរជាតិ' : 'International Partnerships', list: internationalPartners, reverse: true },
+          ].map((row) => (
+            <div key={row.key}>
+              <h3 className="mb-4 text-lg font-bold text-[#0F4C8A]">{row.title}</h3>
+              {/* Running logos, no names. Each copy repeats the list so it is wider than the screen. */}
+              <div className="overflow-hidden py-4 [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+                <div className={`marquee-track flex w-max ${row.reverse ? 'marquee-reverse' : ''}`}>
+                  {[0, 1].map((copy) => (
+                    <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center gap-6 pr-6">
+                      {[...row.list, ...row.list, ...row.list].map((partner, i) => (
+                        <div
+                          key={`${partner.name}-${i}`}
+                          className="flex h-24 w-24 sm:h-28 sm:w-28 shrink-0 items-center justify-center rounded-2xl border border-white/80 bg-white p-2 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)]"
+                        >
+                          <img
+                            src={partner.logo}
+                            alt={copy === 0 && i < row.list.length ? (isKhmer ? partner.nameKm : partner.name) : ''}
+                            title={isKhmer ? partner.nameKm : partner.name}
+                            loading="lazy"
+                            className="h-full w-full object-contain"
+                          />
+                        </div>
+                      ))}
                     </div>
-                  </div>
+                  ))}
                 </div>
-              ))}
+              </div>
             </div>
-          </div>
-
-          <div>
-            <h3 className="mb-4 text-lg font-bold text-[#0F4C8A]">
-              {isKhmer ? 'កិច្ចសហប្រតិបត្តិការអន្តរជាតិ' : 'International Partnerships'}
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-              {internationalPartners.map((partner) => (
-                <div key={partner.name} className="rounded-2xl p-4 border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60">
-                  <div className="flex items-center gap-3">
-                    <img src={partner.logo} alt={partner.name} className="h-14 w-14 shrink-0 rounded-2xl object-cover shadow-sm" />
-                    <div className="min-w-0 text-sm font-bold leading-snug text-[#0F4C8A]">{isKhmer ? partner.nameKm : partner.name}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </section>
     </div>

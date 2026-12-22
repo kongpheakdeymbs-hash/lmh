@@ -36,8 +36,22 @@ const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
   </svg>
 );
 
+const machineImages = [
+  { src: '/image/machine/MRI.JPG', name: 'MRI' },
+  { src: '/image/machine/CT-sim.png', name: 'CT Simulator' },
+  { src: '/image/machine/cath-lab.jpg', name: 'Cath Lab' },
+  { src: '/image/machine/ct-32.jpg', name: 'CT Scan 32-slice' },
+  { src: '/image/machine/mano.png', name: 'Mammography' },
+  { src: '/image/machine/x-ray.jpg', name: 'Digital X-ray' },
+  { src: '/image/machine/Linac.jpg', name: 'LINAC' },
+  { src: '/image/machine/machine1.jpg', name: 'Brachytherapy' },
+  { src: '/image/machine/machine2.jpg', name: 'Medical equipment' },
+  { src: '/image/machine/machine4.jpg', name: 'Endoscopy' },
+  { src: '/image/machine/lab.png', name: 'Laboratory' },
+];
+
 const heroSlides = [
-  '/image/cover3.jpg',
+  '/image/cover4.jpg',
   '/image/news/new11.jpg',
   '/image/news/linac.jpg',
     '/image/news/new20.jpg',
@@ -64,6 +78,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តល់សេវាពិគ្រោះ ពិនិត្យវិភាគរោគសញ្ញា និងព្យាបាលអ្នកជំងឺដែលមិនតម្រូវឱ្យសម្រាកគេងនៅមន្ទីរពេទ្យ'
         : 'Provides medical consultations, diagnostic evaluations, and treatments for patients who do not require overnight hospitalization.',
+      image: '/image/image-department/opd.jpg',
       icon: Stethoscope,
       color: 'bg-[#EAF4FF] text-[#0F4C8A] border-[#C7DEF9]',
     },
@@ -73,13 +88,15 @@ export const HomePage: React.FC = () => {
         ? 'ផ្តល់ការសង្គ្រោះ និងព្យាបាលបន្ទាន់ ២៤ ម៉ោងលើ ២៤ ម៉ោង សម្រាប់ករណីគ្រោះថ្នាក់ចៃដន្យ ជំងឺធ្ងន់ធ្ងរ ឬស្ថានភាពគំរាមកំហែងដល់អាយុជីវិត'
         : 'Delivers immediate 24/7 medical care for acute illnesses, severe trauma, and life-threatening conditions.',
       icon: Ambulance,
+      image: '/image/image-department/Emergency.JPG',
       color: 'bg-[#FFF1F1] text-[#B42318] border-[#FECACA]',
     },
     {
       title: isKhmer ? 'ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្រ្ត' : 'Medical Imaging and Interventional Radiology',
       desc: isKhmer
-        ? 'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ អេកូ, X-ray ឌីជីថល, ម៉ាម៉ូក្រាម 3D, CT, MRI 1.5T, DSA Bi-plan, TACE, MWA និង RFA'
-        : 'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: Ultrasound, Digital X-ray, 3D Mammography, CT-scan, 1.5T MRI, DSA Bi-plan, TACE, MWA and RFA.',
+        ? 'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ MRI 1.5T, CT, DSA Bi-plan, ម៉ាម៉ូក្រាម 3D, X-ray ឌីជីថល, អេកូ, TACE, MWA និង RFA'
+        : 'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: 1.5T MRI, CT-scan, DSA Bi-plan, 3D Mammography, Digital X-ray, Ultrasound, TACE, MWA and RFA.',
+      image: '/image/image-department/Radiology.JPG',
       icon: ScanLine,
       color: 'bg-emerald-50 text-emerald-600 border-emerald-200',
     },
@@ -89,6 +106,7 @@ export const HomePage: React.FC = () => {
         ? 'ជំនាញក្នុងការថែទាំ និងព្យាបាលជំងឺមហារីកគ្រប់ជ្រុងជ្រោយ រួមមានការព្យាបាលដោយគីមី ការបាញ់កាំរស្មី និងការថែទាំលើកកម្ពស់គុណភាពជីវិត'
         : 'Specializes in comprehensive cancer care, including systemic therapies, targeted radiation treatments, and supportive care.',
       icon: Radiation,
+      image: '/image/image-department/Radiotherapy.jpg',
       color: 'bg-violet-50 text-violet-600 border-violet-200',
     },
     {
@@ -96,6 +114,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ធ្វើតេស្តវិភាគសំណាកឈាម ទឹករាវក្នុងរាងកាយ និងជាលិកា ដើម្បីជួយគ្រូពេទ្យធ្វើរោគវិនិច្ឆ័យ និងកំណត់វិធីព្យាបាលបានត្រឹមត្រូវ'
         : 'Performs clinical tests on blood, bodily fluids, and tissue samples to assist in precise disease diagnosis and management.',
+      image: '/image/image-department/lab.JPG',
       icon: FlaskConical,
       color: 'bg-amber-50 text-amber-600 border-amber-200',
     },
@@ -104,6 +123,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ពិនិត្យសំណាកជាលិកា និងកោសិកា ដើម្បីធ្វើរោគវិនិច្ឆ័យជំងឺមហារីក និងជំងឺផ្សេងៗបានច្បាស់លាស់ និងជួយកំណត់វិធីព្យាបាលដែលសមស្រប។'
         : 'Examines tissue and cell samples to accurately diagnose cancer and other diseases and guide the right treatment.',
+      image: '/image/image-department/Anatomical.JPG',
       icon: Microscope,
       color: 'bg-sky-50 text-sky-600 border-sky-200',
     },
@@ -113,6 +133,7 @@ export const HomePage: React.FC = () => {
         ? 'ផ្តោតលើការថែទាំសុខភាពបន្តពូជរបស់ស្ត្រី ការពិនិត្យសុខភាពទូទៅ និងការព្យាបាលជំងឺផ្សេងៗដែលពាក់ព័ន្ធនឹងប្រព័ន្ធរោគស្ត្រី'
         : 'Focuses on female reproductive health, routine gynecological screenings, and surgical or medical treatment of pelvic conditions.',
       icon: WomanIcon,
+      image: '/image/image-department/Gynecological.JPG',
       color: 'bg-pink-50 text-pink-600 border-pink-200',
     },
     {
@@ -121,6 +142,7 @@ export const HomePage: React.FC = () => {
         ? 'ទទួលបន្ទុកធ្វើការវះកាត់តាមការគ្រោងទុក និងការវះកាត់បន្ទាន់លើឯកទេសជាច្រើន ដោយប្រើបច្ចេកទេសវះកាត់ចោះ ឬវះកាត់បើកចំហ'
         : 'Performs elective and urgent operative procedures across multiple specialties using minimally invasive and open techniques.',
       icon: Scissors,
+      image: '/image/image-department/surgery.JPG',
       color: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     },
     {
@@ -130,6 +152,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'សម្របសម្រួលការគាំទ្ររដ្ឋបាលដល់អ្នកជំងឺ គ្រប់គ្រងកម្មវិធីធានារ៉ាប់រងសុខភាពសាធារណៈ ដូចជា ប.ស.ស និងមូលនិធិសមធម៌សុខាភិបាល និងភ្ជាប់អ្នកជំងឺក្រីក្រទៅនឹងជំនួយហិរញ្ញវត្ថុ និងសុខុមាលភាពសង្គម។'
         : 'Coordinates patient administrative support, manages public health insurance schemes such as NSSF and Health Equity Funds, and connects vulnerable patients with financial and social welfare assistance.',
+      image: '/image/image-department/Nssf.jpg',
       icon: HeartHandshake,
       color: 'bg-red-50 text-red-600 border-red-200',
     },
@@ -138,6 +161,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ការផ្តល់ជូនឱសថមានគុណភាព ប្រសិទ្ធភាព និងសុវត្ថិភាព ព្រមទាំងការប្រឹក្សាយោបល់ប្រកបដោយក្រមសីលធម៌វិជ្ជាជីវៈ\nសុខភាពរបស់អ្នកគឺជាអាទិភាពរបស់យើង'
         : 'Committed to providing safe, effective, and high-quality medications alongside ethical, professional counseling.\nYour health is our priority.',
+      image: '/image/image-department/pharmacy.jpg',
       icon: Pill,
       color: 'bg-[#F5F6F8] text-[#0F4C8A] border-[#E2E8F0]',
     },
@@ -146,6 +170,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្នែកអង់ដូស្គូបពី ផ្តល់ជូនសេវាពិនិត្យ និងព្យាបាលជំងឺក្រពះ ពោះវៀន ថ្លើម និងផ្លូវទឹកប្រមាត់ ប្រកបដោយសុវត្ថិភាព និងទំនុកចិត្ត។ យើងមានសេវាឆ្លុះក្រពះ និងពោះវៀនធំ ដើម្បីរកមើលដំបៅ ដុំសាច់ ឬមហារីកដំណាក់កាលដំបូង ព្រមទាំងសេវាជំនាញកម្រិតខ្ពស់ (ERCP និង EUS) សម្រាប់យកគ្រួសផ្លូវទឹកប្រមាត់ និងពិនិត្យដុំសាច់ជ្រៅៗ។ លើសពីនេះ យើងក៏មានសេវាធ្វើតេស្តដង្ហើមរកមេរោគក្រពះ និងពិនិត្យសុខភាពថ្លើមដោយម៉ាស៊ីន FibroScan ផងដែរ។'
         : 'Our Endoscopy Department offers safe, reliable care for stomach, intestinal, liver, and bile duct conditions. We provide gastroscopy and colonoscopy to check for ulcers, polyps, and early-stage cancer, along with advanced procedures (ERCP and EUS) to remove bile duct stones and examine deep lesions. We also offer H. pylori breath tests and FibroScan liver assessments.',
+      image: '/image/image-department/Endoscopy.jpg',
       icon: Microscope,
       color: 'bg-teal-50 text-teal-600 border-teal-200',
     },
@@ -154,6 +179,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តល់ការតាមដានជាបន្តបន្ទាប់ និងឧបករណ៍ជួយរស់ទំនើប សម្រាប់អ្នកជំងឺដែលស្ថិតក្នុងស្ថានភាពធ្ងន់ធ្ងរ និងត្រូវការថែទាំពិសេស'
         : 'Provides continuous monitoring, advanced life-support systems, and specialized care for critically ill patients.',
+      image: '/image/image-department/ICU.JPG',
       icon: HeartPulse,
       color: 'bg-lime-50 text-lime-700 border-lime-200',
     },
@@ -206,7 +232,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link
                   to="/doctors"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F4C8A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_18px_35px_rgba(15,76,138,0.45)] transition-all duration-200 hover:bg-[#0D3F75] hover:shadow-[0_18px_40px_rgba(15,76,138,0.6)]"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F4C8A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_18px_35px_rgba(15,76,138,0.2)] transition-all duration-200 hover:bg-[#0D3F75] hover:shadow-[0_18px_40px_rgba(15,76,138,0.6)]"
                 >
                   {isKhmer ? 'ជួបគ្រូពេទ្យរបស់យើង' : 'Meet Our Doctors'}
                   <ArrowRight className="h-4 w-4" />
@@ -240,7 +266,7 @@ export const HomePage: React.FC = () => {
         </div>
 
         {/* Running text (ticker) under the cover */}
-        <div className="relative z-10 overflow-hidden border-t border-white/20 bg-[#0F4C8A] text-white">
+        <div className="relative z-10 overflow-hidden glass-nav border-t border-white/60 text-[#0F4C8A]">
           <div className="marquee-track flex w-max">
             {[0, 1].map((copy) => (
               <div
@@ -252,7 +278,7 @@ export const HomePage: React.FC = () => {
               >
                 {[0, 1, 2].map((i) => (
                   <span key={i} className="inline-flex items-center gap-2 whitespace-nowrap">
-                    <MapPin className="h-4 w-4 shrink-0 text-sky-200" />
+                    <MapPin className="h-4 w-4 shrink-0 text-[#0F4C8A]" />
                     {isKhmer
                       ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ មានទីតាំងមន្ទីរពេទ្យ៖ វិថី អ៊ុង ប៉ូគុណ (109), សង្កាត់ព្រៃសរ, ខណ្ឌដង្កោ, រាជធានីភ្នំពេញ'
                       : 'Luang Mè Hospital is located at: Ung Pokun Boulevard (109), Prey Sar Commune, Dangkao District, Phnom Penh'}
@@ -265,6 +291,25 @@ export const HomePage: React.FC = () => {
       </section>
       {/* Featured Medical Services */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        {/* Running strip of all machine images */}
+        <div className="relative overflow-hidden py-5 [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+          <div className="marquee-track flex w-max">
+            {[0, 1].map((copy) => (
+              <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 gap-4 pr-4">
+                {machineImages.map((m) => (
+                  <img
+                    key={m.src}
+                    src={m.src}
+                    alt={copy === 0 ? m.name : ''}
+                    loading="lazy"
+                    className="h-32 w-48 sm:h-40 sm:w-60 shrink-0 rounded-2xl object-cover border border-white/80 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)]"
+                  />
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="text-center space-y-3 max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0F4C8A] font-serif">
             {isKhmer ? 'ផ្នែកនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Department of Luang Mè hospital'}
@@ -278,34 +323,37 @@ export const HomePage: React.FC = () => {
         </div>
 
         <div className="relative">
-          {/* Soft colour shapes so the glass boxes have something to blur */}
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-            <div className="absolute -left-10 top-4 h-72 w-72 rounded-full bg-[#0F4C8A]/30 blur-3xl" />
-            <div className="absolute left-1/3 top-1/3 h-80 w-80 rounded-full bg-sky-400/30 blur-3xl" />
-            <div className="absolute right-0 top-0 h-72 w-72 rounded-full bg-indigo-400/25 blur-3xl" />
-            <div className="absolute bottom-0 right-1/4 h-72 w-72 rounded-full bg-cyan-300/30 blur-3xl" />
-            <div className="absolute bottom-4 left-10 h-64 w-64 rounded-full bg-blue-300/30 blur-3xl" />
-          </div>
         <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredDepartments.map((dept, idx) => {
             const IconComp = dept.icon;
             return (
               <div
                 key={idx}
-                className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-xl hover:shadow-slate-300/60"
+                className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
               >
-                <div className="space-y-4">
-                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center border ${dept.color}`}>
-                    <IconComp className="w-6 h-6" />
-                  </div>
+                <div className="space-y-4 text-center">
+                  {dept.image ? (
+                    <div className="-mx-2 -mt-2 overflow-hidden rounded-xl shadow-[0_10px_22px_-6px_rgba(15,76,138,0.4)] ring-1 ring-slate-900/5 transition-shadow duration-300 group-hover:shadow-[0_16px_30px_-8px_rgba(15,76,138,0.5)]">
+                      <img
+                        src={dept.image}
+                        alt={dept.title}
+                        loading="lazy"
+                        className="h-40 w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                  ) : (
+                    <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg group/icon ${dept.color}`}>
+                      <IconComp className="w-8 h-8 transition-transform duration-700 ease-out group-hover/icon:rotate-[360deg]" />
+                    </div>
+                  )}
                   <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">{dept.desc}</p>
+                  <p className="text-xs text-[#0F4C8A] leading-relaxed whitespace-pre-line">{dept.desc}</p>
                 </div>
                 <Link
                   to="/departments"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F4C8A] hover:underline pt-2"
+                  className="inline-flex items-center justify-center gap-1.5 self-center text-xs font-bold text-[#0F4C8A] hover:underline pt-2"
                 >
                   <span>{isKhmer ? 'ស្វែងយល់បន្ថែម' : 'Learn More'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />

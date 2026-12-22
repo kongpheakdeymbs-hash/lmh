@@ -13,8 +13,8 @@ type Service = { km: string; en: string; sub?: { km: string; en: string }[] };
 
 const services: Service[] = [
   {
-    km: 'សេវារូបភាពវេជ្ជសាស្រ្ត (Ultrasound, Digital X-ray, Mammogram, CT-Scan, MRI)',
-    en: 'Diagnostic Medical Imaging (Ultrasound, Digital X-ray, Mammography, CT Scan, MRI)',
+    km: 'សេវារូបភាពវេជ្ជសាស្រ្ត (MRI, CT-Scan, Mammogram, Digital X-ray, Ultrasound)',
+    en: 'Diagnostic Medical Imaging (MRI, CT Scan, Mammography, Digital X-ray, Ultrasound)',
   },
   {
     km: 'សេវាអន្តរាគមន៍រូបភាពវេជ្ជសាស្រ្ត (Interventional Radiology)៖',
@@ -38,18 +38,11 @@ const services: Service[] = [
 
 const machines: { src: string; km: string; en: string; descKm: string; descEn: string }[] = [
   {
-    src: '/image/machine/x-ray.jpg',
-    km: 'ម៉ាស៊ីនថតកាំរស្មីអ៊ិចឌីជីថល',
-    en: 'Digital X-ray',
-    descKm: 'ថតរូបភាពឆ្អឹង សួត និងសរីរាង្គផ្សេងៗបានរហ័ស ច្បាស់ និងប្រើកម្រិតកាំរស្មីទាប។',
-    descEn: 'Fast, sharp images of bones, chest and other organs with a low radiation dose.',
-  },
-  {
-    src: '/image/machine/ct-32.jpg',
-    km: 'ម៉ាស៊ីនស្កេន CT ៣២ ស្លាយ',
-    en: 'CT Scan (32-slice)',
-    descKm: 'ស្កេនរូបភាពកាត់ទទឹងលម្អិតនៃរាងកាយបានរហ័ស សម្រាប់ធ្វើរោគវិនិច្ឆ័យ តាមដានជំងឺ និងជួយណែនាំការធ្វើអន្តរាគមន៍។',
-    descEn: 'Fast, detailed cross-sectional body scans for diagnosis, follow-up and guiding interventional procedures.',
+    src: '/image/machine/MRI.JPG',
+    km: 'ម៉ាស៊ីន MRI',
+    en: 'MRI',
+    descKm: 'ប្រើដែនម៉ាញេទិកបង្កើតរូបភាពលម្អិតនៃខួរក្បាល ឆ្អឹងខ្នង សន្លាក់ និងជាលិកាទន់ ដោយគ្មានកាំរស្មី។',
+    descEn: 'Radiation-free, high-detail imaging of the brain, spine, joints and soft tissue using magnetic fields.',
   },
   {
     src: '/image/machine/CT-sim.png',
@@ -66,6 +59,13 @@ const machines: { src: string; km: string; en: string; descKm: string; descEn: s
     descEn: 'Two-plane real-time imaging of blood vessels to guide minimally invasive endovascular procedures.',
   },
   {
+    src: '/image/machine/ct-32.jpg',
+    km: 'ម៉ាស៊ីនស្កេន CT ៣២ ស្លាយ',
+    en: 'CT Scan (32-slice)',
+    descKm: 'ស្កេនរូបភាពកាត់ទទឹងលម្អិតនៃរាងកាយបានរហ័ស សម្រាប់ធ្វើរោគវិនិច្ឆ័យ តាមដានជំងឺ និងជួយណែនាំការធ្វើអន្តរាគមន៍។',
+    descEn: 'Fast, detailed cross-sectional body scans for diagnosis, follow-up and guiding interventional procedures.',
+  },
+  {
     src: '/image/machine/mano.png',
     km: 'ម៉ាស៊ីនថតសុដន់ (Mammogram)',
     en: 'Mammography',
@@ -73,11 +73,11 @@ const machines: { src: string; km: string; en: string; descKm: string; descEn: s
     descEn: 'Breast imaging for early detection and screening of breast cancer.',
   },
   {
-    src: '/image/machine/MRI.JPG',
-    km: 'ម៉ាស៊ីន MRI',
-    en: 'MRI',
-    descKm: 'ប្រើដែនម៉ាញេទិកបង្កើតរូបភាពលម្អិតនៃខួរក្បាល ឆ្អឹងខ្នង សន្លាក់ និងជាលិកាទន់ ដោយគ្មានកាំរស្មី។',
-    descEn: 'Radiation-free, high-detail imaging of the brain, spine, joints and soft tissue using magnetic fields.',
+    src: '/image/machine/x-ray.jpg',
+    km: 'ម៉ាស៊ីនថតកាំរស្មីអ៊ិចឌីជីថល',
+    en: 'Digital X-ray',
+    descKm: 'ថតរូបភាពឆ្អឹង សួត និងសរីរាង្គផ្សេងៗបានរហ័ស ច្បាស់ និងប្រើកម្រិតកាំរស្មីទាប។',
+    descEn: 'Fast, sharp images of bones, chest and other organs with a low radiation dose.',
   },
 ];
 
