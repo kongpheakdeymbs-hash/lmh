@@ -51,7 +51,7 @@ const machineImages = [
 ];
 
 const heroSlides = [
-  '/image/cover.jpg',
+  '/image/cover4.jpg',
   '/image/news/new11.jpg',
   '/image/news/linac.jpg',
     '/image/news/new20.jpg',
@@ -78,6 +78,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តល់សេវាពិគ្រោះ ពិនិត្យវិភាគរោគសញ្ញា និងព្យាបាលអ្នកជំងឺដែលមិនតម្រូវឱ្យសម្រាកគេងនៅមន្ទីរពេទ្យ'
         : 'Provides medical consultations, diagnostic evaluations, and treatments for patients who do not require overnight hospitalization.',
+      image: '/image/image-department/opd.jpg',
       icon: Stethoscope,
       color: 'bg-[#EAF4FF] text-[#0F4C8A] border-[#C7DEF9]',
     },
@@ -87,6 +88,7 @@ export const HomePage: React.FC = () => {
         ? 'ផ្តល់ការសង្គ្រោះ និងព្យាបាលបន្ទាន់ ២៤ ម៉ោងលើ ២៤ ម៉ោង សម្រាប់ករណីគ្រោះថ្នាក់ចៃដន្យ ជំងឺធ្ងន់ធ្ងរ ឬស្ថានភាពគំរាមកំហែងដល់អាយុជីវិត'
         : 'Delivers immediate 24/7 medical care for acute illnesses, severe trauma, and life-threatening conditions.',
       icon: Ambulance,
+      image: '/image/image-department/Emergency.JPG',
       color: 'bg-[#FFF1F1] text-[#B42318] border-[#FECACA]',
     },
     {
@@ -94,6 +96,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តល់សេវាពិនិត្យរោគវិនិច្ឆ័យ និងព្យាបាលដោយបច្ចេកវិទ្យាទំនើប ផ្តោតសំខាន់លើការព្យាបាលជំងឺមហារីកតាមបច្ចេកទេសអន្តរាគមន៍វិទ្យុសាស្ត្រ។\nសេវាកម្ម៖ MRI 1.5T, CT, DSA Bi-plan, ម៉ាម៉ូក្រាម 3D, X-ray ឌីជីថល, អេកូ, TACE, MWA និង RFA'
         : 'Providing advanced diagnostic imaging and minimally invasive treatments through modern technology, with a special focus on Interventional Oncology.\nServices: 1.5T MRI, CT-scan, DSA Bi-plan, 3D Mammography, Digital X-ray, Ultrasound, TACE, MWA and RFA.',
+      image: '/image/image-department/Radiology.JPG',
       icon: ScanLine,
       color: 'bg-emerald-50 text-emerald-600 border-emerald-200',
     },
@@ -103,6 +106,7 @@ export const HomePage: React.FC = () => {
         ? 'ជំនាញក្នុងការថែទាំ និងព្យាបាលជំងឺមហារីកគ្រប់ជ្រុងជ្រោយ រួមមានការព្យាបាលដោយគីមី ការបាញ់កាំរស្មី និងការថែទាំលើកកម្ពស់គុណភាពជីវិត'
         : 'Specializes in comprehensive cancer care, including systemic therapies, targeted radiation treatments, and supportive care.',
       icon: Radiation,
+      image: '/image/image-department/Radiotherapy.jpg',
       color: 'bg-violet-50 text-violet-600 border-violet-200',
     },
     {
@@ -110,6 +114,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ធ្វើតេស្តវិភាគសំណាកឈាម ទឹករាវក្នុងរាងកាយ និងជាលិកា ដើម្បីជួយគ្រូពេទ្យធ្វើរោគវិនិច្ឆ័យ និងកំណត់វិធីព្យាបាលបានត្រឹមត្រូវ'
         : 'Performs clinical tests on blood, bodily fluids, and tissue samples to assist in precise disease diagnosis and management.',
+      image: '/image/image-department/lab.JPG',
       icon: FlaskConical,
       color: 'bg-amber-50 text-amber-600 border-amber-200',
     },
@@ -118,6 +123,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ពិនិត្យសំណាកជាលិកា និងកោសិកា ដើម្បីធ្វើរោគវិនិច្ឆ័យជំងឺមហារីក និងជំងឺផ្សេងៗបានច្បាស់លាស់ និងជួយកំណត់វិធីព្យាបាលដែលសមស្រប។'
         : 'Examines tissue and cell samples to accurately diagnose cancer and other diseases and guide the right treatment.',
+      image: '/image/image-department/Anatomical.JPG',
       icon: Microscope,
       color: 'bg-sky-50 text-sky-600 border-sky-200',
     },
@@ -127,6 +133,7 @@ export const HomePage: React.FC = () => {
         ? 'ផ្តោតលើការថែទាំសុខភាពបន្តពូជរបស់ស្ត្រី ការពិនិត្យសុខភាពទូទៅ និងការព្យាបាលជំងឺផ្សេងៗដែលពាក់ព័ន្ធនឹងប្រព័ន្ធរោគស្ត្រី'
         : 'Focuses on female reproductive health, routine gynecological screenings, and surgical or medical treatment of pelvic conditions.',
       icon: WomanIcon,
+      image: '/image/image-department/Gynecological.JPG',
       color: 'bg-pink-50 text-pink-600 border-pink-200',
     },
     {
@@ -135,6 +142,7 @@ export const HomePage: React.FC = () => {
         ? 'ទទួលបន្ទុកធ្វើការវះកាត់តាមការគ្រោងទុក និងការវះកាត់បន្ទាន់លើឯកទេសជាច្រើន ដោយប្រើបច្ចេកទេសវះកាត់ចោះ ឬវះកាត់បើកចំហ'
         : 'Performs elective and urgent operative procedures across multiple specialties using minimally invasive and open techniques.',
       icon: Scissors,
+      image: '/image/image-department/surgery.JPG',
       color: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     },
     {
@@ -144,6 +152,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'សម្របសម្រួលការគាំទ្ររដ្ឋបាលដល់អ្នកជំងឺ គ្រប់គ្រងកម្មវិធីធានារ៉ាប់រងសុខភាពសាធារណៈ ដូចជា ប.ស.ស និងមូលនិធិសមធម៌សុខាភិបាល និងភ្ជាប់អ្នកជំងឺក្រីក្រទៅនឹងជំនួយហិរញ្ញវត្ថុ និងសុខុមាលភាពសង្គម។'
         : 'Coordinates patient administrative support, manages public health insurance schemes such as NSSF and Health Equity Funds, and connects vulnerable patients with financial and social welfare assistance.',
+      image: '/image/image-department/Nssf.jpg',
       icon: HeartHandshake,
       color: 'bg-red-50 text-red-600 border-red-200',
     },
@@ -152,6 +161,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ការផ្តល់ជូនឱសថមានគុណភាព ប្រសិទ្ធភាព និងសុវត្ថិភាព ព្រមទាំងការប្រឹក្សាយោបល់ប្រកបដោយក្រមសីលធម៌វិជ្ជាជីវៈ\nសុខភាពរបស់អ្នកគឺជាអាទិភាពរបស់យើង'
         : 'Committed to providing safe, effective, and high-quality medications alongside ethical, professional counseling.\nYour health is our priority.',
+      image: '/image/image-department/pharmacy.jpg',
       icon: Pill,
       color: 'bg-[#F5F6F8] text-[#0F4C8A] border-[#E2E8F0]',
     },
@@ -160,6 +170,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្នែកអង់ដូស្គូបពី ផ្តល់ជូនសេវាពិនិត្យ និងព្យាបាលជំងឺក្រពះ ពោះវៀន ថ្លើម និងផ្លូវទឹកប្រមាត់ ប្រកបដោយសុវត្ថិភាព និងទំនុកចិត្ត។ យើងមានសេវាឆ្លុះក្រពះ និងពោះវៀនធំ ដើម្បីរកមើលដំបៅ ដុំសាច់ ឬមហារីកដំណាក់កាលដំបូង ព្រមទាំងសេវាជំនាញកម្រិតខ្ពស់ (ERCP និង EUS) សម្រាប់យកគ្រួសផ្លូវទឹកប្រមាត់ និងពិនិត្យដុំសាច់ជ្រៅៗ។ លើសពីនេះ យើងក៏មានសេវាធ្វើតេស្តដង្ហើមរកមេរោគក្រពះ និងពិនិត្យសុខភាពថ្លើមដោយម៉ាស៊ីន FibroScan ផងដែរ។'
         : 'Our Endoscopy Department offers safe, reliable care for stomach, intestinal, liver, and bile duct conditions. We provide gastroscopy and colonoscopy to check for ulcers, polyps, and early-stage cancer, along with advanced procedures (ERCP and EUS) to remove bile duct stones and examine deep lesions. We also offer H. pylori breath tests and FibroScan liver assessments.',
+      image: '/image/image-department/Endoscopy.jpg',
       icon: Microscope,
       color: 'bg-teal-50 text-teal-600 border-teal-200',
     },
@@ -168,6 +179,7 @@ export const HomePage: React.FC = () => {
       desc: isKhmer
         ? 'ផ្តល់ការតាមដានជាបន្តបន្ទាប់ និងឧបករណ៍ជួយរស់ទំនើប សម្រាប់អ្នកជំងឺដែលស្ថិតក្នុងស្ថានភាពធ្ងន់ធ្ងរ និងត្រូវការថែទាំពិសេស'
         : 'Provides continuous monitoring, advanced life-support systems, and specialized care for critically ill patients.',
+      image: '/image/image-department/ICU.JPG',
       icon: HeartPulse,
       color: 'bg-lime-50 text-lime-700 border-lime-200',
     },
@@ -320,9 +332,20 @@ export const HomePage: React.FC = () => {
                 className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
               >
                 <div className="space-y-4 text-center">
-                  <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg group/icon ${dept.color}`}>
-                    <IconComp className="w-8 h-8 transition-transform duration-700 ease-out group-hover/icon:rotate-[360deg]" />
-                  </div>
+                  {dept.image ? (
+                    <div className="-mx-2 -mt-2 overflow-hidden rounded-xl shadow-[0_10px_22px_-6px_rgba(15,76,138,0.4)] ring-1 ring-slate-900/5 transition-shadow duration-300 group-hover:shadow-[0_16px_30px_-8px_rgba(15,76,138,0.5)]">
+                      <img
+                        src={dept.image}
+                        alt={dept.title}
+                        loading="lazy"
+                        className="h-40 w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                  ) : (
+                    <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg group/icon ${dept.color}`}>
+                      <IconComp className="w-8 h-8 transition-transform duration-700 ease-out group-hover/icon:rotate-[360deg]" />
+                    </div>
+                  )}
                   <h3 className="text-lg font-bold text-[#0F4C8A] group-hover:text-[#0F4C8A] transition-colors">
                     {dept.title}
                   </h3>
