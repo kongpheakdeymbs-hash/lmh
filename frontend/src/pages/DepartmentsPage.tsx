@@ -9,7 +9,7 @@ import { Link } from 'react-router-dom';
 
 const departmentImageMap: Record<string, string> = {
   OPD: '/image/departments/opd.jpg',
-  EMERGENCY: '/image/departments/ED.JPG',
+  EMERGENCY: '/image/departments/ED2.jpg',
   RADIOLOGY: '/image/departments/Radiology.JPG',
   ONCOLOGY: '/image/departments/oncology.jpg',
   LAB: '/image/departments/lab.JPG',
@@ -129,7 +129,7 @@ export const DepartmentsPage: React.FC = () => {
           {departmentsToRender.map((dept) => (
             <div
               key={dept.id}
-              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-xl hover:shadow-slate-300/60"
+              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
             >
               <div className="relative h-48 overflow-hidden">
                 <img

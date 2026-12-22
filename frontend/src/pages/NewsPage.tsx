@@ -25,6 +25,16 @@ const toKhmerNumber = (value: number | string) =>
 
 const newsItems = [
   {
+    title: 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំ​ពិធីចុះ អនុស្សរណៈយោគយល់គ្នាជាថ្មីម្តងទៀត ជាមួយ INSTITUT PUBLIC DE CANCEROLOGIE STRAUSS EUROPE ដើម្បីបន្តការបណ្តុះបណ្តាលធនធានមនុស្ស របស់មន្ទីរពេទ្យ',
+    titleEn: 'Luang Me Hospital renews its MoU with the Institut de Cancérologie Strasbourg Europe (ICANS) to continue training its staff.',
+    excerpt: 'បន្ទាប់ពីកិច្ចសហការជាមួយគ្នារយៈពេលជិតពីរឆ្នាំ ក្នុងការបញ្ជូនបុគ្គលិក​ទៅទទួល​ការ​បណ្តុះបណ្តាល​នៅប្រទេសបារាំង លើបច្ចេកវិទ្យាព្យាបាលជំងឺ​មហារីកដោយកាំរស្មី ព្យាបាលដោយវេជ្ជសាស្រ្តគីមី និងវេជ្ជសាស្ត្រនុយក្លេអែរ នៅថ្ងៃ​ទី១៨ ខែកញ្ញា ឆ្នាំ២០២៦ មន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំ​ពិធីចុះ អនុស្សរណៈយោគយល់គ្នាជាថ្មីម្តងទៀត ជាមួយ INSTITUT PUBLIC DE CANCEROLOGIE STRAUSS EUROPE ដើម្បីបន្តការបណ្តុះបណ្តាលធនធានមនុស្ស របស់មន្ទីរពេទ្យ ។',
+    excerptEn: 'After nearly two years of cooperation in sending staff to France for training in radiotherapy, chemotherapy and nuclear medicine, on 18 September 2026 Luang Me Hospital held a ceremony to renew its Memorandum of Understanding with the Institut de Cancérologie Strasbourg Europe (ICANS), to continue training the hospital’s staff.',
+    date: 'ថ្ងៃទី១៨ ខែកញ្ញា ឆ្នាំ២០២៦',
+    category: 'training',
+    image: '/image/new7/9.jpg',
+    route: '/announcements7',
+  },
+  {
     title: 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ សហការជាមួយ Duke National University Singapore Academic Center រៀបចំសិក្ខាសាលាវេជ្ជសាស្ត្រ «មូលដ្ឋានគ្រឹះនៃវិធីចោះច្រឹបយកជាលិកា នាំផ្លូវដោយបច្ចេកវិទ្យាអេកូអង់ដូស្កុបពី (EUS-FNB)» ជាមួយការ Live ផ្ទាល់ពីបន្ទប់ប្រតិបត្តិការ លើកដំបូងក្នុងប្រទេស',
     titleEn: 'Luang Me Hospital and Duke-NUS Academic Medical Centre host the first live EUS-FNB workshop in Cambodia.',
     excerpt: 'សិក្ខាសាលាក្រោមប្រធានបទ First Principles in Endoscopic Ultrasound-Guided Fine Needle Biopsy (EUS-FNB) ដោយមានលោកសាស្ត្រាចារ្យ CHRISTOPHER JEN LOCK KHOR មកពីមន្ទីរពេទ្យ Singapore General Hospital ជាគ្រូឧទ្ទេស ព្រមទាំងការអនុវត្តផ្ទាល់ជាក់ស្តែងជាមួយអ្នកជំងឺ ។',

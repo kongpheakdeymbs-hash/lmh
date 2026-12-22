@@ -36,6 +36,20 @@ const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
   </svg>
 );
 
+const machineImages = [
+  { src: '/image/machine/MRI.JPG', name: 'MRI' },
+  { src: '/image/machine/CT-sim.png', name: 'CT Simulator' },
+  { src: '/image/machine/cath-lab.jpg', name: 'Cath Lab' },
+  { src: '/image/machine/ct-32.jpg', name: 'CT Scan 32-slice' },
+  { src: '/image/machine/mano.png', name: 'Mammography' },
+  { src: '/image/machine/x-ray.jpg', name: 'Digital X-ray' },
+  { src: '/image/machine/Linac.jpg', name: 'LINAC' },
+  { src: '/image/machine/machine1.jpg', name: 'Brachytherapy' },
+  { src: '/image/machine/machine2.jpg', name: 'Medical equipment' },
+  { src: '/image/machine/machine4.jpg', name: 'Endoscopy' },
+  { src: '/image/machine/lab.png', name: 'Laboratory' },
+];
+
 const heroSlides = [
   '/image/cover.jpg',
   '/image/news/new11.jpg',
@@ -206,7 +220,7 @@ export const HomePage: React.FC = () => {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link
                   to="/doctors"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F4C8A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_18px_35px_rgba(15,76,138,0.45)] transition-all duration-200 hover:bg-[#0D3F75] hover:shadow-[0_18px_40px_rgba(15,76,138,0.6)]"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F4C8A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_18px_35px_rgba(15,76,138,0.2)] transition-all duration-200 hover:bg-[#0D3F75] hover:shadow-[0_18px_40px_rgba(15,76,138,0.6)]"
                 >
                   {isKhmer ? 'ជួបគ្រូពេទ្យរបស់យើង' : 'Meet Our Doctors'}
                   <ArrowRight className="h-4 w-4" />
@@ -240,7 +254,7 @@ export const HomePage: React.FC = () => {
         </div>
 
         {/* Running text (ticker) under the cover */}
-        <div className="relative z-10 overflow-hidden glass-nav border-t border-blue-300/60 text-[#0F4C8A]">
+        <div className="relative z-10 overflow-hidden glass-nav border-t border-white/60 text-[#0F4C8A]">
           <div className="marquee-track flex w-max">
             {[0, 1].map((copy) => (
               <div
@@ -265,6 +279,25 @@ export const HomePage: React.FC = () => {
       </section>
       {/* Featured Medical Services */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        {/* Running strip of all machine images */}
+        <div className="relative overflow-hidden py-5 [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+          <div className="marquee-track flex w-max">
+            {[0, 1].map((copy) => (
+              <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 gap-4 pr-4">
+                {machineImages.map((m) => (
+                  <img
+                    key={m.src}
+                    src={m.src}
+                    alt={copy === 0 ? m.name : ''}
+                    loading="lazy"
+                    className="h-32 w-48 sm:h-40 sm:w-60 shrink-0 rounded-2xl object-cover border border-white/80 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)]"
+                  />
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="text-center space-y-3 max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0F4C8A] font-serif">
             {isKhmer ? 'ផ្នែកនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ' : 'Department of Luang Mè hospital'}
@@ -278,21 +311,13 @@ export const HomePage: React.FC = () => {
         </div>
 
         <div className="relative">
-          {/* Soft colour shapes so the glass boxes have something to blur */}
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-            <div className="absolute -left-10 top-4 h-72 w-72 rounded-full bg-[#0F4C8A]/30 blur-3xl" />
-            <div className="absolute left-1/3 top-1/3 h-80 w-80 rounded-full bg-sky-400/30 blur-3xl" />
-            <div className="absolute right-0 top-0 h-72 w-72 rounded-full bg-indigo-400/25 blur-3xl" />
-            <div className="absolute bottom-0 right-1/4 h-72 w-72 rounded-full bg-cyan-300/30 blur-3xl" />
-            <div className="absolute bottom-4 left-10 h-64 w-64 rounded-full bg-blue-300/30 blur-3xl" />
-          </div>
         <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredDepartments.map((dept, idx) => {
             const IconComp = dept.icon;
             return (
               <div
                 key={idx}
-                className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-lg shadow-slate-300/40 ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-xl hover:shadow-slate-300/60"
+                className="group flex flex-col justify-between space-y-4 rounded-2xl border border-white/80 bg-white/45 p-6 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/80 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
               >
                 <div className="space-y-4 text-center">
                   <div className={`mx-auto w-16 h-16 rounded-2xl flex items-center justify-center border shadow-sm transition-all duration-500 ease-out group-hover:-translate-y-1 group-hover:scale-110 group-hover:shadow-lg group/icon ${dept.color}`}>
