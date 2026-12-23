@@ -195,6 +195,52 @@ const linkDept = (id: number) => {
 };
 
 export const doctors: Doctor[] = [
+  // Hospital leadership, shown first on the Doctors page.
+  {
+    id: 101,
+    name: 'Assistant Professor SOU SYPHANNA',
+    nameKm: 'លោកសាស្ត្រ.ជំនួយ ស៊ូ ស៊ីផាណ្ណា',
+    specialty: 'Hospital Director',
+    specialtyKm: 'នាយកមន្ទីរពេទ្យ',
+    status: 'active',
+    image: '/image/dr1.jpg',
+  },
+  {
+    id: 102,
+    name: 'Assistant Professor TOUCH SOCHEAT',
+    nameKm: 'លោកសាស្ត្រ.ជំនួយ ទូច សុជាតិ',
+    specialty: 'Deputy Hospital Director',
+    specialtyKm: 'នាយករង',
+    status: 'active',
+    image: '/image/dr2.jpg',
+  },
+  {
+    id: 103,
+    name: 'Assistant Professor THAY MENGKRY',
+    nameKm: 'លោកសាស្ត្រ.ជំនួយ ថាយ ម៉េងគ្រី',
+    specialty: 'Deputy Hospital Director',
+    specialtyKm: 'នាយករង',
+    status: 'active',
+    image: '/image/dr4.jpg',
+  },
+  {
+    id: 104,
+    name: 'Dr Specialist CHHUN SOKHA',
+    nameKm: 'លោកវេជ្ជ.ឯកទេស ឈុន សុខា',
+    specialty: 'Deputy Hospital Director',
+    specialtyKm: 'នាយករង',
+    status: 'active',
+    image: '/image/dr3.jpg',
+  },
+  {
+    id: 105,
+    name: 'Dr Specialist SEAB BEL',
+    nameKm: 'លោកវេជ្ជ.ឯកទេស សៀប បែល',
+    specialty: 'Chief of Technical Office',
+    specialtyKm: 'ប្រធានការិយាល័យបច្ចេកទេស',
+    status: 'active',
+    image: '/image/dr5.jpg',
+  },
   {
     id: 1,
     name: 'Asst. Prof. Lam Kaovin',

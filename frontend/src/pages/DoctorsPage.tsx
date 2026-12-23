@@ -162,10 +162,14 @@ export const DoctorsPage: React.FC = () => {
                     <p className={`mt-2 text-sm font-medium leading-relaxed text-[#0F4C8A] ${isKhmer ? 'font-khmer' : ''}`}>
                       {specialty}
                     </p>
-                    <div className="mx-auto my-4 h-px w-12 bg-slate-200" />
-                    <p className={`text-sm leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
-                      {skill}
-                    </p>
+                    {skill && skill !== specialty && (
+                      <>
+                        <div className="mx-auto my-4 h-px w-12 bg-slate-200" />
+                        <p className={`text-sm leading-relaxed text-slate-500 ${isKhmer ? 'font-khmer' : ''}`}>
+                          {skill}
+                        </p>
+                      </>
+                    )}
 
                     {hasDetails && (
                       <div className="mt-5 w-full space-y-2 border-t border-slate-100 pt-4 text-left text-xs text-slate-600">
