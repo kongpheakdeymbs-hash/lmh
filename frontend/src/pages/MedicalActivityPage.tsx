@@ -24,23 +24,6 @@ const folder = '/image/medical activity';
 
 const activities: Activity[] = [
   {
-    id: 'asan-haeundae-paik-delegation-2026-10-29',
-    date: '2026-10-29',
-    dateKm: '២៩ តុលា ២០២៦',
-    department: 'Hospital Leadership',
-    departmentKm: 'ថ្នាក់ដឹកនាំមន្ទីរពេទ្យ',
-    title: 'Welcoming a Delegation from Asan Medical Center and Haeundae Paik Hospital, Republic of Korea',
-    titleKm: 'ការទទួលស្វាគមន៍គណៈប្រតិភូមកពី Asan Medical Center និង Haeundae Paik Hospital នៃសាធារណរដ្ឋកូរ៉េ',
-    description:
-      'On the morning of Thursday, 29 October 2026, the leadership of Luang Mè Hospital welcomed a delegation from Asan Medical Center and Haeundae Paik Hospital of the Republic of Korea, led by Professor Dr. KyungJoong Kim, a specialist in Endoscopic Ultrasound (EUS).\n\n' +
-      'During the meeting, the two sides also discussed cooperation focused on making human resource training more effective.',
-    descriptionKm:
-      'នាព្រឹកថ្ងៃព្រហស្បតិ៍ ៣រោច ខែអស្សុជ ឆ្នាំមមី អដ្ឋស័ក ពុទ្ធសករាជ ២៥៧០ ត្រូវនឹងថ្ងៃទី២៩ ខែតុលា ឆ្នាំ២០២៦ ថ្នាក់ដឹកនាំមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានទទួលស្វាគមន៍គណៈប្រតិភូមកពី Asan Medical Center និង Haeundae Paik Hospital នៃសាធារណរដ្ឋកូរ៉េ ដែលដឹកនាំដោយសាស្ត្រាចារ្យវេជ្ជបណ្ឌិត KyungJoong Kim ឯកទេសឆ្លុះអេកូតាមរយៈអង់ដូស្កូពី Endoscopic Ultrasound (EUS) ។\n\n' +
-      'ក្នុងជំនួបនេះ ក៏បានពិភាក្សាអំពីកិច្ចសហប្រតិបត្តិការផ្តោតលើការបណ្តុះបណ្តាលធនធានមនុស្សឲ្យកាន់តែមានប្រសិទ្ធភាព ។',
-    // 10.jpg is the same photo as 8.jpg, so it is left out.
-    images: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14].map((n) => `/image/new8/${n}.jpg`),
-  },
-  {
     id: 'oncology-mdt-meeting-2026-09-18',
     date: '2026-09-18',
     dateKm: '១៨ កញ្ញា ២០២៦',

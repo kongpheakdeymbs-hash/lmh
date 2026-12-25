@@ -392,7 +392,7 @@ export const doctors: Doctor[] = [
     skillKm: 'ឯកទេសកាយវិភាគវិទ្យា និងរោគវិទ្យា',
     departmentId: 6,
     status: 'active',
-    image: '/image/doctor-placeholder.svg',
+    image: '/image/dr-san-kimseang.jpg',
     department: linkDept(6),
   },
   {
@@ -434,7 +434,7 @@ export const doctors: Doctor[] = [
     specialtyKm: 'ឯកទេសវិទ្យុសាស្ត្រ និងរូបភាពវេជ្ជសាស្ត្រ',
     departmentId: 3,
     status: 'active',
-    image: '/image/doctor-placeholder.svg',
+    image: '/image/dr-ly-yulin.jpg',
     department: linkDept(3),
   },
   {
@@ -445,7 +445,7 @@ export const doctors: Doctor[] = [
     specialtyKm: 'ឯកទេសវិទ្យុសាស្ត្រ និងរូបភាពវេជ្ជសាស្ត្រ',
     departmentId: 3,
     status: 'active',
-    image: '/image/doctor-placeholder.svg',
+    image: '/image/dr-chim-chantara.jpg',
     department: linkDept(3),
   },
   {
@@ -500,7 +500,7 @@ export const doctors: Doctor[] = [
     specialtyKm: 'ឯកទេសប្រពោធនកម្ម និងសណ្តំ',
     departmentId: 13,
     status: 'active',
-    image: '/image/doctor-placeholder.svg',
+    image: '/image/dr-sok-sambath.jpg',
     department: linkDept(13),
   },
   {
@@ -511,7 +511,7 @@ export const doctors: Doctor[] = [
     specialtyKm: 'ឯកទេសសង្គ្រោះបន្ទាន់ ប្រពោធនកម្ម និងសណ្តំ',
     departmentId: 2,
     status: 'active',
-    image: '/image/doctor-placeholder.svg',
+    image: '/image/dr-sao-vathanara.jpg',
     department: linkDept(2),
   },
   {

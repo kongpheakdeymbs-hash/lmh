@@ -163,20 +163,20 @@ export const NewsPage: React.FC = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700;800&family=Kantumruy+Pro:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Siemreap&display=swap');
 
         body {
           background: #f8fafc;
           color: #0f172a;
-          font-family: 'Battambang', 'Arial', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .k-header {
-          font-family: 'Kantumruy Pro', 'Battambang', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .k-body {
-          font-family: 'Battambang', 'Arial', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .k-latin {
