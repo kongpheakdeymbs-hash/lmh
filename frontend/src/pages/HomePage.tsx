@@ -16,7 +16,7 @@ import {
   HeartHandshake,
   MapPin,
 } from 'lucide-react';
-import { ElasticText } from '../components/ElasticText';
+import { SlideRevealText } from '../components/SlideRevealText';
 
 const WomanIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
   <svg
@@ -214,17 +214,17 @@ export const HomePage: React.FC = () => {
                 }`}
                 style={isKhmer ? { wordSpacing: '0.1em', letterSpacing: '0.01em' } : undefined}
               >
-                <ElasticText
+                <SlideRevealText
                   key={`l1-${isKhmer}`}
                   className="block"
                   text={isKhmer ? 'មន្ទីរពេទ្យថ្នាក់ជាតិ' : 'The National'}
-                  delay={0.1}
+                  delay={0.2}
                 />
-                <ElasticText
+                <SlideRevealText
                   key={`l2-${isKhmer}`}
                   className="mt-3 block"
                   text={isKhmer ? 'ឯកទេសព្យាបាលជំងឺមហារីក' : 'Cancer Hospital'}
-                  delay={isKhmer ? 0.35 : 0.7}
+                  delay={0.6}
                 />
               </h1>
 
