@@ -180,7 +180,7 @@ export const NewsPage: React.FC = () => {
         }
 
         .k-latin {
-          font-family: 'Inter', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .line-clamp-2 {
