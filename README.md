@@ -31,7 +31,7 @@ project/
 │   │   ├── types/        # TypeScript models
 │   │   ├── App.tsx
 │   │   └── main.tsx
-│   ├── public/           # image/ and images/ assets, _redirects
+│   ├── public/           # image/ and images/ assets
 │   └── package.json
 ├── docs/
 ├── package.json          # thin wrapper → frontend scripts
@@ -58,19 +58,20 @@ npm run build          # builds frontend/ → frontend/dist
 npm run preview        # preview the production build locally
 ```
 
-The output in `frontend/dist` is a static bundle. `frontend/public/_redirects`
-contains the SPA fallback (`/*  /index.html  200`) for client-side routing.
+The output in `frontend/dist` is a static bundle.
 
 ---
 
-## Deploy (static hosting)
+## Deploy (Cloudflare Workers)
 
-Deploy `frontend/dist` to any static host. For example, **Cloudflare Pages** or **Netlify**:
+[`wrangler.jsonc`](wrangler.jsonc) serves `frontend/dist` as static assets. Its
+`not_found_handling` setting makes deep links (e.g. `/doctors`) resolve to the SPA on refresh.
 
-- **Build command:** `npm --prefix frontend install && npm --prefix frontend run build`
-- **Output directory:** `frontend/dist`
+When importing the repository in the Cloudflare dashboard, use:
 
-The included `_redirects` file makes deep links (e.g. `/doctors`) resolve to the SPA on refresh.
+- **Build command:** `npm run build`
+- **Deploy command:** `npx wrangler deploy`
+- **Root directory:** leave empty (repository root)
 
 ---
 
