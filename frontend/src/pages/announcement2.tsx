@@ -69,14 +69,14 @@ export const AnnouncementPageTwo: React.FC = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Kantumruy+Pro:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Siemreap&display=swap');
 
         .khmer-news-body {
-          font-family: 'Kantumruy Pro', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .khmer-news-title {
-          font-family: 'Battambang', 'Kantumruy Pro', sans-serif;
+          font-family: 'Inter', 'Siemreap', sans-serif;
         }
 
         .khmer-news-article p {

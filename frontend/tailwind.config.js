@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      // Inter for Latin text, Siemreap for Khmer (Inter has no Khmer letters).
+      fontFamily: {
+        sans: ['Inter', 'Siemreap', 'sans-serif'],
+      },
       colors: {
         navy: {
           DEFAULT: '#0B1D2E',

@@ -29,12 +29,11 @@ const machines: { src: string; km: string; en: string; descKm: string; descEn: s
   },
   {
     src: '/image/machine/machine1.jpg',
-    km: 'ម៉ាស៊ីនព្យាបាលដោយកាំរស្មីខាងក្នុង (Brachytherapy)',
-    en: 'HDR Brachytherapy (Flexitron)',
+    km: '',
+    en: 'Targeted Therapy, Radiation Therapy and Brachytherapy',
     descKm:
-      'ការព្យាបាលដោយដាក់ប្រភពកាំរស្មីនៅជិត ឬក្នុងដុំសាច់ផ្ទាល់ ជាពិសេសសម្រាប់មហារីកមាត់ស្បូន ដោយមានការគាំទ្រពីការប្រើថ្នាំសណ្តំ។',
-    descEn:
-      'Internal radiotherapy that places a radiation source directly at or inside the tumour, commonly used for cervical cancer, with anaesthesia support.',
+      'ការព្យាបាលជំងឺមហារីក​ដោយឱសថវេជ្ជសាស្ត្រគីមី ឱសថ​ប្រព័ន្ធភាពស៊ាំ ការព្យាបាលដោយកាំរស្មី និង​ស្អំស្បូន (Brachy Therapy) ដោយប្រើប្រាស់បច្ចេកវិទ្យាទំនើប',
+    descEn: '',
   },
 ];
 
@@ -170,18 +169,24 @@ export const OncologyPage: React.FC = () => {
               >
                 <img
                   src={m.src}
-                  alt={isKhmer ? m.km : m.en}
+                  alt={isKhmer && m.km ? m.km : m.en}
                   loading="lazy"
                   className="w-full h-72 object-cover"
                 />
                 <figcaption className="p-6 space-y-3">
                   <div>
-                    <span className="font-khmer block text-lg font-bold text-[#0F4C8A]">{m.km}</span>
-                    <span className="block text-sm font-semibold text-slate-500 mt-0.5">{m.en}</span>
+                    {m.km ? (
+                      <>
+                        <span className="font-khmer block text-lg font-bold text-[#0F4C8A]">{m.km}</span>
+                        <span className="block text-sm font-semibold text-slate-500 mt-0.5">{m.en}</span>
+                      </>
+                    ) : (
+                      <span className="block text-lg font-bold text-[#0F4C8A]">{m.en}</span>
+                    )}
                   </div>
                   <p className="text-gray-700 leading-relaxed">
                     <span className="font-khmer block">{m.descKm}</span>
-                    <span className="block text-sm text-slate-500 mt-1">{m.descEn}</span>
+                    {m.descEn && <span className="block text-sm text-slate-500 mt-1">{m.descEn}</span>}
                   </p>
                 </figcaption>
               </figure>
