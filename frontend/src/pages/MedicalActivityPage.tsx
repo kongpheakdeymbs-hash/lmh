@@ -24,6 +24,129 @@ const folder = '/image/medical activity';
 
 const activities: Activity[] = [
   {
+    id: 'giant-phyllodes-tumor-mastectomy',
+    date: '2026-02-22',
+    dateKm: '២២ កុម្ភៈ ២០២៦',
+    department: 'Gynecology Team',
+    departmentKm: 'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្ត្រី',
+    title: 'Successful Mastectomy for a Giant Malignant Phyllodes Tumor of the Right Breast',
+    titleKm: 'ការវះកាត់យកសុដន់ខាងស្តាំទាំងមូល (Right mastectomy) ដោយជោគជ័យ លើអ្នកជំងឺមានដុំសាច់កាចដ៏ធំ (Malignant giant phyllodes tumor)',
+    description:
+      'The specialist gynecology doctors at Luang Mè Hospital operated on a woman with a giant malignant tumor of the right breast that had become an ulcerated, foul-smelling wound (necrotic malignant giant phyllodes tumor of the right breast). It caused her severe pain, heavy loss of blood cells and an infection that had entered the bloodstream. After the successful removal of the whole right breast (right mastectomy), which weighed nearly 11 kg, the patient continued to be closely monitored in the Intensive Care Unit (ICU).\n\n' +
+      'Please come and consult our specialist doctors for more information about better treatment.',
+    descriptionKm:
+      'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្រ្តីនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានធ្វើការវះកាត់ជូនស្រ្តីដែលមានដុំសាច់កាចដ៏ធំ និងកររោគជាដំបៅរលួយពោរពេញដោយក្លឹនអសោចនៅសុដន់ខាងស្តាំ (Necrotic malignant giant phyllodes tumor of the right breast) ដែលធ្វើឱ្យអ្នកជំងឺមានការឈឺចាប់ខ្លាំង និងបាត់បង់គ្រាប់ឈាមច្រើន ព្រមទាំងមានឆ្លងមេរោគចូលទៅក្នុងឈាម ។  ក្រោយការវះកាត់យកសុដន់ខាងស្តាំទាំងមូល (Right mastectomy) ដោយជោគជ័យ ដែលមានទម្ងន់រហូតដល់ជិត ១១គីឡូក្រាម អ្នកជំងឺត្រូវបានតាមដានយ៉ាងយកចិត្តទុកដាក់បន្ត នៅផ្នែកប្រពោធនកម្ម(ICU) ។\n\n' +
+      'សូមមកធ្វើការប្រឹក្សាយោបល់ ជាមួយក្រុមគ្រូពេទ្យឯកទេសនៃមន្ទីរពេទ្យ ដើម្បីទទួលបានព័ត៌មានបន្ថែមសម្រាប់ការព្យាបាលឲ្យកាន់តែល្អប្រសើរ ។',
+    // The team photo comes first; the clinical close-ups (1151, 1146) come last.
+    images: [1147, 1148, 1149, 1150, 1152, 1153, 1151, 1146].map(
+      (n) => `${folder}/medical6/photo_2026-02-22_14-02-49_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'giant-ovarian-cyst-10kg',
+    date: '2026-02-26',
+    dateKm: '២៦ កុម្ភៈ ២០២៦',
+    department: 'Gynecology Team',
+    departmentKm: 'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្ត្រី',
+    title: 'Successful Surgery to Remove a Giant 10 kg Ovarian Cyst',
+    titleKm: 'ការវះកាត់គីសដៃស្បូនយ៉ាងធំ ទម្ងន់ ១០kg ប្រកបដោយជោគជ័យ',
+    description:
+      'The specialist gynecology doctors at Luang Mè Hospital successfully operated on a 44-year-old patient with a giant ovarian cyst weighing 10 kg (one fifth of the patient\'s body weight).\n\n' +
+      'Please come and consult our specialist doctors for more information about better treatment.',
+    descriptionKm:
+      'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្រ្តីនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានធ្វើការវះកាត់ករណី គីសដៃស្បូនយ៉ាងធំដែលមានទម្ងន់ ១០kg (១/៥ នៃទម្ងន់អ្នកជំងឺ) ជូនអ្នកជំងឺអាយុ ៤៤ឆ្នាំ ប្រកបដោយជោគជ័យ។\n\n' +
+      'សូមមកធ្វើការប្រឹក្សាយោបល់ ជាមួយក្រុមគ្រូពេទ្យឯកទេសនៃមន្ទីរពេទ្យ ដើម្បីទទួលបានព័ត៌មានបន្ថែមសម្រាប់ការព្យាបាលឲ្យកាន់តែល្អប្រសើរ ។',
+    images: [1155, 1156, 1157, 1158, 1159, 1160].map(
+      (n) => `${folder}/medical5/photo_2026-02-26_09-05-42_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'external-ptbd-biliary-drainage',
+    date: '2026-02-27',
+    dateKm: '២៧ កុម្ភៈ ២០២៦',
+    department: 'Medical Imaging and Interventional Radiology',
+    departmentKm: 'ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្ត្រ',
+    title: 'External PTBD (Percutaneous Transhepatic Biliary Drainage) for a Bile Duct Blocked by Stomach Cancer',
+    titleKm: 'ការព្យាបាលការកកស្ទះទឹកប្រមាត់ លើអ្នកជំងឺមហារីកក្រពះ តាមវិធីសាស្ត្រ External PTBD (Percutaneous Transhepatic Biliary Drainage)',
+    description:
+      'The interventional radiology team at Luang Mè Hospital treated a patient with stomach cancer that had spread and was pressing on the bile duct, using a puncture technique that drains the bile outside the body through only a small wound.\n\n' +
+      'External PTBD (Percutaneous Transhepatic Biliary Drainage) is a method of placing a tube through the skin and liver to drain bile outside the body, in order to relieve a bile duct blockage.',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសអន្តរាគមន៍រូបភាពវេជ្ជសាស្រ្តនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានព្យាបាលអ្នកជំងឺមហារីកក្រពះ រួចរីករាលដាលនៅសង្កត់លើផ្លូវទឹកប្រមាត់ តាមវិធីសាស្រ្តចោះបង្ហូរចេញមកក្រៅដោយមានស្នាមរបួសតូច។\n\n' +
+      'External PTBD (Percutaneous Transhepatic Biliary Drainage) គឺជាវិធីសាស្ត្រដាក់បំពង់បង្ហូរទឹកប្រមាត់ចេញក្រៅរាងកាយ តាមរយៈស្បែក និងថ្លើម ដើម្បីបន្ធូរការកកស្ទះទឹកប្រមាត់ ។',
+    images: [1161, 1162, 1163, 1164, 1165, 1166, 1167, 1168, 1169].map(
+      (n) => `${folder}/medical4/photo_2026-02-27_19-18-25_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'microdochectomy-nipple-discharge',
+    date: '2026-03-01',
+    dateKm: '០១ មីនា ២០២៦',
+    department: 'Gynecology Team',
+    departmentKm: 'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្ត្រី',
+    title: 'Microdochectomy for Abnormal (Pathologic) Nipple Discharge',
+    titleKm: 'ការវះកាត់យកបំពង់បង្ហូរទឹកដោះមួយខ្សែ (Microdochectomy) ជូនស្ត្រីដែលមានការហូរទឹកតាមក្បាលសុដន់ខុសប្រក្រតី',
+    description:
+      'The specialist gynecology doctors at Luang Mè Hospital operated on a woman with abnormal nipple discharge (pathologic nipple discharge), removing the single suspicious milk duct (microdochectomy).\n\n' +
+      'The incision, about 2-3 cm long at the outer edge of the areola (periareolar incision), leaves little visible scar once healed.\n\n' +
+      'Abnormal nipple discharge (about 5-20% of cases may be caused by breast cancer) has features such as:\n' +
+      '- Comes out on its own, without squeezing\n' +
+      '- Comes from only one opening on the nipple\n' +
+      '- Occurs in only one breast\n' +
+      '- Is bloody, clear and watery, or brown.',
+    descriptionKm:
+      'ក្រុមវេជ្ជបណ្ឌិតឯកទេសរោគស្រ្តីនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានធ្វើការវះកាត់ជូនស្រ្តីដែលមានការហូរទឹកតាមក្បាលសុដន់ខុសប្រក្រតី (Pathologic nipple discharge)ដោយវះកាត់យកបំពង់បង្ហូរទឹកដោះមួយខ្សែដែលសង្ស័យ (Microdochectomy) ។\n\n' +
+      'ស្នាមវះកាត់ប្រហែល២-៣សម នៅតំបន់ខាងក្រៅគល់ក្បាលសុដន់(periareolar incision) មិនសូវឃើញមានស្នាមក្រោយពេលជាសះស្បើយ ។\n\n' +
+      'ការហូរទឹកពីចុងក្បាលសុដន់ដែលមិនធម្មតា(ប្រហែល ៥-២០% អាចបង្កដោយដុំមហារីកសុដន់) មានលក្ខណៈដូចជា៖\n' +
+      '-ចេញដោយឯកឯង មិនចាំបាច់សង្កត់\n' +
+      '-ចេញពីរន្ធតែមួយលើក្បាលសុដន់\n' +
+      '-កើតនៅសុដន់ខាងតែមួយ\n' +
+      '-ពណ៌ឈាម ទឹកថ្លាៗ ឬពណ៌ត្នោត ។',
+    images: [1171, 1172, 1173].map(
+      (n) => `${folder}/medical3/photo_2026-03-01_17-51-58_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'residual-rectal-net-eid',
+    date: '2026-03-24',
+    dateKm: '២៤ មីនា ២០២៦',
+    department: 'Endoscopy Department',
+    departmentKm: 'ផ្នែកអង់ដូស្កុប',
+    title: 'Successful Removal of a Residual Rectal Neuroendocrine Tumor (NET) by Endoscopic Intermuscular Dissection (EID)',
+    titleKm: 'ការកាត់ដុំសាច់ Neuroendocrine tumor (NET) នៅតំបន់បាតពោះវៀនធំ (Rectum) ដោយជោគជ័យ តាមវិធីសាស្ត្រ EID (Endoscopic Intermuscular Dissection)',
+    description:
+      'The specialist gastroenterology team of the Endoscopy Department at Luang Mè Hospital removed a tumor in the rectum of a patient referred from Siem Reap province. The tumor had come back about 2 months after an earlier removal.\n\n' +
+      'It was a neuroendocrine tumor (NET), a type that arises from abnormal cells of the nervous and endocrine systems. This was a residual rectal NET with severe fibrosis (hard scar tissue) after the earlier treatment by EMR (Endoscopic Mucosal Resection).\n\n' +
+      'The team successfully removed the tumor using EID (Endoscopic Intermuscular Dissection), a technique that cuts down to the muscle layer of the bowel wall through an endoscope, with no need for open abdominal surgery.',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសក្រពះពោះវៀន នៃផ្នែកអង់ដូស្កុប (Endoscopy Department) នៅមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានអនុវត្តការព្យាបាលដោយកាត់ដុំសាច់ នៅតំបន់បាតពោះវៀនធំ (Rectum) លើអ្នកជំងឺម្នាក់ ដែលត្រូវបានបញ្ជូនមកពីខេត្តសៀមរាប ។  ដុំសាច់នេះបានកើតឡើងវិញ បន្ទាប់ពីការកាត់ចេញមុននេះ ប្រហែល ២ ខែ ។\n\n' +
+      'វាជាប្រភេទដុំសាច់ដែលកើតឡើងពីភាពមិនប្រក្រតីនៃកោសិកាប្រព័ន្ធប្រសាទ និងកោសិកាអង់ដូក្រីន (Neuroendocrine tumor - NET) ដែលនៅសល់ (Residual Rectum NET) និងមានសភាពជាលិកាស្នាមរឹងខ្លាំង (severe fibrosis) បន្ទាប់ពីការព្យាបាលដោយវិធី EMR (Endoscopic Mucosal Resection) មុននេះ ។\n\n' +
+      'ក្រុមគ្រូពេទ្យឯកទេសបានធ្វើការកាត់ដុំសាច់ដោយប្រើវិធីសាស្ត្រ EID (Endoscopic Intermuscular Dissection) ដែលជាបច្ចេកទេសកាត់ដល់ស្រទាប់សាច់ដុំរបស់ជញ្ជាំងពោះវៀន តាមរយៈអង់ដូស្កុប ប្រកបដោយជោគជ័យ ដោយមិនចាំបាច់វះកាត់បើកពោះឡើយ ។',
+    images: [1380, 1381, 1382, 1383, 1384, 1385, 1386].map(
+      (n) => `${folder}/medical2/photo_2026-03-24_07-42-24_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'tace-hcc-biplane-angiography',
+    date: '2026-05-21',
+    dateKm: '២១ ឧសភា ២០២៦',
+    department: 'Medical Imaging and Interventional Radiology',
+    departmentKm: 'ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្ត្រ',
+    title: 'Successful TACE Treatment for Liver Cancer (HCC) Using Biplane Angiography',
+    titleKm: 'ការព្យាបាលជំងឺមហារីកថ្លើមប្រភេទ HCC ដោយជោគជ័យ តាមបច្ចេកទេស TACE ដោយប្រើប្រាស់ម៉ាស៊ីន Biplane Angiography',
+    description:
+      'The specialist radiology team of the Department of Medical Imaging and Interventional Radiology at Luang Mè Hospital successfully performed TACE (Transarterial Chemoembolization), using a Biplane Angiography system, for a patient with HCC (Hepatocellular Carcinoma), a type of liver cancer.\n\n' +
+      'TACE delivers chemotherapy through the blood vessels directly into the liver tumour and blocks the vessels that supply it with blood. This slows the growth of the cancer cells and helps make treatment more effective. It does not require major surgery, and helps patients feel better quickly.\n\n' +
+      'Please come and consult our specialist doctors for more information about better treatment.',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសវិទ្យុសាស្ត្រ ផ្នែករូបភាពវេជ្ជសាស្ត្រ និងអន្តរាគមន៍វិទ្យុសាស្ត្រ (Department of Medical Imaging and Interventional Radiology) នៃមន្ទីរពេទ្យ  ហ្លួង ម៉ែ បាន​ធ្វើការព្យាបាលដោយ បច្ចេកទេស TACE ( Transarterial Chemoembolization) ដោយជោគជ័យ ដោយប្រើប្រាស់ម៉ាស៊ីន Biplane Angiography សម្រាប់អ្នកជំងឺមហារីកថ្លើមប្រភេទ HCC (Hepatocellular Carcinoma) ។\n\n' +
+      'TACE គឺជាវិធីសាស្ត្រ ព្យាបាលដោយបញ្ចូលថ្នាំគីមី​តាមសរសៃឈាមចូលទៅកាន់ដុំមហារីកថ្លើមដោយផ្ទាល់ ហើយបិទសរសៃឈាមដែលផ្គត់ផ្គង់ឈាមទៅដុំមហារីក ដើម្បីកាត់បន្ថយការលូតលាស់របស់កោសិកាមហារីក និងជួយបង្កើនប្រសិទ្ធភាពនៃការព្យាបាល និងជាវិធីសាស្ត្រ​ដែលមិនចាំបាច់វះកាត់ធំ ព្រមទាំងឲ្យអ្នកជំងឺបានធូរស្បើយឆាប់រហ័ស ។\n\n' +
+      'សូមមកធ្វើការប្រឹក្សាយោបល់ ជាមួយក្រុមគ្រូពេទ្យឯកទេសនៃមន្ទីរពេទ្យ ដើម្បីទទួលបានព័ត៌មានបន្ថែមសម្រាប់ការព្យាបាលឲ្យកាន់តែល្អប្រសើរ ។',
+    images: [1645, 1646, 1647, 1648, 1649, 1650, 1651, 1652].map(
+      (n) => `${folder}/medical1/photo_2026-05-22_20-24-11_${n}.jpg`,
+    ),
+  },
+  {
     id: 'oncology-mdt-meeting-2026-09-18',
     date: '2026-09-18',
     dateKm: '១៨ កញ្ញា ២០២៦',

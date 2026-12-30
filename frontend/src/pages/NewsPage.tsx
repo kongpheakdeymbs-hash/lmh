@@ -25,6 +25,26 @@ const toKhmerNumber = (value: number | string) =>
 
 const newsItems = [
   {
+    title: 'ក្រុមប្រឹក្សាភិបាលនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំកិច្ចប្រជុំលើកទី៤ ឆ្នាំ២០២៦',
+    titleEn: 'Luang Me Hospital Board of Directors holds its fourth meeting of 2026.',
+    excerpt: 'នាថ្ងៃចន្ទ ៤រោច ខែមិគសិរ ឆ្នាំមមី អដ្ឋស័ក ព.ស.២៥៧០ ត្រូវនឹងថ្ងៃទី២៨ ខែធ្នូ ឆ្នាំ២០២៦ ក្រុមប្រឹក្សាភិបាលនៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំកិច្ចប្រជុំលើកទី៤  ឆ្នាំ២០២៦ ក្រោមអធិបតីភាព​ឯកឧត្តម ង៉ូវ កាង ប្រធានក្រុមប្រឹក្សាភិបាល និងដោយមានការអញ្ជើញចូលរួមពី ឯកឧត្តម លោកជំទាវ សមាជិក សមាជិកា​ក្រុមប្រឹក្សាភិបាល មន្ត្រីត្រួតពិនិត្យថវិកាប្រចាំមន្ទីរពេទ្យ និងថ្នាក់ដឹកនាំ​របស់​មន្ទីរពេទ្យ ដើម្បីពិនិត្យវឌ្ឍនភាពមន្ទីរពេទ្យ របាយការណ៍​ហិរញ្ញវត្ថុត្រីមាសទី៤ ឆ្នាំ២០២៦ និងទិសដៅការងារ​សម្រាប់ ឆ្នាំ២០២៧ ។',
+    excerptEn: 'On Monday, 28 December 2026, the Board of Directors of Luang Me Hospital held its fourth meeting of 2026, chaired by H.E. Ngov Kang, Chairman of the Board.',
+    date: 'ថ្ងៃទី២៨ ខែធ្នូ ឆ្នាំ២០២៦',
+    category: 'conference',
+    image: '/image/news9/photo_2026-12-28_15-08-21_2820.jpg',
+    route: '/announcements9',
+  },
+  {
+    title: 'សម្តេចព្រះមហាក្សត្រី ព្រះវររាជមាតាជាតិខ្មែរ ប្រោសព្រះរាជទាននូវព្រះរាជអំណោយដ៏ថ្លៃថ្លា ដល់អ្នកជំងឺដែលកំពុងសម្រាកព្យាបាលនៅមន្ទីរពេទ្យ ហ្លួង ម៉ែ',
+    titleEn: 'Her Majesty the Queen Mother grants royal gifts to patients at Luang Me Hospital.',
+    excerpt: 'ទូលព្រះបង្គំជាខ្ញុំទាំងអស់គ្នា សូមព្រះបរមរាជានុញ្ញាត ថ្លែងអំណរ​ព្រះរាជគុណ និងចងចាំជានិច្ចនូវព្រះរាជគុណូបការៈដ៏ថ្លៃថ្លារបស់ សម្តេចព្រះមហាក្សត្រី ព្រះវររាជមាតាជាតិខ្មែរ ជាទីគោរព​សក្ការៈ​ដ៏ខ្ពង់ខ្ពស់បំផុត ដែលព្រះអង្គសព្វព្រះរាជហឫទ័យ​ប្រោសព្រះរាជទាន​នូវព្រះរាជអំណោយដ៏ថ្លៃថ្លា ជា ទឹកបរិសុទ្ធដបធំ ចំនួន ៣០កេស និងឃីត ចំនួន ២៦៤ កញ្ចប់ (ក្នុងមួយឃីតមានទឹកក្រូច ២កំប៉ុង, ទឹកបរិសុទ្ធ ២ដប, មី ១០កញ្ចប់, អង្ករ ១គីឡូក្រាម, សារុង ១ និងក្រមា ១) ដល់អ្នកជំងឺដែលកំពុងសម្រាកព្យាបាលនៅមន្ទីរពេទ្យ ដែលនេះបានបង្ហាញពីព្រះទ័យយកចិត្តទុកដាក់ចំពោះកូន ចៅ ចៅទួត របស់ព្រះអង្គ ដែលកំពុងសម្រាកព្យាបាលជំងឺ ឱ្យឆាប់បានជាសះស្បើយ និងត្រលប់ទៅគេហដ្ឋានវិញ ។',
+    excerptEn: 'We express our profound gratitude to Her Majesty the Queen Mother of Cambodia, and will always remember her kindness, for graciously granting royal gifts to the patients receiving inpatient care at the hospital: 30 cases of large bottles of purified water and 264 gift kits.',
+    date: 'ថ្ងៃទី២៨ ខែវិច្ឆិកា ឆ្នាំ២០២៦',
+    category: 'humanity',
+    image: '/image/News8/1.jpg',
+    route: '/announcements8',
+  },
+  {
     title: 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំ​ពិធីចុះ អនុស្សរណៈយោគយល់គ្នាជាថ្មីម្តងទៀត ជាមួយ INSTITUT PUBLIC DE CANCEROLOGIE STRAUSS EUROPE ដើម្បីបន្តការបណ្តុះបណ្តាលធនធានមនុស្ស របស់មន្ទីរពេទ្យ',
     titleEn: 'Luang Me Hospital renews its MoU with the Institut de Cancérologie Strasbourg Europe (ICANS) to continue training its staff.',
     excerpt: 'បន្ទាប់ពីកិច្ចសហការជាមួយគ្នារយៈពេលជិតពីរឆ្នាំ ក្នុងការបញ្ជូនបុគ្គលិក​ទៅទទួល​ការ​បណ្តុះបណ្តាល​នៅប្រទេសបារាំង លើបច្ចេកវិទ្យាព្យាបាលជំងឺ​មហារីកដោយកាំរស្មី ព្យាបាលដោយវេជ្ជសាស្រ្តគីមី និងវេជ្ជសាស្ត្រនុយក្លេអែរ នៅថ្ងៃ​ទី១៨ ខែកញ្ញា ឆ្នាំ២០២៦ មន្ទីរពេទ្យ ហ្លួង ម៉ែ បានរៀបចំ​ពិធីចុះ អនុស្សរណៈយោគយល់គ្នាជាថ្មីម្តងទៀត ជាមួយ INSTITUT PUBLIC DE CANCEROLOGIE STRAUSS EUROPE ដើម្បីបន្តការបណ្តុះបណ្តាលធនធានមនុស្ស របស់មន្ទីរពេទ្យ ។',

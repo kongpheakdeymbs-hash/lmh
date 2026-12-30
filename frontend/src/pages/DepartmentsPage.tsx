@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Department } from '../types';
 import { departments } from '../data/catalog';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -51,6 +51,37 @@ const getDepartmentDescription = (dept: Department, isKhmer: boolean) => {
   return dept.description || 'Department information is currently unavailable.';
 };
 
+/** Fades its card up once, the first time it scrolls into view. */
+const RevealCard: React.FC<{ delay: number; children: React.ReactNode }> = ({ delay, children }) => {
+  const ref = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setVisible(true);
+        observer.disconnect();
+      },
+      { threshold: 0.1 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={ref}
+      className={`dept-reveal h-full ${visible ? 'is-visible' : ''}`}
+      style={{ animationDelay: `${delay}ms` }}
+    >
+      {children}
+    </div>
+  );
+};
+
 export const DepartmentsPage: React.FC = () => {
   const { isKhmer } = useLanguage();
   const [searchTerm, setSearchTerm] = useState('');
@@ -73,6 +104,7 @@ export const DepartmentsPage: React.FC = () => {
         const searchableText = [
           dept.name,
           dept.nameKm,
+          dept.code?.replace(/_/g, ' '),
           dept.description,
           dept.descKm,
           dept.head,
@@ -89,10 +121,10 @@ export const DepartmentsPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
       {/* Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
+        <h1 className="dept-enter text-3xl sm:text-4xl font-extrabold text-[#0F4C8A] font-serif">
           {isKhmer ? 'ផ្នែកព្យាបាលទាំងអស់' : 'Medical Departments'}
         </h1>
-        <p className="text-sm text-slate-600">
+        <p className="dept-enter text-sm text-slate-600" style={{ animationDelay: '100ms' }}>
           {isKhmer
             ? 'មន្ទីរពេទ្យ ហ្លួងម៉ែ មានផ្នែកព្យាបាលឯកទេសជាច្រើន ប្រកបដោយសម្ភារៈទំនើប និងគ្រូពេទ្យជំនាញ'
             : 'Comprehensive clinical specialties equipped with modern diagnostic & treatment technology.'}
@@ -100,7 +132,7 @@ export const DepartmentsPage: React.FC = () => {
       </div>
 
       {/* Search Filter Bar */}
-      <div className="max-w-md mx-auto">
+      <div className="dept-enter max-w-md mx-auto" style={{ animationDelay: '200ms' }}>
         <Search
           value={searchTerm}
           onChange={setSearchTerm}
@@ -126,16 +158,16 @@ export const DepartmentsPage: React.FC = () => {
             <div className="absolute bottom-0 right-1/4 h-80 w-80 rounded-full bg-sky-300/30 blur-3xl" />
           </div>
         <div className="relative grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-          {departmentsToRender.map((dept) => (
+          {departmentsToRender.map((dept, index) => (
+            <RevealCard key={dept.id} delay={(index % 3) * 100}>
             <div
-              key={dept.id}
-              className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
+              className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-white/80 bg-white/45 shadow-[0_12px_24px_-6px_rgba(15,76,138,0.2)] ring-1 ring-slate-900/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/70 hover:shadow-[0_20px_36px_-8px_rgba(15,76,138,0.3)]"
             >
               <div className="relative h-48 overflow-hidden">
                 <img
                   src={getDepartmentImage(dept)}
                   alt={getDepartmentName(dept, isKhmer)}
-                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F4C8A]/50 via-[#0F4C8A]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               </div>
@@ -194,10 +226,11 @@ export const DepartmentsPage: React.FC = () => {
                       ? 'មើលគ្រូពេទ្យក្នុងផ្នែកនេះ'
                       : 'View Specialists'}
                   </span>
-                  <ArrowRight className="w-3 h-3" />
+                  <ArrowRight className="w-3 h-3 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>
+            </RevealCard>
           ))}
         </div>
         </div>

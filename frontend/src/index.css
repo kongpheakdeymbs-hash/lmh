@@ -314,3 +314,28 @@
     animation: none;
   }
 }
+
+/* Departments page: the heading fades up on load, cards as they scroll in. */
+@keyframes deptFadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+
+.dept-enter,
+.dept-reveal.is-visible {
+  animation: deptFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.dept-reveal:not(.is-visible) {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dept-enter,
+  .dept-reveal.is-visible {
+    animation: none;
+  }
+  .dept-reveal:not(.is-visible) {
+    opacity: 1;
+  }
+}
