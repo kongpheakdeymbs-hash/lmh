@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 import { HospitalLogo } from './HospitalLogo';
-import { MapPin, Phone, Mail, Clock, Heart } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const { isKhmer } = useLanguage();
@@ -31,10 +31,6 @@ export const Footer: React.FC = () => {
                 ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ ជា​មន្ទីរពេទ្យងថ្នាក់ជាតិ​ ឯកទេសព្យាបាលជំងងឺមហារីក ដែលផ្ដល់ជូននូវសេវាព្យាបាល ថែទាំ និងពិនិត្យសុខភាព ទូទៅយ៉ាងទូលំទូលាយ ជាពិសេសផ្តោតសំខាន់ទៅលើការព្យាបាលជំងឺមហារីកគ្រប់េប្រភេទ ដោយបច្ចេកវិទ្យាទំនើប ជាមួយវេជ្ជបណ្ឌិត ឯកទេសដែលមានជំនាញវិជ្ជាជីវៈខ្ពស់ ផ្តល់នូវទំនុកចិត្ត និងក្តីសង្ឃឹម'
                 : 'Luang Mae Hospital is a national specialized cancer hospital that provides comprehensive general healthcare, examination, and treatment services. It focuses particularly on treating all types of cancer using modern technology and highly skilled specialist doctors, delivering trust and hope.'}
             </p>
-            <div className="pt-2 flex items-center gap-2 text-xs text-emerald-400 font-semibold">
-              <Heart className="w-4 h-4 fill-emerald-400" />
-              <span>{isKhmer ? 'ទុក្ខរបស់អ្នកជំងឺ ជាទុក្ខរបស់គ្រូពេទ្យ' : 'Accredited Medical Institution'}</span>
-            </div>
           </div>
 
           {/* Col 2: Quick Links */}
