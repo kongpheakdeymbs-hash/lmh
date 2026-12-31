@@ -24,6 +24,63 @@ const folder = '/image/medical activity';
 
 const activities: Activity[] = [
   {
+    id: 'esd-large-colon-polyp',
+    date: '2026-01-14',
+    dateKm: '១៤ មករា ២០២៦',
+    department: 'Endoscopy Department',
+    departmentKm: 'ផ្នែកអង់ដូស្កុបពី',
+    title: 'Successful Removal of a Large Colon Polyp by Endoscopic Submucosal Dissection (ESD)',
+    titleKm: 'ការកាត់ដុំសាច់ ប៉ូលីប ធំ (Polyp) នៅក្នុងពោះវៀនធំ តាមបច្ចេកទេស ESD ដោយជោគជ័យ',
+    description:
+      'The specialist gastroenterology team at Luang Mè Hospital successfully removed a large polyp from a patient’s colon using endoscopic submucosal dissection (ESD), avoiding open abdominal surgery.\n\n' +
+      'Please come and consult our specialist doctors for more information about better treatment.',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសក្រពះពោះវៀន នៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានធ្វើការកាត់ដុំសាច់ ប៉ូលីប ធំ (Polyp) នៅក្នុងពោះវៀនធំ តាមបច្ចេកទេស ESD (Endoscopic Submucosal Dissection) ជូនអ្នកជំងឺប្រកបដោយជោគជ័យ ដោយចៀសវះបើកពោះបាន ។\n\n' +
+      'សូមមកធ្វើការប្រឹក្សាយោបល់ ជាមួយក្រុមគ្រូពេទ្យឯកទេសនៃមន្ទីរពេទ្យ ដើម្បីទទួលបានព័ត៌មានបន្ថែមសម្រាប់ការព្យាបាលឲ្យកាន់តែល្អប្រសើរ ។',
+    // The team photo comes first; the removed polyp (1029) comes last.
+    images: [1028, 1030, 1031, 1032, 1033, 1034, 1035, 1029].map(
+      (n) => `${folder}/medical9/photo_2026-01-14_08-32-36_${n}.jpg`,
+    ),
+  },
+  {
+    id: 'eus-pancreatic-cyst-drainage',
+    date: '2026-01-19',
+    dateKm: '១៩ មករា ២០២៦',
+    department: 'Endoscopy & Anesthesiology',
+    departmentKm: 'ផ្នែកអង់ដូស្កុបពី និងផ្នែកសណ្តំ',
+    title: 'Successful EUS-Guided Drainage of a Large Pancreatic Cyst with Double Pigtail Plastic Stents',
+    titleKm: 'ការបង្ហូរគីសទឹកនៅលំពែង ដោយជោគជ័យ តាមបច្ចេកទេសអេកូអង់ដូស្កុបពី (EUS) និងដាក់ Double pigtail plastic stent',
+    description:
+      'The specialist gastroenterology team of the Endoscopy Department and the anesthesiology team at Luang Mè Hospital worked together to successfully drain a pancreatic cyst measuring 138 × 91 × 103 mm. Using endoscopic ultrasound (EUS), they drained it through a needle (fine needle aspiration, FNA) and placed double pigtail plastic stents.\n\n' +
+      'Please come and consult our specialist doctors for more information about better treatment.',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសក្រពះពោះវៀន ផ្នែកអង់ដូស្កុបពី និងក្រុមគ្រូពេទ្យផ្នែកសណ្តំ នៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានសហការគ្នាក្នុងការ បង្ហូរគីសទឹកនៅលំពែងទំហំ 138 × 91 × 103 mm តាមរយៈការចោះម្ជុលបង្ហូរ (Fine needle aspiration = FNA) និងដាក់ Double pigtail plastic stent (បំពង់ ស្ទែនជ័រ) ដោយប្រើប្រាស់បច្ចេកទេស អេកូអង់ដូស្កុបពី (EUS) ប្រកបដោយជោគជ័យ។\n\n' +
+      'សូមមកធ្វើការប្រឹក្សាយោបល់ ជាមួយក្រុមគ្រូពេទ្យឯកទេសនៃមន្ទីរពេទ្យ ដើម្បីទទួលបានព័ត៌មានបន្ថែមសម្រាប់ការព្យាបាលឲ្យកាន់តែល្អប្រសើរ ។',
+    images: [
+      ...[1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074].map(
+        (n) => `${folder}/medical8/photo_2026-01-20_09-11-36_${n}.jpg`,
+      ),
+      `${folder}/medical8/photo_2026-01-20_09-11-37_1075.jpg`,
+    ],
+  },
+  {
+    id: 'laparoscopic-right-hemicolectomy',
+    date: '2026-01-28',
+    dateKm: '២៨ មករា ២០២៦',
+    department: 'Surgical Team',
+    departmentKm: 'ក្រុមគ្រូពេទ្យឯកទេសវះកាត់',
+    title: 'Successful Laparoscopic-Assisted Right Hemicolectomy for a Large Colon Cancer',
+    titleKm: 'ការវះកាត់យកដុំសាច់មហារីកដ៏ធំ នៅពោះវៀនធំផ្នែកខាងស្តាំ ដោយវិធីចោះ (Laparoscopic-assisted right hemicolectomy)',
+    description:
+      'The specialist surgical team at Luang Mè Hospital successfully removed a large cancerous tumor from the right side of the colon using keyhole surgery (laparoscopic-assisted right hemicolectomy).',
+    descriptionKm:
+      'ក្រុមគ្រូពេទ្យឯកទេសវះកាត់ នៃមន្ទីរពេទ្យ ហ្លួង ម៉ែ បានធ្វើការព្យាបាលវះកាត់ យកដុំសាច់មហារីកដ៏ធំ នៅពោះវៀនធំផ្នែកខាងស្តាំ ដោយវិធីចោះ (Laparoscopic-assisted right hemicolectomy) ប្រកបដោយជោគជ័យ ។',
+    // The team photo comes first; the clinical close-ups (1091, 1095) come last.
+    images: [1092, 1093, 1094, 1090, 1091, 1095].map(
+      (n) => `${folder}/medical7/photo_2026-01-30_21-21-10_${n}.jpg`,
+    ),
+  },
+  {
     id: 'giant-phyllodes-tumor-mastectomy',
     date: '2026-02-22',
     dateKm: '២២ កុម្ភៈ ២០២៦',

@@ -13,7 +13,7 @@ import {
 import { useLanguage } from '../contexts/LanguageContext';
 
 const article = {
-  title: 'Luang Me Hospital Launches a New Community Health Outreach Campaign Across Phnom Penh',
+  title: 'Dr. Pich Chanmony Hun Manet presides over the handover of 7,176 square meters of land from the Nokor Tep organization to Luang Me Hospital',
   titleKm: 'លោកជំទាវ​បណ្ឌិត ពេជ ចន្ទមុន្នី ហ៊ុនម៉ាណែត បានឆ្លៀតឱកាសយ៉ាងមមាញឹក និងចំណាយពេលវេលាដ៏មានតម្លៃ ក្នុងការ​អញ្ជើញជាអធិបតីភាព ដ៏ខ្ពង់ខ្ពស់បំផុត ក្នុងពិធី «ប្រគល់-ទទួល ដី ទំហំ ៧ ១៧៦ ម៉ែត្រការ៉េ» របស់ អង្គការនគរទេព ជូនដល់ មន្ទីរពេទ្យ ហ្លួង ម៉ែ',
   date: 'ថ្ងៃទី៨ ខែធ្នូ ឆ្នាំ២០២៥',
   category: 'Announcements',
@@ -23,26 +23,10 @@ const article = {
   author: 'Loung Me Hospital',
 };
 
-const gallery = [
-  '/image/news2/1.jpg',
-  '/image/news2/5.jpg',
-  '/image/news2/9.jpg',
-  '/image/news2/10.jpg',
-  '/image/news2/11.jpg',
-  '/image/news2/18.jpg',
-  '/image/news2/19.jpg',
-  '/image/news2/20.jpg',
-  '/image/news2/21.jpg',
-  '/image/news2/22.jpg',
-    '/image/news2/23.jpg',
-
-];
+const gallery = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 18, 19, 20, 21, 22, 23].map((n) => `/image/news2/${n}.jpg`);
 
 const bodyParagraphs = [
-  'Luang Me Hospital is expanding its community outreach program to improve access to preventive care, early diagnosis, and patient education for families across Phnom Penh.',
-  'This initiative includes free screening, public health counseling, and specialist consultations designed to close the gap between hospital care and community wellness.',
-  'By bringing trusted medical services closer to local residents, the hospital aims to reduce late-stage disease complications and strengthen the public health system through early intervention and awareness.',
-  'Residents are encouraged to attend scheduled outreach sessions and take advantage of the hospital’s preventive care services and professional guidance.',
+  'On the afternoon of Monday, 8 December 2025, Luang Me Hospital had the great honor of welcoming Lok Chumteav Dr. Pich Chanmony Hun Manet, who kindly gave her valuable time to preside over the ceremony for the handover of 7,176 square meters of land from the Nokor Tep organization to Luang Me Hospital.',
 ];
 
 const bodyParagraphsKm = [

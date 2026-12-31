@@ -52,9 +52,9 @@ const machineImages = [
 
 const heroSlides = [
   '/image/cover4.jpg',
-  '/image/news/new11.jpg',
-  '/image/news/linac.jpg',
-    '/image/news/new20.jpg',
+  '/image/cover5.jpg',
+  '/image/cover6.jpg',
+    '/image/cover7.jpg',
 ];
 
 const HERO_INTERVAL = 6000;
@@ -189,7 +189,7 @@ export const HomePage: React.FC = () => {
     <div className="space-y-16 pb-16">
       {/* Hero Banner */}
       <section className="relative overflow-hidden bg-slate-900">
-        <div className="relative aspect-[16/9] max-h-[80vh] w-full">
+        <div className="relative aspect-[16/9] max-h-[85vh] min-h-[34rem] w-full">
           {/* Auto-rotating cover slideshow — each slide crossfades and slowly zooms */}
           {heroSlides.map((src, i) => (
             <img
@@ -205,14 +205,17 @@ export const HomePage: React.FC = () => {
           {/* Light, clean gradient — darkens only the lower-left for text legibility */}
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/10 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-transparent to-transparent" />
+          {/* Darker strip at the top so the header text stays readable on bright photos */}
+          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-slate-950/70 to-transparent" />
 
-          <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
-            <div className="max-w-3xl">
+          <div className="relative z-10 mx-auto flex h-full max-w-7xl 2xl:max-w-[92rem] flex-col justify-end px-4 pb-24 sm:px-6 lg:px-8 lg:pb-28">
+            <div className="max-w-4xl">
               <h1
-                className={`mt-8 mb-4 text-4xl font-extrabold text-white drop-shadow-[0_8px_20px_rgba(0,0,0,0.0)] sm:text-5xl md:text-6xl ${
-                  isKhmer ? 'font-khmer leading-relaxed' : 'tracking-tight leading-[1.05]'
+                className={`font-extrabold text-white [text-shadow:0_2px_16px_rgba(2,6,23,0.45)] ${
+                  isKhmer
+                    ? 'font-khmer text-[clamp(1.6rem,7.4vw,2.25rem)] !leading-[1.6] sm:text-5xl lg:text-6xl'
+                    : 'text-4xl !leading-[1.15] tracking-tight sm:text-5xl lg:text-6xl'
                 }`}
-                style={isKhmer ? { wordSpacing: '0.1em', letterSpacing: '0.01em' } : undefined}
               >
                 <SlideRevealText
                   key={`l1-${isKhmer}`}
@@ -222,14 +225,14 @@ export const HomePage: React.FC = () => {
                 />
                 <SlideRevealText
                   key={`l2-${isKhmer}`}
-                  className="mt-3 block"
+                  className={isKhmer ? 'block' : 'mt-1 block'}
                   text={isKhmer ? 'ឯកទេសព្យាបាលជំងឺមហារីក' : 'Cancer Hospital'}
                   delay={0.6}
                 />
               </h1>
 
               {/* Call-to-action buttons */}
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center sm:gap-4">
                 <Link
                   to="/doctors"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F4C8A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_18px_35px_rgba(15,76,138,0.2)] transition-all duration-200 hover:bg-[#0D3F75] hover:shadow-[0_18px_40px_rgba(15,76,138,0.6)]"
@@ -249,7 +252,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Slide indicators */}
-          <div className="absolute bottom-5 right-4 z-20 flex items-center gap-2 sm:right-6 lg:right-8">
+          <div className="absolute bottom-16 right-4 z-20 flex items-center gap-2 sm:right-6 lg:right-8">
             {heroSlides.map((src, i) => (
               <button
                 key={src}
@@ -263,29 +266,29 @@ export const HomePage: React.FC = () => {
               />
             ))}
           </div>
-        </div>
 
-        {/* Running text (ticker) under the cover */}
-        <div className="relative z-10 overflow-hidden glass-nav border-t border-white/60 text-[#0F4C8A]">
-          <div className="marquee-track flex w-max">
-            {[0, 1].map((copy) => (
-              <div
-                key={copy}
-                aria-hidden={copy === 1}
-                className={`flex shrink-0 items-center gap-10 py-2.5 pr-10 text-sm sm:text-base ${
-                  isKhmer ? 'font-khmer' : 'font-medium'
-                }`}
-              >
-                {[0, 1, 2].map((i) => (
-                  <span key={i} className="inline-flex items-center gap-2 whitespace-nowrap">
-                    <MapPin className="h-4 w-4 shrink-0 text-[#0F4C8A]" />
-                    {isKhmer
-                      ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ មានទីតាំងមន្ទីរពេទ្យ៖ វិថី អ៊ុង ប៉ូគុណ (109), សង្កាត់ព្រៃសរ, ខណ្ឌដង្កោ, រាជធានីភ្នំពេញ'
-                      : 'Luang Mè Hospital is located at: Ung Pokun Boulevard (109), Prey Sar Commune, Dangkao District, Phnom Penh'}
-                  </span>
-                ))}
-              </div>
-            ))}
+          {/* Running text (ticker) along the bottom of the cover */}
+          <div className="absolute inset-x-0 bottom-0 z-10 overflow-hidden border-t border-white/20 bg-slate-950/35 text-white backdrop-blur-sm">
+            <div className="marquee-track flex w-max">
+              {[0, 1].map((copy) => (
+                <div
+                  key={copy}
+                  aria-hidden={copy === 1}
+                  className={`flex shrink-0 items-center gap-10 py-2.5 pr-10 text-sm sm:text-base ${
+                    isKhmer ? 'font-khmer' : 'font-medium'
+                  }`}
+                >
+                  {[0, 1, 2].map((i) => (
+                    <span key={i} className="inline-flex items-center gap-2 whitespace-nowrap">
+                      <MapPin className="h-4 w-4 shrink-0" />
+                      {isKhmer
+                        ? 'មន្ទីរពេទ្យ ហ្លួង ម៉ែ មានទីតាំងមន្ទីរពេទ្យ៖ វិថី អ៊ុង ប៉ូគុណ (109), សង្កាត់ព្រៃសរ, ខណ្ឌដង្កោ, រាជធានីភ្នំពេញ'
+                        : 'Luang Mè Hospital is located at: Ung Pokun Boulevard (109), Prey Sar Commune, Dangkao District, Phnom Penh'}
+                    </span>
+                  ))}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
