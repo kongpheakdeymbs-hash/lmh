@@ -228,7 +228,7 @@
   .slide-reveal-text { animation: none; }
 }
 
-/* Running text (ticker) under the Home cover. Two identical copies scroll
+/* Running text (ticker) on the Home cover. Two identical copies scroll
    left; moving by exactly one copy (-50%) makes the loop seamless. */
 @keyframes marquee {
   from { transform: translateX(0); }
